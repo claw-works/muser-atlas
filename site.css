@@ -22,3 +22,7 @@ header,main,footer{padding:18px}
 
 header, .brand {align-items:center}
 .brand {display:inline-flex;gap:0.5em}
+
+.install {margin:24px 0;padding:14px 20px;border-left:3px solid #246761;background:#eeeee4}
+.install p {margin:0}
+.install-prompt {overflow-wrap:anywhere;user-select:all}
