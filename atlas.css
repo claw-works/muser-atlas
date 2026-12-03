@@ -27,3 +27,6 @@
 .manuscript-story figcaption,.manuscript-story .source-note {font-size:14px;color:#55554c;line-height:1.7;margin-top:10px}
 .manuscript-story p {line-height:1.9}.manuscript-story p+h2 {margin-top:28px}.source-note a {text-decoration:underline;text-underline-offset:3px}
 @media(max-width:720px){.manuscript-story{grid-template-columns:1fr}.manuscript-story figure{max-width:340px;margin:auto}}
+
+.prompt-section {margin-top:36px}
+.prompt-section blockquote {margin:0;padding:18px 24px;border-left:3px solid var(--red);background:#f2eee3;max-width:76ch;white-space:pre-line;line-height:1.85;overflow-wrap:anywhere}
