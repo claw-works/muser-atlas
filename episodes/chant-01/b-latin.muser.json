@@ -1,0 +1,19 @@
+{
+  "tempo": 60,
+  "tracks": [
+    {
+      "name": "Dona nobis pacem",
+      "instrument": "yinse.voice.tenor",
+      "clips": [
+        {
+          "start": 0,
+          "length": 16,
+          "abc": "L:1/8\nK:C\nD2 F2 G2 F2 | G A G D3 z2 | D2 F2 G2 F2 | G A G D3 z2 |\nw: Do na no bis pa + + cem Do na no bis pa + + cem"
+        }
+      ],
+      "instrument_params": {
+        "language": "latin"
+      }
+    }
+  ]
+}
