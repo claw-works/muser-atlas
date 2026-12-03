@@ -24,6 +24,8 @@ def render(record):
     art = data.get('illustration')
     fields['illustration'] = (f'<img class="chapter-art" src="{asset(art["src"])}" '
                               f'alt="{escape(art["alt"])}">') if art else ''
+    story = folder / 'story.inc.html'
+    fields['story'] = story.read_text() if story.is_file() else ''
     cards = []
     for take in data['takes']:
         label, title, note = (escape(take[k]) for k in ('label', 'title', 'note'))

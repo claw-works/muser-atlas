@@ -21,3 +21,9 @@
 .chapter-foot {display:flex;flex-wrap:wrap;gap:24px 60px;margin-top:34px;padding-top:20px;border-top:1px solid var(--rule);font-size:14px}
 .chapter-foot p {margin:6px 0}
 @media(max-width:720px){.chapter-head{grid-template-columns:1fr;gap:20px}.chapter-art{max-width:440px}.chapter-foot code{overflow-wrap:anywhere}}
+.manuscript-story {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(24px,5vw,70px);border-top:1px solid var(--rule);padding:32px 0 42px;align-items:start}
+.manuscript-story figure {display:block;width:100%;margin:0;min-height:0}
+.manuscript-story img {display:block;width:100%;height:auto}
+.manuscript-story figcaption,.manuscript-story .source-note {font-size:14px;color:#55554c;line-height:1.7;margin-top:10px}
+.manuscript-story p {line-height:1.9}.manuscript-story p+h2 {margin-top:28px}.source-note a {text-decoration:underline;text-underline-offset:3px}
+@media(max-width:720px){.manuscript-story{grid-template-columns:1fr}.manuscript-story figure{max-width:340px;margin:auto}}
