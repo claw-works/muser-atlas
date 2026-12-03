@@ -19,3 +19,6 @@ header,main,footer{padding:18px}
 
 
 .episode-link {display:block;padding:16px 0;border-top:1px solid #bdbdb0;font-size:1.2rem}
+
+header, .brand {align-items:center}
+.brand {display:inline-flex;gap:0.5em}
