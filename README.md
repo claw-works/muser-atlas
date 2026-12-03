@@ -1,4 +1,6 @@
-# muser-atlas · muser虾编虾讲
+# muser-atlas · muser虾编蟹讲
+
+<img src="https://atlas.abig.fun/assets/muser-mark.svg" width="80" alt="muser 官方标志">
 
 蟹老师和虾小弟用原创曲聊音乐史与编曲。每期把听到的细节放回谱子里，也把 muser 工程留给想动手的人。
 
