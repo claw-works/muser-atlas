@@ -1,9 +1,9 @@
 {
   "volume": "卷一 · 世界古典与传统源流", "number": 1, "genre": "格里高利圣咏",
   "title": "没有鼓点，一句圣咏怎样走到终点？",
-  "intro": "蟹老师和虾小弟用一句原创的 Dona nobis pacem（求赐我们平安）做听辨练习。先跟着哼，再看旋律：你想在哪儿换气？",
+  "intro": "本页是第一期的分句试作。Dona nobis pacem（求赐我们平安）取自弥撒《羔羊经》，旋律由本期新写。两版通过改变时值来演示换气，具体停顿是现代编曲选择。",
   "illustration": {"src": "phrase.svg", "alt": "B 版旋律示意：pa 在 G、A、G 三个音上延展，cem 落在 D，随后留出一拍休止。"},
-  "listen_title": "听两种分句", "listen_note": "两版使用相同的音高和共振峰男高音。听听第七秒之后发生了什么：两版的第二句都在第八秒开始。",
+  "listen_title": "原创练习：听两种分句", "listen_note": "两版使用相同的音高和共振峰男高音。听听第七秒之后发生了什么：两版的第二句都在第八秒开始。",
   "takes": [
     {"label": "A", "title": "均匀唱", "note": "八个音各占一拍。", "audio": "sketches/a-latin.mp3", "project": "sketches/a-latin.muser.json"},
     {"label": "B", "title": "留一拍换气", "note": "pa 连过三个音，cem 落稳，再留一拍。", "audio": "sketches/b-latin.mp3", "project": "sketches/b-latin.muser.json"}
