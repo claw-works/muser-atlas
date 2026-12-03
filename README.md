@@ -6,6 +6,12 @@
 
 [进入音乐风格地图](https://atlas.abig.fun/)
 
-卷一从格里高利圣咏开始。第一期试片里，两位搭档听同一句旋律的两种分句，试着找出换气的位置。网站提供分集介绍、两版 MP3 及对应工程。讲解视频将在 B 站发布。
+卷一从格里高利圣咏开始。
+
+| 编号 | 分集 | 视频 |
+| --- | --- | --- |
+| 01-01 | [翻页之前，看看修道院歌本里的四行小谱](https://atlas.abig.fun/volumes/01-world-traditions/chant-01/) | [B 站](https://www.bilibili.com/video/BV1wSk1zRE3o) |
+
+01-01 里，两位搭档翻开格拉茨大学图书馆的一页十四世纪歌本：正文是一条旋律，页脚后来又添了一个声部。最后听一段原创练习，同一条旋律的两种分句。分集页上有视频、故事、示意曲、本集配乐，以及每首曲子的 MP3 和 muser 工程。
 
 网站源文件位于 [`gh-pages`](https://github.com/claw-works/muser-atlas/tree/gh-pages)。
