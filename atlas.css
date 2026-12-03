@@ -5,3 +5,19 @@
 .install{grid-column:1/-1;gap:24px;margin-top:37px;padding:15px 20px;border:1px solid var(--rule);border-left:3px solid var(--red);background:#f4f0e5}.install strong,.install small{display:block}.install strong{font-size:15px}.install small{font-size:12px;color:#626258}.install code{font-size:14px;overflow-wrap:anywhere;user-select:all}.install button{margin-left:auto;cursor:pointer;white-space:nowrap;background:none;border:1px solid #b8b3a6;padding:7px 12px;border-radius:4px;color:var(--ink)}
 .catalog{margin-top:45px}.volume{gap:15px;border-bottom:2px solid var(--ink);padding-bottom:13px}.volume span{font:600 14px system-ui;color:var(--red)}h2{margin:0;font-size:clamp(23px,2.5vw,32px)}.episode{gap:24px;padding:22px 5px;border-bottom:1px solid var(--rule)}.episode:hover{background:#f2eee2}.num{color:var(--red);font:italic 34px Georgia,serif}.episode small{color:#63665b;font-size:13px}h3{margin:4px 0 0;font-size:clamp(19px,2.1vw,26px);line-height:1.45}.arrow{margin-left:auto;font-size:26px}
 @media(max-width:720px){.masthead{padding:10px 0}.brand{font-size:16px;gap:5px}.brand img{width:34px;height:34px}nav{gap:13px;font-size:12px}.hero{grid-template-columns:1fr;padding-top:28px}.imprint{font-size:19px;margin-bottom:8px}.lede{margin:12px 0 0;font-size:15px}.lede br{display:none}figure{width:min(90%,430px);min-height:0;margin:18px auto 0}.disc{width:50%}.install{flex-wrap:wrap;gap:10px 16px;margin-top:16px;padding:12px 14px}.install div{display:flex;align-items:baseline;gap:10px}.install code{order:3;width:100%}.catalog{margin-top:28px}.episode{gap:14px;padding:15px 0}.num{font-size:27px}}
+
+/* Episode pages share the masthead, paper, type and volume rules with the index. */
+.chapter-head {display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(25px,5vw,72px);align-items:center;padding:clamp(32px,5vw,72px) 0}
+.chapter-head h1 {font-size:clamp(36px,4.6vw,62px);line-height:1.19;text-wrap:balance}
+.chapter-meta {margin:0 0 15px;color:var(--red);font-size:14px}
+.chapter-art {width:100%;display:block;border-bottom:2px solid var(--red)}
+.recordings {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:20px}
+.recording {background:#f2eee3;padding:20px 24px;border-top:1px solid var(--rule)}
+.recording h3 i {font:italic 30px Georgia,serif;color:var(--red);margin-right:8px}
+.recording p,.chapter-foot p {color:#52544b;line-height:1.6}
+.recording audio {width:100%;margin:0 0 15px}
+.recording a,.chapter-foot a {color:var(--red);text-decoration:underline;text-underline-offset:4px}
+.recording a+a {margin-left:22px}
+.chapter-foot {display:flex;flex-wrap:wrap;gap:24px 60px;margin-top:34px;padding-top:20px;border-top:1px solid var(--rule);font-size:14px}
+.chapter-foot p {margin:6px 0}
+@media(max-width:720px){.chapter-head{grid-template-columns:1fr;gap:20px}.chapter-art{max-width:440px}.chapter-foot code{overflow-wrap:anywhere}}

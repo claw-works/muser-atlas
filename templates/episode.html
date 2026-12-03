@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title · muser虾编蟹讲</title>
+  <link rel="icon" href="${root}assets/muser-mark.svg">
+  <link rel="stylesheet" href="${root}atlas.css">
+</head>
+<body>
+<header class="masthead">
+  <a class="brand" href="$root"><img src="${root}assets/muser-mark.svg" width="43" height="43" alt=""><strong>muser虾编蟹讲</strong></a>
+  <nav><a href="${root}#volumes">分集目录</a><a href="https://github.com/claw-works/muser-atlas">GitHub ↗</a></nav>
+</header>
+<main class="chapter">
+  <section class="chapter-head">
+    <div><p class="chapter-meta">$volume · 第 $number 集</p><h1>$title</h1><p class="lede">$intro</p></div>
+    $illustration
+  </section>
+  <section aria-labelledby="listen-title">
+    <div class="volume"><span>$genre</span><h2 id="listen-title">$listen_title</h2></div>
+    <p>$listen_note</p>
+    <div class="recordings">$recordings</div>
+  </section>
+  <footer class="chapter-foot"><div><strong>本地重放</strong><p>$play_note</p><code>$command</code></div><div><strong>视频讲解</strong><p>$video</p></div></footer>
+</main>
+</body>
+</html>
