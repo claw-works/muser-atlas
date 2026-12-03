@@ -1,25 +1,29 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>muser虾编蟹讲 · 分集索引</title>
-  <link rel="stylesheet" href="site.css">
-  <link rel="icon" href="assets/muser-mark.svg" type="image/svg+xml">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>muser虾编蟹讲 · 音乐风格地图</title>
+  <link rel="icon" href="assets/muser-mark.svg"><link rel="stylesheet" href="atlas.css">
 </head>
 <body>
-<header><strong class="brand"><img src="assets/muser-mark.svg" width="48" height="48" alt="">muser虾编蟹讲</strong><a href="https://github.com/claw-works/muser-atlas">GitHub</a></header>
+<header class="masthead"><a class="brand" href="./"><img src="assets/muser-mark.svg" width="43" height="43" alt=""><strong>muser虾编蟹讲</strong></a><nav><a href="#volumes">分集目录</a><a href="https://github.com/claw-works/muser-atlas">GitHub ↗</a></nav></header>
 <main>
-  <h1>音乐风格地图</h1>
-  <p>和蟹老师、虾小弟一起听音乐，读乐谱，拆开原创曲的工程。</p>
-  <aside class="install" aria-label="安装 muser">
-    <p><strong>安装 muser</strong> · 跟你的 agent 说：</p>
-    <p class="install-prompt">请帮我安装 muser: <a href="https://github.com/claw-works/muser">github.com/claw-works/muser</a></p>
-  </aside>
-  <section aria-labelledby="volume-one">
-    <h2 id="volume-one">卷一 · 世界古典与传统源流</h2>
-    <a class="episode-link" href="volumes/01-world-traditions/chant-01/">第 1 集 · 格里高利圣咏｜没有鼓点，一句圣咏怎样走到终点？</a>
-  </section>
+<section class="hero" aria-labelledby="atlas-title">
+  <div class="intro"><p class="imprint" lang="en">Muser Atlas</p><h1 id="atlas-title">音乐风格<span>地图</span></h1><p class="lede">和蟹老师、虾小弟一起听音乐，读乐谱，<br>拆开每一首原创曲的工程。</p></div>
+  <figure><div class="disc" aria-hidden="true"></div><img class="hosts" src="assets/hosts.webp" width="1030" height="490" alt="蟹老师举起指挥棒，虾小弟举钳等拍。"></figure>
+  <aside class="install"><div><strong>安装 muser</strong><small>跟你的 agent 说</small></div><code id="prompt">请帮我安装 muser: github.com/claw-works/muser</code><button hidden type="button" aria-live="polite">复制 ↗</button></aside>
+</section>
+<section class="catalog" id="volumes"><div class="volume"><span>卷一</span><h2>世界古典与传统源流</h2></div>
+<a class="episode" href="volumes/01-world-traditions/chant-01/"><span class="num">01</span><div><small>格里高利圣咏</small><h3>没有鼓点，一句圣咏怎样走到终点？</h3></div><span class="arrow" aria-hidden="true">↗</span></a></section>
 </main>
-</body>
-</html>
+<script>
+const button = document.querySelector('.install button');
+if (navigator.clipboard) {
+  button.hidden = false;
+  button.onclick = async () => {
+    try { await navigator.clipboard.writeText(document.querySelector('#prompt').textContent); button.textContent = '已复制 ✓'; }
+    catch { button.textContent = '请选中复制'; }
+  };
+}
+</script>
+</body></html>
