@@ -1,0 +1,51 @@
+{
+  "tempo": 60,
+  "rubato": [
+    [
+      0,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      5.5,
+      0.55
+    ]
+  ],
+  "tracks": [
+    {
+      "name": "原来那条线",
+      "instrument": "yinse.voice.tenor",
+      "clips": [
+        {
+          "start": 0,
+          "length": 6,
+          "abc": "L:1/8\nD F G F G A G F E D2\nw: a + + + + + + + + +"
+        }
+      ],
+      "instrument_params": {
+        "language": "latin",
+        "singers": 5,
+        "vibrato_depth": 8
+      }
+    },
+    {
+      "name": "另一条线",
+      "instrument": "yinse.voice.bass",
+      "clips": [
+        {
+          "start": 0,
+          "length": 6,
+          "abc": "L:1/8\nD, D, C, D, E, D, C, D, C, D,2\nw: a + + + + + + + + +"
+        }
+      ],
+      "instrument_params": {
+        "language": "latin",
+        "singers": 5,
+        "vibrato_depth": 8
+      }
+    }
+  ]
+}

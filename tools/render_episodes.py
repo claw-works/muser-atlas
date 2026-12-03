@@ -1,12 +1,34 @@
-"""Rebuild static episode pages from their JSON records using Python 3."""
+"""Rebuild static episode pages from their JSON records using Python 3.
+
+Most fields are plain text and are escaped. These few are trusted HTML written by the editors, for <code>, <i> and
+links: story.inc.html, extras_note, every extras[].note, bgm.note and every credits item.
+bgm.audio is optional and must be a short excerpt; full-length music stays off the site (only its project).
+"""
 from html import escape
+import hashlib
 import json
 from pathlib import Path
 from string import Template
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = Template((ROOT / 'templates/episode.html').read_text())
+# Changes with atlas.css, so browsers fetch the new sheet instead of a cached one (Pages caches it for 4 hours).
+CSS_VERSION = hashlib.sha1((ROOT / 'atlas.css').read_bytes()).hexdigest()[:8]
+
+
+def bilibili_id(url, record):
+    parsed = urlsplit(url)
+    if parsed.scheme != 'https' or parsed.hostname not in ('www.bilibili.com', 'bilibili.com', 'b23.tv'):
+        raise ValueError(f'Invalid Bilibili URL in {record}')
+    parts = [p for p in parsed.path.split('/') if p]
+    if len(parts) >= 2 and parts[0] == 'video' and parts[1].startswith('BV'):
+        return parts[1]
+    raise ValueError(f'Bilibili URL without a BV id in {record}')
+
+
+def clock(seconds):
+    return f'{seconds // 60:02d}:{seconds % 60:02d}'
 
 
 def render(record):
@@ -19,33 +41,84 @@ def render(record):
             raise ValueError(f'Missing episode asset: {name}')
         return escape(name)
 
-    fields = {k: escape(str(v)) for k, v in data.items()}
+    def card(take, note_html=False):
+        label, title = escape(take['label']), escape(take['title'])
+        note = take['note'] if note_html else escape(take['note'])
+        audio, project = asset(take['audio']), asset(take['project'])
+        return f'''<article class="recording">
+      <h3><i>{label}</i> {title}</h3><p>{note}</p>
+      <audio controls preload="none" aria-label="试听 {label} · {title}" src="{audio}"></audio>
+      <div><a download href="{project}">下载工程 ↓</a><a download href="{audio}">MP3 ↓</a></div>
+    </article>'''
+
+    fields = {k: escape(str(v)) for k, v in data.items() if isinstance(v, (str, int, float))}
     fields['root'] = '../' * len(folder.relative_to(ROOT).parts)
+    fields['css_version'] = CSS_VERSION
+    fields['code'] = escape(data.get('code') or f"第 {data['number']} 集")
     art = data.get('illustration')
     fields['illustration'] = (f'<img class="chapter-art" src="{asset(art["src"])}" '
                               f'alt="{escape(art["alt"])}">') if art else ''
     story = folder / 'story.inc.html'
     fields['story'] = story.read_text() if story.is_file() else ''
-    cards = []
-    for take in data['takes']:
-        label, title, note = (escape(take[k]) for k in ('label', 'title', 'note'))
-        audio, project = asset(take['audio']), asset(take['project'])
-        cards.append(f'''<article class="recording">
-      <h3><i>{label}</i> {title}</h3><p>{note}</p>
-      <audio controls preload="none" aria-label="试听 {label} · {title}" src="{audio}"></audio>
-      <div><a download href="{project}">下载工程 ↓</a><a download href="{audio}">MP3 ↓</a></div>
-    </article>''')
-    fields['recordings'] = '\n'.join(cards)
+    fields['recordings'] = '\n'.join(card(t) for t in data['takes'])
+
+    extras = data.get('extras') or []
+    fields['extras'] = '' if not extras else f'''<section class="extras" aria-labelledby="extras-title">
+    <div class="volume"><h2 id="extras-title">{escape(data.get('extras_title', '更多示例'))}</h2></div>
+    <p>{data.get('extras_note', '')}</p>
+    <div class="recordings">{''.join(card(t, note_html=True) for t in extras)}</div>
+  </section>'''
+
+    bgm = data.get('bgm')
+    # Full-length music is not kept on the site: a bgm has its project, and at most a short audio excerpt.
+    bgm_audio = '' if not bgm or not bgm.get('audio') else (
+        f'<audio controls preload="none" aria-label="试听 {escape(bgm["title"])}片段" src="{asset(bgm["audio"])}"></audio>')
+    bgm_links = '' if not bgm else (f'<a download href="{asset(bgm["project"])}">下载工程 ↓</a>' +
+                                    (f'<a download href="{asset(bgm["audio"])}">片段 MP3 ↓</a>' if bgm.get('audio') else ''))
+    fields['bgm'] = '' if not bgm else f'''<section class="bgm" aria-labelledby="bgm-title">
+    <div class="volume"><h2 id="bgm-title">{escape(bgm['title'])}</h2></div>
+    <div class="bgm-row">
+      <div><p>{bgm['note']}</p>
+        {bgm_audio}
+        <div class="downloads">{bgm_links}</div></div>
+      {'' if not bgm.get('install') else f'<div class="needs"><strong>先装好乐器</strong><code>{escape(bgm["install"])}</code></div>'}
+    </div>
+  </section>'''
+
+    credits = data.get('credits') or []
+    fields['credits'] = '' if not credits else (
+        '<section class="credits" aria-labelledby="credits-title"><h2 id="credits-title">出处</h2><ul>'
+        + ''.join(f'<li>{c}</li>' for c in credits) + '</ul></section>')
+
     url = data.get('bilibili_url')
-    fields['video'] = '将在哔哩哔哩（B 站）发布。'
+    fields['player'] = ''
     if url:
-        parsed = urlsplit(url)
-        if parsed.scheme != 'https' or parsed.hostname not in ('www.bilibili.com', 'bilibili.com', 'b23.tv'):
-            raise ValueError(f'Invalid Bilibili URL in {record}')
-        fields['video'] = f'<a href="{escape(url)}">到 B 站观看 ↗</a>'
+        bvid = bilibili_id(url, record)
+        link = f'https://www.bilibili.com/video/{bvid}'
+        chapters = ''.join(f'<li><a href="{escape(link)}?t={t}"><time>{clock(t)}</time>{escape(name)}</a></li>'
+                           for t, name in data.get('chapters', []))
+        fields['player'] = f'''<section class="watch" aria-labelledby="watch-title">
+    <div class="volume"><span>视频讲解</span><h2 id="watch-title">先看一遍</h2></div>
+    <div class="watch-row">
+      <div class="player"><iframe src="https://player.bilibili.com/player.html?bvid={bvid}&amp;page=1&amp;autoplay=0&amp;high_quality=1"
+        title="视频：{escape(data['title'])}" loading="lazy" allowfullscreen
+        sandbox="allow-scripts allow-same-origin allow-popups allow-presentation"></iframe></div>
+      <div class="watch-side"><p>{escape(data.get('video_note', ''))}</p>
+        <ol class="chapters">{chapters}</ol>
+        <p><a class="out" href="{escape(link)}">到 B 站观看、评论 ↗</a></p></div>
+    </div>
+  </section>'''
     return TEMPLATE.substitute(fields)
+
+
+def render_index():
+    index = ROOT / 'index.html'
+    html = index.read_text()
+    import re
+    index.write_text(re.sub(r'href="atlas\.css(\?v=[0-9a-f]+)?"', f'href="atlas.css?v={CSS_VERSION}"', html))
 
 
 if __name__ == '__main__':
     for record in sorted(ROOT.glob('volumes/*/*/episode.json')):
         record.with_name('index.html').write_text(render(record))
+    render_index()
