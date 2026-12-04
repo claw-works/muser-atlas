@@ -1,0 +1,199 @@
+{
+ "name": "gongche-plain",
+ "description": "《遏云阁曲谱》（序 1870）【皂罗袍】「原来姹紫嫣红开遍」字旁的工尺，一个工尺一拍，不管板眼。小工调，上 = D。按本谱工尺读出的骨干音，不是演员的唱法。",
+ "tempo": 66,
+ "lyrics": "原来姹紫嫣红开遍",
+ "tracks": [
+  {
+   "name": "女声 voice",
+   "instrument": "yinse.voice.soprano",
+   "gain_db": 4.4,
+   "instrument_params": {
+    "language": "pinyin",
+    "formant_shift": 1.06,
+    "breath": 1.3,
+    "brightness": 0.55,
+    "vibrato_depth": 0,
+    "glide": 0.04,
+    "jitter": 0.3
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 22.5,
+     "notes": [
+      {
+       "pitch": 69,
+       "start": 0,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "yuan",
+       "text": "原",
+       "breath": true
+      },
+      {
+       "pitch": 71,
+       "start": 1,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "lai",
+       "text": "来"
+      },
+      {
+       "pitch": 81,
+       "start": 2,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "cha",
+       "text": "姹"
+      },
+      {
+       "pitch": 83,
+       "start": 3,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "姹"
+      },
+      {
+       "pitch": 76,
+       "start": 4,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "姹"
+      },
+      {
+       "pitch": 74,
+       "start": 5,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "姹"
+      },
+      {
+       "pitch": 71,
+       "start": 6,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "zi",
+       "text": "紫"
+      },
+      {
+       "pitch": 74,
+       "start": 7,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "紫"
+      },
+      {
+       "pitch": 76,
+       "start": 8,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "yan",
+       "text": "嫣"
+      },
+      {
+       "pitch": 74,
+       "start": 9,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "hong",
+       "text": "红"
+      },
+      {
+       "pitch": 76,
+       "start": 10,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "红"
+      },
+      {
+       "pitch": 78,
+       "start": 11,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "红"
+      },
+      {
+       "pitch": 76,
+       "start": 12,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "红"
+      },
+      {
+       "pitch": 74,
+       "start": 13,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "kai",
+       "text": "开"
+      },
+      {
+       "pitch": 76,
+       "start": 14,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "开"
+      },
+      {
+       "pitch": 78,
+       "start": 15,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "开"
+      },
+      {
+       "pitch": 81,
+       "start": 16,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "bian",
+       "text": "遍"
+      },
+      {
+       "pitch": 83,
+       "start": 17,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "遍"
+      },
+      {
+       "pitch": 76,
+       "start": 18,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "遍"
+      },
+      {
+       "pitch": 74,
+       "start": 19,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "遍"
+      },
+      {
+       "pitch": 71,
+       "start": 20,
+       "length": 2.5,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "遍"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

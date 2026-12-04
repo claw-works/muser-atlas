@@ -1,0 +1,410 @@
+{
+ "name": "zaoluopao-sung",
+ "description": "同一句，按 He (2022) 对青春版《牡丹亭》的记谱唱（Art and Design Review 10:317–329，CC BY 4.0），高一个八度；拍板敲每小节第一拍（板），板鼓点其余三拍（眼）。muser 合成的示意，不是演员的录音。",
+ "tempo": 32,
+ "lyrics": "原来姹紫嫣红开遍",
+ "tracks": [
+  {
+   "name": "女声 voice",
+   "instrument": "yinse.voice.soprano",
+   "gain_db": 4.8,
+   "instrument_params": {
+    "language": "pinyin",
+    "formant_shift": 1.06,
+    "breath": 1.3,
+    "brightness": 0.58,
+    "vibrato_depth": 18,
+    "vibrato_delay": 0.6,
+    "glide": 0.07,
+    "jitter": 0.35
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 20,
+     "notes": [
+      {
+       "pitch": 69,
+       "start": 0,
+       "length": 0.12,
+       "velocity": 0.72,
+       "lyric": "yuan",
+       "text": "原",
+       "breath": true
+      },
+      {
+       "pitch": 71,
+       "start": 0.12,
+       "length": 0.12,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "原"
+      },
+      {
+       "pitch": 69,
+       "start": 0.24,
+       "length": 0.76,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "原"
+      },
+      {
+       "pitch": 71,
+       "start": 1,
+       "length": 0.94,
+       "velocity": 0.72,
+       "lyric": "lai",
+       "text": "来"
+      },
+      {
+       "pitch": 76,
+       "start": 1.94,
+       "length": 0.06,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "来"
+      },
+      {
+       "pitch": 74,
+       "start": 2,
+       "length": 3,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "来"
+      },
+      {
+       "pitch": 83,
+       "start": 4.94,
+       "length": 0.06,
+       "velocity": 0.72,
+       "lyric": "cha",
+       "text": "姹"
+      },
+      {
+       "pitch": 81,
+       "start": 5,
+       "length": 0.75,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "姹"
+      },
+      {
+       "pitch": 83,
+       "start": 5.75,
+       "length": 0.25,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "姹"
+      },
+      {
+       "pitch": 76,
+       "start": 6,
+       "length": 0.375,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "姹"
+      },
+      {
+       "pitch": 78,
+       "start": 6.375,
+       "length": 0.125,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "姹"
+      },
+      {
+       "pitch": 76,
+       "start": 6.5,
+       "length": 0.25,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "姹"
+      },
+      {
+       "pitch": 74,
+       "start": 6.75,
+       "length": 0.25,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "姹"
+      },
+      {
+       "pitch": 71,
+       "start": 7,
+       "length": 1.94,
+       "velocity": 0.72,
+       "lyric": "zi",
+       "text": "紫"
+      },
+      {
+       "pitch": 69,
+       "start": 8.94,
+       "length": 0.06,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "紫"
+      },
+      {
+       "pitch": 74,
+       "start": 9,
+       "length": 2,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "紫"
+      },
+      {
+       "pitch": 76,
+       "start": 11,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "yan",
+       "text": "嫣"
+      },
+      {
+       "pitch": 74,
+       "start": 12,
+       "length": 0.5,
+       "velocity": 0.72,
+       "lyric": "hong",
+       "text": "红"
+      },
+      {
+       "pitch": 76,
+       "start": 12.5,
+       "length": 0.25,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "红"
+      },
+      {
+       "pitch": 78,
+       "start": 12.75,
+       "length": 0.25,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "红"
+      },
+      {
+       "pitch": 76,
+       "start": 13,
+       "length": 1,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "红"
+      },
+      {
+       "pitch": 74,
+       "start": 14,
+       "length": 0.5,
+       "velocity": 0.72,
+       "lyric": "kai",
+       "text": "开"
+      },
+      {
+       "pitch": 76,
+       "start": 14.5,
+       "length": 0.25,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "开"
+      },
+      {
+       "pitch": 78,
+       "start": 14.75,
+       "length": 0.25,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "开"
+      },
+      {
+       "pitch": 81,
+       "start": 15,
+       "length": 0.75,
+       "velocity": 0.72,
+       "lyric": "bian",
+       "text": "遍"
+      },
+      {
+       "pitch": 83,
+       "start": 15.75,
+       "length": 0.25,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "遍"
+      },
+      {
+       "pitch": 76,
+       "start": 16,
+       "length": 0.375,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "遍"
+      },
+      {
+       "pitch": 78,
+       "start": 16.375,
+       "length": 0.125,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "遍"
+      },
+      {
+       "pitch": 76,
+       "start": 16.5,
+       "length": 0.25,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "遍"
+      },
+      {
+       "pitch": 74,
+       "start": 16.75,
+       "length": 0.25,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "遍"
+      },
+      {
+       "pitch": 71,
+       "start": 17,
+       "length": 3,
+       "velocity": 0.72,
+       "lyric": "+",
+       "text": "遍"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "鼓板 ban and drum",
+   "instrument": "yinse:kit/cloudbeer/jingju-luogu",
+   "gain_db": -1,
+   "instrument_params": {
+    "ban": {
+     "level": 0.9
+    },
+    "bangu": {
+     "level": 0.55,
+     "tone": 0.45
+    }
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 20,
+     "notes": [
+      {
+       "pitch": 39,
+       "start": 2,
+       "length": 0.5,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 39,
+       "start": 7,
+       "length": 0.5,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 39,
+       "start": 11,
+       "length": 0.5,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 39,
+       "start": 15,
+       "length": 0.5,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 39,
+       "start": 19,
+       "length": 0.5,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 40,
+       "start": 0,
+       "length": 0.25,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 40,
+       "start": 1,
+       "length": 0.25,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 40,
+       "start": 5,
+       "length": 0.25,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 40,
+       "start": 6,
+       "length": 0.25,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 40,
+       "start": 8,
+       "length": 0.25,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 40,
+       "start": 9,
+       "length": 0.25,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 40,
+       "start": 10,
+       "length": 0.25,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 40,
+       "start": 12,
+       "length": 0.25,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 40,
+       "start": 13,
+       "length": 0.25,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 40,
+       "start": 14,
+       "length": 0.25,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 40,
+       "start": 16,
+       "length": 0.25,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 40,
+       "start": 17,
+       "length": 0.25,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 40,
+       "start": 18,
+       "length": 0.25,
+       "velocity": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
