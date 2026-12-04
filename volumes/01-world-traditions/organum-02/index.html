@@ -5,19 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>课本里的第二条线：奥尔加农 · 早期复调 · muser虾编蟹讲</title>
   <link rel="icon" href="../../../assets/muser-mark.svg">
-  <link rel="stylesheet" href="../../../atlas.css?v=dd6ef1c8">
+  <link rel="stylesheet" href="../../../atlas.css?v=eeb39d6b">
 </head>
 <body>
 <header class="masthead">
   <a class="brand" href="../../../"><img src="../../../assets/muser-mark.svg" width="43" height="43" alt=""><strong>muser虾编蟹讲</strong></a>
-  <nav><a href="../../../#volumes">分集目录</a><a href="https://github.com/claw-works/muser-atlas">GitHub ↗</a></nav>
+  <nav><a href="../../../#volumes">分集目录</a><a href="https://github.com/claw-works/muser">muser</a><a href="https://github.com/claw-works/muser-yinse">muser-yinse</a></nav>
 </header>
 <main class="chapter">
   <section class="chapter-head">
     <div><p class="chapter-meta">01-02 · 卷一 · 世界古典与传统源流</p><h1>课本里的第二条线<span class="subtitle">奥尔加农 · 早期复调</span></h1><p class="lede">一本九世纪末的乐理课本，怎么教人在一条旋律下面再唱第二条线？班贝格一页抄本上画着一张梯子，同一句词写了两遍，一高一低。</p></div>
     <img class="chapter-art" src="bamberg-57r-diagram.webp" alt="《音乐手册》里的梯子谱：几条红色横线排成梯子，同一句拉丁词写了两遍，一高一低。">
   </section>
-  
+  <section class="watch" aria-labelledby="watch-title">
+    <div class="volume"><span>视频讲解</span><h2 id="watch-title">先看一遍</h2></div>
+    <div class="watch-row">
+      <div class="player"><iframe src="https://player.bilibili.com/player.html?bvid=BV1oHkszpEnj&amp;page=1&amp;autoplay=0&amp;high_quality=1"
+        title="视频：课本里的第二条线" loading="lazy" allowfullscreen
+        sandbox="allow-scripts allow-same-origin allow-popups allow-presentation"></iframe></div>
+      <div class="watch-side"><p>蟹老师和虾小弟一起看这一页：梯子怎么读，同一句词为什么写了两遍，第二条线为什么开头不动，最后用一段原创旋律唱两种配法。5 分 15 秒。</p>
+        <ol class="chapters"><li><a href="https://www.bilibili.com/video/BV1oHkszpEnj?t=0"><time>00:00</time>片头</a></li><li><a href="https://www.bilibili.com/video/BV1oHkszpEnj?t=16"><time>00:16</time>一千年前的课本</a></li><li><a href="https://www.bilibili.com/video/BV1oHkszpEnj?t=84"><time>01:24</time>同一句词，两条旋律</a></li><li><a href="https://www.bilibili.com/video/BV1oHkszpEnj?t=142"><time>02:22</time>为什么开头不动</a></li><li><a href="https://www.bilibili.com/video/BV1oHkszpEnj?t=169"><time>02:49</time>四度与三个全音</a></li><li><a href="https://www.bilibili.com/video/BV1oHkszpEnj?t=207"><time>03:27</time>按书上的规矩唱一遍</a></li><li><a href="https://www.bilibili.com/video/BV1oHkszpEnj?t=280"><time>04:40</time>和格拉茨那一页</a></li></ol>
+        <p><a class="out" href="https://www.bilibili.com/video/BV1oHkszpEnj">到 B 站观看、评论 ↗</a></p></div>
+    </div>
+  </section>
   <article class="manuscript-story" aria-labelledby="story-title">
   <figure><a href="bamberg-57r.webp"><img src="bamberg-57r.webp" loading="lazy" width="1500" height="1961" alt="一页写满拉丁文的课本，中间空出一块，几条红色横线排成梯子，词的音节一个个落在梯格里。点击放大。"></a><figcaption>班贝格国立图书馆藏 Msc.Var.1，第 57 张的正面（fol. 57r），约公元 1000 年抄成。点击图片可放大。</figcaption></figure>
   <div><h2 id="story-title">一页课本，一张梯子</h2>
@@ -71,7 +81,15 @@
       <div><a download href="sketches/fourth-tritone.muser.json">下载工程 ↓</a><a download href="sketches/fourth-tritone.mp3">MP3 ↓</a></div>
     </article></div>
   </section>
-  
+  <section class="bgm" aria-labelledby="bgm-title">
+    <div class="volume"><h2 id="bgm-title">本集配乐</h2></div>
+    <div class="bgm-row">
+      <div><p>D 多利亚调式，在空五度上慢慢走：管风琴和脚键盘持续低音，竖琴在高音区弹空五度。中提琴组唱一条慢旋律，大提琴组跟在下方四度：前半一路平行，后半照书上的规矩，从同一个音出发，不低于 C，最后回到同一个音。两段弦乐之间，单簧管唱两句。约 5 分钟，视频里一直垫在底下。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。</p>
+        
+        <div class="downloads"><a download href="music/bgm.muser.json">下载工程 ↓</a></div></div>
+      <div class="needs"><strong>先装好乐器</strong><code>muser yinse install blow/vsco/organ-quiet blow/vsco/organ-quiet-pedal pluck/vsco/harp bow/vsco/violas bow/vsco/cellos blow/vsco/clarinet</code></div>
+    </div>
+  </section>
   <section class="prompt-section" aria-labelledby="prompt-title">
     <div class="volume"><h2 id="prompt-title">muser 提示词</h2></div>
     <p>复制下面这段话，发给已安装 muser 的 AI 助手。</p>
@@ -81,7 +99,7 @@
 
 请保存 .muser.json 工程，校验后导出 WAV，告诉我两个声部在哪几个音上是四度、哪几个音上是同音。</blockquote>
   </section>
-  <section class="credits" aria-labelledby="credits-title"><h2 id="credits-title">出处</h2><ul><li>手稿影像：<a href="https://www.digitale-sammlungen.de/en/view/bsb00140707">Staatsbibliothek Bamberg，Msc.Var.1，fol. 57r</a>，巴伐利亚数字馆藏（MDZ），<a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>。描色为本站所加。</li><li>拉丁原文：<a href="https://lightseagreen-dog-349934.hostingersite.com/tml/9th-11th/MUSENCH_TEXT">Thesaurus Musicarum Latinarum，Musica enchiriadis</a>（底本为 Migne, <i>Patrologia Latina</i> 132）。梯子里两句词的意思，参考 Folkwang 大学 2010 年《Rex caeli domine》音乐会节目单的德译。</li><li>试听与工程由 <a href="https://github.com/claw-works/muser">muser</a> 生成，均为本期原创。</li></ul></section>
+  <section class="credits" aria-labelledby="credits-title"><h2 id="credits-title">出处</h2><ul><li>手稿影像：<a href="https://www.digitale-sammlungen.de/en/view/bsb00140707">Staatsbibliothek Bamberg，Msc.Var.1，fol. 57r</a>，巴伐利亚数字馆藏（MDZ），<a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>。描色为本站所加。</li><li>拉丁原文：<a href="https://lightseagreen-dog-349934.hostingersite.com/tml/9th-11th/MUSENCH_TEXT">Thesaurus Musicarum Latinarum，Musica enchiriadis</a>（底本为 Migne, <i>Patrologia Latina</i> 132）。梯子里两句词的意思，参考 Folkwang 大学 2010 年《Rex caeli domine》音乐会节目单的德译。</li><li>视频里拉丁原句的朗读：MMS-TTS，<a href="https://huggingface.co/facebook/mms-tts-lat">facebook/mms-tts-lat</a>（CC BY-NC 4.0），出自 Vineel Pratap 等，<a href="https://arxiv.org/abs/2305.13516"><i>Scaling Speech Technology to 1,000+ Languages</i></a>，2023。</li><li>蟹老师、虾小弟的声音为 AI 克隆；演示、工程与配乐由 <a href="https://github.com/claw-works/muser">muser</a> 生成，均为本期原创；配乐乐器来自 <a href="https://github.com/claw-works/muser-yinse">muser-yinse</a>（VSCO 2 CE，CC0）。</li></ul></section>
 </main>
 </body>
 </html>

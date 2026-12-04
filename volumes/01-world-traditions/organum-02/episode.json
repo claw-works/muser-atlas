@@ -50,11 +50,49 @@
       "project": "sketches/fourth-tritone.muser.json"
     }
   ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "D 多利亚调式，在空五度上慢慢走：管风琴和脚键盘持续低音，竖琴在高音区弹空五度。中提琴组唱一条慢旋律，大提琴组跟在下方四度：前半一路平行，后半照书上的规矩，从同一个音出发，不低于 C，最后回到同一个音。两段弦乐之间，单簧管唱两句。约 5 分钟，视频里一直垫在底下。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install blow/vsco/organ-quiet blow/vsco/organ-quiet-pedal pluck/vsco/harp bow/vsco/violas bow/vsco/cellos blow/vsco/clarinet"
+  },
   "muser_prompt": "请用 muser 写一段约 10 秒的早期奥尔加农练习，两轨：主声部用 yinse.voice.tenor，第二条线用 yinse.voice.bass，都把 instrument_params 的 language 设为 latin、singers 设为 3，项目的 tuning 用 pythagorean。\n\n主声部唱 Dona nobis pacem：D F G F，然后 pa 在 G A G 三个音上，cem 落回 D。第二条线在主声部下方四度跟着唱，但第一个音和最后一个音与主声部同音，而且不低于 C。\n\n请保存 .muser.json 工程，校验后导出 WAV，告诉我两个声部在哪几个音上是四度、哪几个音上是同音。",
-  "bilibili_url": null,
+  "bilibili_url": "https://www.bilibili.com/video/BV1oHkszpEnj",
+  "video_note": "蟹老师和虾小弟一起看这一页：梯子怎么读，同一句词为什么写了两遍，第二条线为什么开头不动，最后用一段原创旋律唱两种配法。5 分 15 秒。",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      16,
+      "一千年前的课本"
+    ],
+    [
+      84,
+      "同一句词，两条旋律"
+    ],
+    [
+      142,
+      "为什么开头不动"
+    ],
+    [
+      169,
+      "四度与三个全音"
+    ],
+    [
+      207,
+      "按书上的规矩唱一遍"
+    ],
+    [
+      280,
+      "和格拉茨那一页"
+    ]
+  ],
   "credits": [
     "手稿影像：<a href=\"https://www.digitale-sammlungen.de/en/view/bsb00140707\">Staatsbibliothek Bamberg，Msc.Var.1，fol. 57r</a>，巴伐利亚数字馆藏（MDZ），<a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public Domain Mark 1.0</a>。描色为本站所加。",
     "拉丁原文：<a href=\"https://lightseagreen-dog-349934.hostingersite.com/tml/9th-11th/MUSENCH_TEXT\">Thesaurus Musicarum Latinarum，Musica enchiriadis</a>（底本为 Migne, <i>Patrologia Latina</i> 132）。梯子里两句词的意思，参考 Folkwang 大学 2010 年《Rex caeli domine》音乐会节目单的德译。",
-    "试听与工程由 <a href=\"https://github.com/claw-works/muser\">muser</a> 生成，均为本期原创。"
+    "视频里拉丁原句的朗读：MMS-TTS，<a href=\"https://huggingface.co/facebook/mms-tts-lat\">facebook/mms-tts-lat</a>（CC BY-NC 4.0），出自 Vineel Pratap 等，<a href=\"https://arxiv.org/abs/2305.13516\"><i>Scaling Speech Technology to 1,000+ Languages</i></a>，2023。",
+    "蟹老师、虾小弟的声音为 AI 克隆；演示、工程与配乐由 <a href=\"https://github.com/claw-works/muser\">muser</a> 生成，均为本期原创；配乐乐器来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>（VSCO 2 CE，CC0）。"
   ]
 }
