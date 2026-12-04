@@ -9,8 +9,8 @@
     "src": "bamberg-57r-diagram.webp",
     "alt": "《音乐手册》里的梯子谱：几条红色横线排成梯子，同一句拉丁词写了两遍，一高一低。"
   },
-  "listen_title": "原创练习：给 Dona nobis pacem 配第二条线",
-  "listen_note": "主声部用 01-01 里写过的原创旋律 Dona nobis pacem，按两种办法配上第二条线。这不是 Rex celi 的曲调，是本站新写的练习，两版主声部完全一样。听的时候留意第一个音和最后一个音：两个人是站在一起，还是隔着一段？",
+  "listen_title": "演示：给 Dona nobis pacem 配第二条线",
+  "listen_note": "主声部用 01-01 里写过的原创旋律 Dona nobis pacem，按两种办法配上第二条线。这不是 Rex celi 的曲调，是本站新写的演示，两版主声部完全一样，差别只在第一个音和最后一个音。",
   "listen_figure": {
     "src": "exercise.svg",
     "alt": "两版练习的音符图。A 版第二条线每个音都在主声部下方四度；B 版首尾两个音和主声部同音，中间隔四度。"
@@ -31,8 +31,8 @@
       "project": "sketches/b-rule.muser.json"
     }
   ],
-  "extras_title": "单听主声部",
-  "extras_note": "两版共用的主声部单独唱一遍。三个工程都用 muser 0.8.0-dev：主声部男高音、第二条线男低音，各 3 人齐唱（<code>singers: 3</code>），拉丁语演唱，毕达哥拉斯律（<code>tuning: pythagorean</code>），四度和五度都是纯的。",
+  "extras_title": "更多演示",
+  "extras_note": "四个工程都用 muser 0.8.0-dev：上声部男高音、下声部男低音，各 3 人齐唱（<code>singers: 3</code>），拉丁语演唱，毕达哥拉斯律（<code>tuning: pythagorean</code>），四度和五度都是纯的。",
   "extras": [
     {
       "label": "1",
@@ -40,6 +40,13 @@
       "note": "<i>Dona nobis pacem</i>：D F G F，pa 在 G A G 上，cem 落回 D。",
       "audio": "sketches/principal.mp3",
       "project": "sketches/principal.muser.json"
+    },
+    {
+      "label": "4",
+      "title": "四度与三个全音",
+      "note": "下面的 F 不动，上面先唱 B♭（四度），再唱 B（三个全音）。书上说第二条线不往「第四音」以下走，就是为了避开后面这个音程。",
+      "audio": "sketches/fourth-tritone.mp3",
+      "project": "sketches/fourth-tritone.muser.json"
     }
   ],
   "muser_prompt": "请用 muser 写一段约 10 秒的早期奥尔加农练习，两轨：主声部用 yinse.voice.tenor，第二条线用 yinse.voice.bass，都把 instrument_params 的 language 设为 latin、singers 设为 3，项目的 tuning 用 pythagorean。\n\n主声部唱 Dona nobis pacem：D F G F，然后 pa 在 G A G 三个音上，cem 落回 D。第二条线在主声部下方四度跟着唱，但第一个音和最后一个音与主声部同音，而且不低于 C。\n\n请保存 .muser.json 工程，校验后导出 WAV，告诉我两个声部在哪几个音上是四度、哪几个音上是同音。",

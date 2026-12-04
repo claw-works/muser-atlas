@@ -1,0 +1,44 @@
+{
+  "name": "四度与三个全音",
+  "tempo": 60,
+  "tuning": {
+    "scale": "pythagorean",
+    "key": "D"
+  },
+  "tracks": [
+    {
+      "name": "上声部",
+      "instrument": "yinse.voice.tenor",
+      "pan": -0.2,
+      "instrument_params": {
+        "language": "latin",
+        "singers": 3,
+        "vibrato_depth": 6
+      },
+      "clips": [
+        {
+          "start": 0,
+          "length": 6,
+          "abc": "L:1/4\nK:C\n_B2 z =B2 z\nw: a + a"
+        }
+      ]
+    },
+    {
+      "name": "下声部",
+      "instrument": "yinse.voice.bass",
+      "pan": 0.2,
+      "instrument_params": {
+        "language": "latin",
+        "singers": 3,
+        "vibrato_depth": 6
+      },
+      "clips": [
+        {
+          "start": 0,
+          "length": 6,
+          "abc": "L:1/4\nK:C\nF2 z F2 z\nw: a + a"
+        }
+      ]
+    }
+  ]
+}
