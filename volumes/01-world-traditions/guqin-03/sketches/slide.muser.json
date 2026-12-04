@@ -1,0 +1,53 @@
+{
+ "name": "slide",
+ "description": "按九徽弹响后，左手往上滑到八徽（谱里的「上」）。原创演示。",
+ "tempo": 60,
+ "tuning": {
+  "scale": "just",
+  "key": "C"
+ },
+ "tracks": [
+  {
+   "instrument": "yinse.pluck.guqin",
+   "instrument_params": {
+    "vibrato": 0,
+    "sympathetic": 0.18
+   },
+   "name": "古琴 guqin",
+   "gain_db": 10.5,
+   "clips": [
+    {
+     "start": 0,
+     "length": 5,
+     "notes": [
+      {
+       "pitch": 43,
+       "start": 0.0,
+       "length": 4.5,
+       "velocity": 0.82,
+       "technique": "pressed",
+       "bend": [
+        [
+         0,
+         0
+        ],
+        [
+         1.2,
+         0
+        ],
+        [
+         2.1,
+         1.82
+        ],
+        [
+         4.5,
+         1.82
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

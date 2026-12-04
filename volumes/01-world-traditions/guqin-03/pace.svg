@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Noto Sans CJK SC, PingFang SC, sans-serif">
+<rect width="640" height="330" fill="#f2eee3"/>
+<text x="18" y="68" font-family="Georgia, serif" font-style="italic" font-size="38" fill="#ac382e">A</text>
+<text x="18" y="100" font-size="18" fill="#5d5f55">每个音一拍</text>
+<rect x="116.0" y="59.6" width="25.4" height="12" rx="6" fill="#2c6f6b"/>
+<rect x="145.9" y="37.2" width="25.4" height="12" rx="6" fill="#2c6f6b"/>
+<rect x="175.8" y="46.8" width="25.4" height="12" rx="6" fill="#2c6f6b"/>
+<rect x="205.6" y="53.2" width="25.4" height="12" rx="6" fill="#2c6f6b"/>
+<rect x="235.5" y="59.6" width="25.4" height="12" rx="6" fill="#2c6f6b"/>
+<rect x="265.4" y="75.6" width="25.4" height="12" rx="6" fill="#ac382e"/>
+<rect x="295.3" y="75.6" width="25.4" height="12" rx="6" fill="#ac382e"/>
+<path d="M305.8 75.6 L316.2 68.6 L320.7 68.6" fill="none" stroke="#ac382e" stroke-width="3"/>
+<rect x="325.2" y="85.2" width="25.4" height="12" rx="6" fill="#262a24"/>
+<rect x="355.1" y="98.0" width="25.4" height="12" rx="6" fill="#262a24"/>
+<rect x="384.9" y="114.0" width="86.6" height="12" rx="6" fill="#262a24"/>
+<rect x="384.9" y="75.6" width="86.6" height="12" rx="6" fill="#262a24"/>
+<line x1="116" y1="136" x2="624" y2="136" stroke="#ccc6b6" stroke-width="1.5"/>
+<text x="18" y="196" font-family="Georgia, serif" font-style="italic" font-size="38" fill="#ac382e">B</text>
+<text x="18" y="228" font-size="18" fill="#5d5f55">斟酌着弹</text>
+<rect x="116.0" y="187.6" width="41.8" height="12" rx="6" fill="#2c6f6b"/>
+<rect x="163.8" y="165.2" width="22.4" height="12" rx="6" fill="#2c6f6b"/>
+<rect x="190.7" y="174.8" width="16.4" height="12" rx="6" fill="#2c6f6b"/>
+<rect x="211.6" y="181.2" width="35.8" height="12" rx="6" fill="#2c6f6b"/>
+<rect x="253.5" y="187.6" width="68.7" height="12" rx="6" fill="#2c6f6b"/>
+<rect x="331.2" y="203.6" width="29.9" height="12" rx="6" fill="#ac382e"/>
+<rect x="367.0" y="203.6" width="59.8" height="12" rx="6" fill="#ac382e"/>
+<path d="M382.0 203.6 L414.8 196.6 L426.8 196.6" fill="none" stroke="#ac382e" stroke-width="3"/>
+<rect x="432.8" y="213.2" width="19.4" height="12" rx="6" fill="#262a24"/>
+<rect x="456.7" y="226.0" width="41.8" height="12" rx="6" fill="#262a24"/>
+<rect x="504.5" y="242.0" width="116.5" height="12" rx="6" fill="#262a24"/>
+<rect x="504.5" y="203.6" width="116.5" height="12" rx="6" fill="#262a24"/>
+<line x1="116" y1="264" x2="624" y2="264" stroke="#ccc6b6" stroke-width="1.5"/>
+<text x="116.0" y="286" font-size="18" text-anchor="middle" fill="#5d5f55">0 秒</text>
+<text x="235.5" y="286" font-size="18" text-anchor="middle" fill="#5d5f55">4 秒</text>
+<text x="355.1" y="286" font-size="18" text-anchor="middle" fill="#5d5f55">8 秒</text>
+<text x="474.6" y="286" font-size="18" text-anchor="middle" fill="#5d5f55">12 秒</text>
+<text x="594.1" y="286" font-size="18" text-anchor="middle" fill="#5d5f55">16 秒</text>
+<rect x="116" y="306" width="26" height="12" rx="6" fill="#2c6f6b"/>
+<text x="150" y="317" font-size="18" fill="#262a24">泛音</text>
+<rect x="216" y="306" width="26" height="12" rx="6" fill="#ac382e"/>
+<text x="250" y="317" font-size="18" fill="#262a24">按音（↗ 往上滑）</text>
+<rect x="442" y="306" width="26" height="12" rx="6" fill="#262a24"/>
+<text x="476" y="317" font-size="18" fill="#262a24">散音</text>
+</svg>

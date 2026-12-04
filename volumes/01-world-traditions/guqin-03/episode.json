@@ -1,0 +1,60 @@
+{
+  "volume": "卷一 · 世界古典与传统源流",
+  "number": 3,
+  "code": "01-03",
+  "genre": "古琴",
+  "title": "写满字的琴谱",
+  "subtitle": "古琴 · 文字谱",
+  "intro": "一卷唐代抄本，四米多长，将近五千字，一个音符也没有：每一句都在说哪根手指、按在哪个徽、弹哪根弦。这是现存最早的古琴谱《碣石调·幽兰》。",
+  "illustration": {
+    "src": "youlan-strip.webp",
+    "alt": "《碣石调·幽兰》卷首：竖写的汉字从右往左排开，题目、序，然后是正文。"
+  },
+  "listen_title": "演示：同一句，两种弹法",
+  "listen_note": "一句原创短句，不是《幽兰》：先在高处弹几个泛音，换成按音并往上滑一个全音，最后两根空弦一起响。A 版每个音一拍；B 版音一样，只是按自己的分寸弹，泛音留着响，换按音前停一下，最后一声久一点。这就是谱上没写、要「消息弹之」的部分。",
+  "listen_figure": {
+    "src": "pace.svg",
+    "alt": "两版演示的音符图。A 版音符间隔一样；B 版同样的音，有的拉长，有的挤近，中间留了空。青色是泛音，红色是按音（带往上滑的记号），黑色是散音。"
+  },
+  "takes": [
+    {
+      "label": "A",
+      "title": "每个音一拍",
+      "note": "每个音隔一秒，平均地弹。",
+      "audio": "sketches/pace-even.mp3",
+      "project": "sketches/pace-even.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "斟酌着弹",
+      "note": "同样的音：泛音留着响，换按音前停一下，滑音慢一点，最后的两根空弦久一点。",
+      "audio": "sketches/pace-free.mp3",
+      "project": "sketches/pace-free.muser.json"
+    }
+  ],
+  "extras_title": "更多演示",
+  "extras_note": "都用 muser 0.8.0-dev 自带的古琴 <code>yinse.pluck.guqin</code>，七根弦按正调定在 C D F G A c d。每个音用 <code>technique</code> 选散音（<code>open</code>）、按音（<code>pressed</code>）或泛音（<code>harmonic</code>），按住以后的滑动用 <code>bend</code>。徽位是弦长的分数，所以工程用以 C 为主音的纯律（<code>tuning: just</code>），四度、五度、八度都是纯的。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "同一根弦，三种声音",
+      "note": "第一弦（宫）：先弹空弦；再按在十徽、九徽、七徽（高四度、五度、八度）；最后轻点七徽、九徽、十徽弹泛音（高八度、十二度、两个八度）。",
+      "audio": "sketches/three-sounds.mp3",
+      "project": "sketches/three-sounds.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "按住，往上走",
+      "note": "按在九徽弹响，左手不离弦，往上滑到八徽：谱里的「上」。",
+      "audio": "sketches/slide.mp3",
+      "project": "sketches/slide.muser.json"
+    }
+  ],
+  "muser_prompt": "请用 muser 写一段约 15 秒的古琴原创小品，只用一轨 yinse.pluck.guqin，项目的 tuning 用 just、key 为 C，instrument_params 里把 vibrato 设为 0。\n\n先在高处弹四五个泛音（音符的 technique 设为 harmonic），再换成按音（technique 设为 pressed），其中一个按音弹响以后用 bend 往上滑一个全音，最后用两根空弦（technique 设为 open）一起收尾。不要每个音一拍：泛音留着响，换按音前停一下，最后一声留长一点。\n\n请保存 .muser.json 工程，校验后导出 WAV，告诉我哪几个音是泛音、哪个音上有滑音。",
+  "bilibili_url": null,
+  "credits": [
+    "手稿影像：东京国立博物馆藏《碣石调幽兰第五》（TB-1393，国宝），出典 <a href=\"https://colbase.nich.go.jp/collection_items/tnm/TB-1393\">ColBase（国立文化财机构所藏品统合检索系统）</a>；本站裁切、缩放并加标注。",
+    "录文：<a href=\"https://zh.wikisource.org/wiki/%E7%A2%A3%E7%9F%B3%E8%AA%BF%E5%B9%BD%E8%98%AD\">维基文库《碣石调幽兰》</a>，与原卷影像对读；序的中译为本站转述。",
+    "试听与工程由 <a href=\"https://github.com/claw-works/muser\">muser</a> 生成，均为本期原创，不是《幽兰》的曲调。"
+  ]
+}

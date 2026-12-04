@@ -1,0 +1,128 @@
+{
+ "name": "pace-even",
+ "description": "原创短句，每个音一拍，平均地弹。不是《幽兰》。",
+ "tempo": 60,
+ "tuning": {
+  "scale": "just",
+  "key": "C"
+ },
+ "tracks": [
+  {
+   "instrument": "yinse.pluck.guqin",
+   "instrument_params": {
+    "vibrato": 0,
+    "sympathetic": 0.18
+   },
+   "name": "古琴 guqin",
+   "gain_db": 4,
+   "clips": [
+    {
+     "start": 0,
+     "length": 13,
+     "notes": [
+      {
+       "pitch": 53,
+       "start": 0,
+       "length": 0.95,
+       "velocity": 0.74,
+       "technique": "harmonic",
+       "harmonic": 2
+      },
+      {
+       "pitch": 60,
+       "start": 1,
+       "length": 0.95,
+       "velocity": 0.74,
+       "technique": "harmonic",
+       "harmonic": 3
+      },
+      {
+       "pitch": 57,
+       "start": 2,
+       "length": 0.95,
+       "velocity": 0.74,
+       "technique": "harmonic",
+       "harmonic": 2
+      },
+      {
+       "pitch": 55,
+       "start": 3,
+       "length": 0.95,
+       "velocity": 0.74,
+       "technique": "harmonic",
+       "harmonic": 2
+      },
+      {
+       "pitch": 53,
+       "start": 4,
+       "length": 0.95,
+       "velocity": 0.74,
+       "technique": "harmonic",
+       "harmonic": 2
+      },
+      {
+       "pitch": 48,
+       "start": 5,
+       "length": 0.95,
+       "velocity": 0.74,
+       "technique": "pressed"
+      },
+      {
+       "pitch": 48,
+       "start": 6,
+       "length": 0.95,
+       "velocity": 0.74,
+       "technique": "pressed",
+       "bend": [
+        [
+         0,
+         0
+        ],
+        [
+         0.35,
+         0
+        ],
+        [
+         0.7,
+         2.04
+        ],
+        [
+         0.95,
+         2.04
+        ]
+       ]
+      },
+      {
+       "pitch": 45,
+       "start": 7,
+       "length": 0.95,
+       "velocity": 0.74,
+       "technique": "open"
+      },
+      {
+       "pitch": 41,
+       "start": 8,
+       "length": 0.95,
+       "velocity": 0.74,
+       "technique": "open"
+      },
+      {
+       "pitch": 36,
+       "start": 9,
+       "length": 3.0,
+       "velocity": 0.74,
+       "technique": "open"
+      },
+      {
+       "pitch": 48,
+       "start": 9,
+       "length": 3.0,
+       "velocity": 0.74,
+       "technique": "open"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

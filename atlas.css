@@ -67,3 +67,5 @@
 .manuscript-story figure.wide {max-width:none}
 .listen-figure {display:block;margin:6px 0 22px;min-height:0;max-width:760px}
 .listen-figure img {display:block;width:100%;height:auto}
+.latin-quote.classic-quote {font:17px/1.85 "Songti SC","Noto Serif CJK SC","STSong",serif;font-style:normal;letter-spacing:.04em}
+.manuscript-story figure.figure-svg {max-width:640px}

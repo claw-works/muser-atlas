@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" font-family="Noto Sans CJK SC, PingFang SC, sans-serif">
+<rect width="640" height="430" fill="#f2eee3"/>
+<rect x="40" y="58" width="574" height="150" rx="40" fill="#e3d6bd" stroke="#ccc6b6" stroke-width="2"/>
+<line x1="590" y1="70" x2="590" y2="196" stroke="#262a24" stroke-width="5"/>
+<line x1="70" y1="80" x2="70" y2="186" stroke="#262a24" stroke-width="5"/>
+<text x="590" y="44" font-size="19" text-anchor="middle" fill="#5d5f55">岳山</text>
+<text x="70" y="44" font-size="19" text-anchor="middle" fill="#5d5f55">龙龈</text>
+<line x1="70" y1="84" x2="590" y2="84" stroke="#262a24" stroke-width="2.40"/>
+<text x="602" y="90" font-size="17" fill="#262a24">宫</text>
+<line x1="70" y1="102" x2="590" y2="102" stroke="#262a24" stroke-width="2.18"/>
+<text x="602" y="108" font-size="17" fill="#262a24">商</text>
+<line x1="70" y1="120" x2="590" y2="120" stroke="#262a24" stroke-width="1.96"/>
+<text x="602" y="126" font-size="17" fill="#262a24">角</text>
+<line x1="70" y1="138" x2="590" y2="138" stroke="#262a24" stroke-width="1.74"/>
+<text x="602" y="144" font-size="17" fill="#262a24">徵</text>
+<line x1="70" y1="156" x2="590" y2="156" stroke="#262a24" stroke-width="1.52"/>
+<text x="602" y="162" font-size="17" fill="#262a24">羽</text>
+<line x1="70" y1="174" x2="590" y2="174" stroke="#262a24" stroke-width="1.30"/>
+<text x="602" y="180" font-size="17" fill="#262a24">文</text>
+<line x1="70" y1="192" x2="590" y2="192" stroke="#262a24" stroke-width="1.08"/>
+<text x="602" y="198" font-size="17" fill="#262a24">武</text>
+<circle cx="525.0" cy="68" r="4.5" fill="#fbf8f0" stroke="#262a24" stroke-width="1.5"/>
+<text x="525.0" y="44" font-size="18" text-anchor="middle" fill="#5d5f55">一</text>
+<circle cx="503.3" cy="68" r="4.5" fill="#fbf8f0" stroke="#262a24" stroke-width="1.5"/>
+<circle cx="486.0" cy="68" r="4.5" fill="#fbf8f0" stroke="#262a24" stroke-width="1.5"/>
+<circle cx="460.0" cy="68" r="4.5" fill="#fbf8f0" stroke="#262a24" stroke-width="1.5"/>
+<text x="460.0" y="44" font-size="18" text-anchor="middle" fill="#5d5f55">四</text>
+<circle cx="416.7" cy="68" r="4.5" fill="#fbf8f0" stroke="#262a24" stroke-width="1.5"/>
+<circle cx="382.0" cy="68" r="4.5" fill="#fbf8f0" stroke="#262a24" stroke-width="1.5"/>
+<circle cx="330.0" cy="68" r="6" fill="#ac382e" stroke="#262a24" stroke-width="1.5"/>
+<text x="330.0" y="44" font-size="18" text-anchor="middle" fill="#ac382e">七</text>
+<circle cx="278.0" cy="68" r="4.5" fill="#fbf8f0" stroke="#262a24" stroke-width="1.5"/>
+<circle cx="243.3" cy="68" r="6" fill="#ac382e" stroke="#262a24" stroke-width="1.5"/>
+<text x="243.3" y="44" font-size="18" text-anchor="middle" fill="#ac382e">九</text>
+<circle cx="200.0" cy="68" r="6" fill="#ac382e" stroke="#262a24" stroke-width="1.5"/>
+<text x="200.0" y="44" font-size="18" text-anchor="middle" fill="#ac382e">十</text>
+<circle cx="174.0" cy="68" r="4.5" fill="#fbf8f0" stroke="#262a24" stroke-width="1.5"/>
+<circle cx="156.7" cy="68" r="4.5" fill="#fbf8f0" stroke="#262a24" stroke-width="1.5"/>
+<circle cx="135.0" cy="68" r="4.5" fill="#fbf8f0" stroke="#262a24" stroke-width="1.5"/>
+<text x="135.0" y="44" font-size="18" text-anchor="middle" fill="#5d5f55">十三</text>
+<line x1="330.0" y1="262" x2="590" y2="262" stroke="#2c6f6b" stroke-width="9" stroke-linecap="round"/>
+<line x1="330.0" y1="74" x2="330.0" y2="258" stroke="#2c6f6b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="338.0" y="250" font-size="20" fill="#262a24">按七徽：剩 1/2，高八度</text>
+<line x1="243.3" y1="312" x2="590" y2="312" stroke="#2c6f6b" stroke-width="9" stroke-linecap="round"/>
+<line x1="243.3" y1="74" x2="243.3" y2="308" stroke="#2c6f6b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="251.3" y="300" font-size="20" fill="#262a24">按九徽：剩 2/3，高五度</text>
+<line x1="200.0" y1="362" x2="590" y2="362" stroke="#2c6f6b" stroke-width="9" stroke-linecap="round"/>
+<line x1="200.0" y1="74" x2="200.0" y2="358" stroke="#2c6f6b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="208.0" y="350" font-size="20" fill="#262a24">按十徽：剩 3/4，高四度</text>
+<text x="24" y="390" font-size="18" fill="#5d5f55">青线是按住以后弹响的那段弦。</text>
+<text x="24" y="416" font-size="18" fill="#5d5f55">轻点同一处弹泛音：七徽高八度，九徽高十二度，十徽高两个八度。</text>
+</svg>

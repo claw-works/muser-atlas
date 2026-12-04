@@ -1,0 +1,80 @@
+{
+ "name": "three-sounds",
+ "description": "同一根弦（第一弦，散音 C2）的三种弹法：散音；按十、九、七徽；泛七、九、十徽。原创演示，纯律。",
+ "tempo": 60,
+ "tuning": {
+  "scale": "just",
+  "key": "C"
+ },
+ "tracks": [
+  {
+   "instrument": "yinse.pluck.guqin",
+   "instrument_params": {
+    "vibrato": 0,
+    "sympathetic": 0.18
+   },
+   "name": "古琴 guqin",
+   "gain_db": 8,
+   "clips": [
+    {
+     "start": 0,
+     "length": 21,
+     "notes": [
+      {
+       "pitch": 36,
+       "start": 0.0,
+       "length": 2.3,
+       "velocity": 0.78,
+       "technique": "open"
+      },
+      {
+       "pitch": 41,
+       "start": 2.6,
+       "length": 2.3,
+       "velocity": 0.78,
+       "technique": "pressed"
+      },
+      {
+       "pitch": 43,
+       "start": 5.2,
+       "length": 2.3,
+       "velocity": 0.78,
+       "technique": "pressed"
+      },
+      {
+       "pitch": 48,
+       "start": 7.8,
+       "length": 2.6,
+       "velocity": 0.76,
+       "technique": "pressed"
+      },
+      {
+       "pitch": 48,
+       "start": 11.4,
+       "length": 2.4,
+       "velocity": 0.8,
+       "technique": "harmonic",
+       "harmonic": 2
+      },
+      {
+       "pitch": 55,
+       "start": 14.0,
+       "length": 2.4,
+       "velocity": 0.8,
+       "technique": "harmonic",
+       "harmonic": 3
+      },
+      {
+       "pitch": 60,
+       "start": 16.6,
+       "length": 3.2,
+       "velocity": 0.8,
+       "technique": "harmonic",
+       "harmonic": 4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
