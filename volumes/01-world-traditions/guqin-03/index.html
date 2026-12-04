@@ -17,7 +17,17 @@
     <div><p class="chapter-meta">01-03 · 卷一 · 世界古典与传统源流</p><h1>一首四米长的琴曲<span class="subtitle">古琴 · 文字谱</span></h1><p class="lede">一卷唐代抄本，四米多长，将近五千字，一个音符也没有：每一句都在说哪根手指、按在哪个徽、弹哪根弦。这是现存最早的古琴谱《碣石调·幽兰》。</p></div>
     <img class="chapter-art" src="youlan-strip.webp" alt="《碣石调·幽兰》卷首：竖写的汉字从右往左排开，题目、序，然后是正文。">
   </section>
-  
+  <section class="watch" aria-labelledby="watch-title">
+    <div class="volume"><span>视频讲解</span><h2 id="watch-title">先看一遍</h2></div>
+    <div class="watch-row">
+      <div class="player"><iframe src="https://player.bilibili.com/player.html?bvid=BV1myk4zLEq7&amp;page=1&amp;autoplay=0&amp;high_quality=1"
+        title="视频：一首四米长的琴曲" loading="lazy" allowfullscreen
+        sandbox="allow-scripts allow-same-origin allow-popups allow-presentation"></iframe></div>
+      <div class="watch-side"><p>蟹老师和虾小弟一起展开这卷谱：丘公为什么不肯轻易教人，第一句怎么读，徽位为什么是分数，减字谱怎么省纸，最后用一句原创短句弹两种节奏。6 分 51 秒。</p>
+        <ol class="chapters"><li><a href="https://www.bilibili.com/video/BV1myk4zLEq7?t=0"><time>00:00</time>片头</a></li><li><a href="https://www.bilibili.com/video/BV1myk4zLEq7?t=16"><time>00:16</time>一卷四米长的琴谱</a></li><li><a href="https://www.bilibili.com/video/BV1myk4zLEq7?t=47"><time>00:47</time>丘公和《幽兰》</a></li><li><a href="https://www.bilibili.com/video/BV1myk4zLEq7?t=100"><time>01:40</time>一名倚兰</a></li><li><a href="https://www.bilibili.com/video/BV1myk4zLEq7?t=137"><time>02:17</time>第一句怎么读</a></li><li><a href="https://www.bilibili.com/video/BV1myk4zLEq7?t=185"><time>03:05</time>徽位就是分数</a></li><li><a href="https://www.bilibili.com/video/BV1myk4zLEq7?t=271"><time>04:31</time>减字谱</a></li><li><a href="https://www.bilibili.com/video/BV1myk4zLEq7?t=308"><time>05:08</time>此弄宜缓，消息弹之</a></li></ol>
+        <p><a class="out" href="https://www.bilibili.com/video/BV1myk4zLEq7">到 B 站观看、评论 ↗</a></p></div>
+    </div>
+  </section>
   <article class="manuscript-story" aria-labelledby="story-title">
   <figure><a href="youlan-opening.webp"><img src="youlan-opening.webp" loading="lazy" width="1240" height="1473" alt="一卷竖写的汉字，从右往左读：标题「碣石調幽蘭序 一名倚蘭」，一段序，然后是「幽蘭第五」和正文。点击放大。"></a><figcaption>《碣石调·幽兰第五》卷首，东京国立博物馆藏，国宝。从右往左：题目、序、「幽兰第五」，然后正文开始。点击图片可放大。</figcaption></figure>
   <div><h2 id="story-title">一卷四米长的琴谱</h2>
@@ -93,7 +103,15 @@
       <div><a download href="sketches/slide.muser.json">下载工程 ↓</a><a download href="sketches/slide.mp3">MP3 ↓</a></div>
     </article></div>
   </section>
-  
+  <section class="bgm" aria-labelledby="bgm-title">
+    <div class="volume"><h2 id="bgm-title">本集配乐</h2></div>
+    <div class="bgm-row">
+      <div><p>F 五声音阶，慢而疏：大提琴组持续空五度，每两小节换一次；古琴每小节弹一下，单数小节是散音，双数小节是高处的泛音；洞箫唱两句慢旋律，前后各两遍，中间留出只有古琴和大提琴的段落。约 6 分半，视频里一直垫在底下。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐；古琴用的是 muser 自带的 <code>yinse.pluck.guqin</code>，不用另装。</p>
+        
+        <div class="downloads"><a download href="music/bgm.muser.json">下载工程 ↓</a></div></div>
+      <div class="needs"><strong>先装好乐器</strong><code>muser yinse install bow/vsco/cellos blow/cloudbeer/xiao</code></div>
+    </div>
+  </section>
   <section class="prompt-section" aria-labelledby="prompt-title">
     <div class="volume"><h2 id="prompt-title">muser 提示词</h2></div>
     <p>复制下面这段话，发给已安装 muser 的 AI 助手。</p>
@@ -103,7 +121,7 @@
 
 请保存 .muser.json 工程，校验后导出 WAV，告诉我哪几个音是泛音、哪个音上有滑音。</blockquote>
   </section>
-  <section class="credits" aria-labelledby="credits-title"><h2 id="credits-title">出处</h2><ul><li>手稿影像：东京国立博物馆藏《碣石调幽兰第五》（TB-1393，国宝），出典 <a href="https://colbase.nich.go.jp/collection_items/tnm/TB-1393">ColBase（国立文化财机构所藏品统合检索系统）</a>；本站裁切、缩放并加标注。</li><li>录文：<a href="https://zh.wikisource.org/wiki/%E7%A2%A3%E7%9F%B3%E8%AA%BF%E5%B9%BD%E8%98%AD">维基文库《碣石调幽兰》</a>，与原卷影像对读；序的中译为本站转述。</li><li>减字谱书影：《神奇秘谱》所收《广陵散》，朱权编，<a href="https://commons.wikimedia.org/wiki/File:Guangling_San.png">维基共享资源 File:Guangling San.png</a>（公有领域）。减字的例子据<a href="https://zh.wikipedia.org/wiki/%E5%87%8F%E5%AD%97%E8%B0%B1">维基百科「减字谱」</a>条目。</li><li>试听与工程由 <a href="https://github.com/claw-works/muser">muser</a> 生成，均为本期原创，不是《幽兰》的曲调。</li></ul></section>
+  <section class="credits" aria-labelledby="credits-title"><h2 id="credits-title">出处</h2><ul><li>手稿影像：东京国立博物馆藏《碣石调幽兰第五》（TB-1393，国宝），出典 <a href="https://colbase.nich.go.jp/collection_items/tnm/TB-1393">ColBase（国立文化财机构所藏品统合检索系统）</a>；本站裁切、缩放并加标注。</li><li>录文：<a href="https://zh.wikisource.org/wiki/%E7%A2%A3%E7%9F%B3%E8%AA%BF%E5%B9%BD%E8%98%AD">维基文库《碣石调幽兰》</a>，与原卷影像对读；序的中译为本站转述。</li><li>孔子见兰的故事：东汉蔡邕（传）<a href="https://zh.wikisource.org/wiki/%E7%90%B4%E6%93%8D_(%E8%94%A1%E9%82%95)">《琴操 · 猗兰操》</a>（维基文库）。</li><li>减字谱书影：《神奇秘谱》所收《广陵散》，朱权编，<a href="https://commons.wikimedia.org/wiki/File:Guangling_San.png">维基共享资源 File:Guangling San.png</a>（公有领域）。减字的例子据<a href="https://zh.wikipedia.org/wiki/%E5%87%8F%E5%AD%97%E8%B0%B1">维基百科「减字谱」</a>条目。</li><li>蟹老师、虾小弟的声音为 AI 克隆；演示、工程与配乐由 <a href="https://github.com/claw-works/muser">muser</a> 生成，均为本期原创，不是《幽兰》的曲调；配乐乐器来自 muser 自带的古琴和 <a href="https://github.com/claw-works/muser-yinse">muser-yinse</a>（VSCO 2 CE 大提琴组、洞箫，CC0）。</li></ul></section>
 </main>
 </body>
 </html>

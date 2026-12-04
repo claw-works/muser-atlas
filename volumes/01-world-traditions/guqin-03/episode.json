@@ -50,12 +50,54 @@
       "project": "sketches/slide.muser.json"
     }
   ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "F 五声音阶，慢而疏：大提琴组持续空五度，每两小节换一次；古琴每小节弹一下，单数小节是散音，双数小节是高处的泛音；洞箫唱两句慢旋律，前后各两遍，中间留出只有古琴和大提琴的段落。约 6 分半，视频里一直垫在底下。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐；古琴用的是 muser 自带的 <code>yinse.pluck.guqin</code>，不用另装。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install bow/vsco/cellos blow/cloudbeer/xiao"
+  },
   "muser_prompt": "请用 muser 写一段约 15 秒的古琴原创小品，只用一轨 yinse.pluck.guqin，项目的 tuning 用 just、key 为 C，instrument_params 里把 vibrato 设为 0。\n\n先在高处弹四五个泛音（音符的 technique 设为 harmonic），再换成按音（technique 设为 pressed），其中一个按音弹响以后用 bend 往上滑一个全音，最后用两根空弦（technique 设为 open）一起收尾。不要每个音一拍：泛音留着响，换按音前停一下，最后一声留长一点。\n\n请保存 .muser.json 工程，校验后导出 WAV，告诉我哪几个音是泛音、哪个音上有滑音。",
-  "bilibili_url": null,
+  "bilibili_url": "https://www.bilibili.com/video/BV1myk4zLEq7",
+  "video_note": "蟹老师和虾小弟一起展开这卷谱：丘公为什么不肯轻易教人，第一句怎么读，徽位为什么是分数，减字谱怎么省纸，最后用一句原创短句弹两种节奏。6 分 51 秒。",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      16,
+      "一卷四米长的琴谱"
+    ],
+    [
+      47,
+      "丘公和《幽兰》"
+    ],
+    [
+      100,
+      "一名倚兰"
+    ],
+    [
+      137,
+      "第一句怎么读"
+    ],
+    [
+      185,
+      "徽位就是分数"
+    ],
+    [
+      271,
+      "减字谱"
+    ],
+    [
+      308,
+      "此弄宜缓，消息弹之"
+    ]
+  ],
   "credits": [
     "手稿影像：东京国立博物馆藏《碣石调幽兰第五》（TB-1393，国宝），出典 <a href=\"https://colbase.nich.go.jp/collection_items/tnm/TB-1393\">ColBase（国立文化财机构所藏品统合检索系统）</a>；本站裁切、缩放并加标注。",
     "录文：<a href=\"https://zh.wikisource.org/wiki/%E7%A2%A3%E7%9F%B3%E8%AA%BF%E5%B9%BD%E8%98%AD\">维基文库《碣石调幽兰》</a>，与原卷影像对读；序的中译为本站转述。",
+    "孔子见兰的故事：东汉蔡邕（传）<a href=\"https://zh.wikisource.org/wiki/%E7%90%B4%E6%93%8D_(%E8%94%A1%E9%82%95)\">《琴操 · 猗兰操》</a>（维基文库）。",
     "减字谱书影：《神奇秘谱》所收《广陵散》，朱权编，<a href=\"https://commons.wikimedia.org/wiki/File:Guangling_San.png\">维基共享资源 File:Guangling San.png</a>（公有领域）。减字的例子据<a href=\"https://zh.wikipedia.org/wiki/%E5%87%8F%E5%AD%97%E8%B0%B1\">维基百科「减字谱」</a>条目。",
-    "试听与工程由 <a href=\"https://github.com/claw-works/muser\">muser</a> 生成，均为本期原创，不是《幽兰》的曲调。"
+    "蟹老师、虾小弟的声音为 AI 克隆；演示、工程与配乐由 <a href=\"https://github.com/claw-works/muser\">muser</a> 生成，均为本期原创，不是《幽兰》的曲调；配乐乐器来自 muser 自带的古琴和 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>（VSCO 2 CE 大提琴组、洞箫，CC0）。"
   ]
 }
