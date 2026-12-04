@@ -55,6 +55,10 @@ def render(record):
     fields['root'] = '../' * len(folder.relative_to(ROOT).parts)
     fields['css_version'] = CSS_VERSION
     fields['code'] = escape(data.get('code') or f"第 {data['number']} 集")
+    # Every episode from 01-02 on has a subtitle naming what it is about: 课本里的第二条线 / 奥尔加农 · 早期复调.
+    subtitle = data.get('subtitle', '')
+    fields['subtitle_html'] = f'<span class="subtitle">{escape(subtitle)}</span>' if subtitle else ''
+    fields['page_title'] = escape(data['title'] + (f'：{subtitle}' if subtitle else ''))
     art = data.get('illustration')
     fields['illustration'] = (f'<img class="chapter-art" src="{asset(art["src"])}" '
                               f'alt="{escape(art["alt"])}">') if art else ''
