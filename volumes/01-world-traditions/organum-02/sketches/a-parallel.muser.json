@@ -1,0 +1,44 @@
+{
+  "name": "A 一路平行四度",
+  "tempo": 60,
+  "tuning": {
+    "scale": "pythagorean",
+    "key": "D"
+  },
+  "tracks": [
+    {
+      "name": "主声部 vox principalis",
+      "instrument": "yinse.voice.tenor",
+      "pan": -0.25,
+      "instrument_params": {
+        "language": "latin",
+        "singers": 3,
+        "vibrato_depth": 8
+      },
+      "clips": [
+        {
+          "start": 0,
+          "length": 8,
+          "abc": "L:1/8\nK:C\nD2 F2 G2 F2 | G A G D3 z2 |\nw: Do na no bis pa + + cem"
+        }
+      ]
+    },
+    {
+      "name": "奥尔加农声部 vox organalis",
+      "instrument": "yinse.voice.bass",
+      "pan": 0.25,
+      "instrument_params": {
+        "language": "latin",
+        "singers": 3,
+        "vibrato_depth": 8
+      },
+      "clips": [
+        {
+          "start": 0,
+          "length": 8,
+          "abc": "L:1/8\nK:C\nA,2 C2 D2 C2 | D E D A,3 z2 |\nw: Do na no bis pa + + cem"
+        }
+      ]
+    }
+  ]
+}

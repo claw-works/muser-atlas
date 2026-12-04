@@ -5,6 +5,7 @@
 | 字段 | 内容 |
 | --- | --- |
 | `takes` | 本集的主练习，每个版本一张卡片（试听 + 工程 + MP3） |
+| `listen_figure` | 可选：练习上方的一张图（`src`、`alt`），例如按 muser 导出数据画的音符图 |
 | `extras_title`、`extras_note`、`extras` | 视频里用到的其他示意曲，格式同 `takes` |
 | `bgm` | 本集配乐：`title`、`note`、`project`、`install`（需要先装的 muser-yinse 乐器命令）；`audio` 可选，只能是短片段 |
 | `bilibili_url`、`video_note`、`chapters` | 视频发布后填。页面会嵌入 B 站播放器；`chapters` 是 `[秒, 标题]`，链接到视频对应时间，和 B 站简介的章节一致 |

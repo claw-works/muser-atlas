@@ -57,3 +57,11 @@
 .credits ul {margin:0;padding-left:18px;line-height:1.75}
 .credits a {text-decoration:underline;text-underline-offset:3px}
 @media(max-width:720px){.watch-row,.bgm-row{grid-template-columns:1fr}.chapters a{font-size:14px}}
+
+/* Quoted Latin with its Chinese, a wide figure inside a story, a figure in the listening section. */
+.latin-quote {margin:18px 0;padding:14px 20px;border-left:3px solid var(--red);background:#f2eee3;font:italic 17px/1.75 Georgia,"EB Garamond",serif;color:#3c3f37}
+.latin-quote span {display:block;margin-top:8px;font:15px/1.8 system-ui,"PingFang SC",sans-serif;font-style:normal;color:#52544b}
+.manuscript-story.ladder {grid-template-columns:1fr}
+.manuscript-story figure.wide {max-width:none}
+.listen-figure {display:block;margin:6px 0 22px;min-height:0;max-width:760px}
+.listen-figure img {display:block;width:100%;height:auto}

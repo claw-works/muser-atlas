@@ -61,6 +61,9 @@ def render(record):
     story = folder / 'story.inc.html'
     fields['story'] = story.read_text() if story.is_file() else ''
     fields['recordings'] = '\n'.join(card(t) for t in data['takes'])
+    fig = data.get('listen_figure')
+    fields['listen_figure'] = (f'<figure class="listen-figure"><img src="{asset(fig["src"])}" loading="lazy" '
+                               f'alt="{escape(fig["alt"])}"></figure>') if fig else ''
 
     extras = data.get('extras') or []
     fields['extras'] = '' if not extras else f'''<section class="extras" aria-labelledby="extras-title">
