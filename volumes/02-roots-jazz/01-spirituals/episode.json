@@ -1,0 +1,65 @@
+{
+  "volume": "卷二 · 根源与爵士",
+  "number": 1,
+  "code": "02-01",
+  "genre": "灵歌与劳动歌",
+  "title": "纸上只是一道影子",
+  "subtitle": "灵歌 · 劳动歌",
+  "date": "2026-12-05",
+  "intro": "1867 年，第一本灵歌集在纽约出版，每首歌只印了一条旋律。编者在引言里先认了：纸和铅字，哪怕再找人来唱，也只能留下原样的一道淡淡的影子。五年后，费斯克大学的学生把这些歌编成四个声部，唱给了英国女王。",
+  "illustration": {
+    "src": "two-books.webp",
+    "alt": "上下两段谱。上面是 1867 年《Slave Songs of the United States》第 1 首「Roll, Jordan, Roll」的第一行，一行谱，一条旋律。下面是 1872 年《Jubilee Songs》里「Swing Low, Sweet Chariot」的第一行，上下两行谱，下面那行先是休止，到「Coming for to carry me home」才有音符。"
+  },
+  "listen_title": "演示：一条线，和唱起来的样子",
+  "listen_note": "同一首「Roll, Jordan, Roll」。A 照 1867 年书上印的那一条旋律，一个人从头唱到尾；B 按书的引言描写的样子：领唱的人唱主歌，到副歌众人接进来，稍晚一点，有人低一个八度。B 是示意，书上没有这些声部。都是 muser 合成的，不是当年的唱法。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "书上的一条线",
+      "note": "1867 年第 1 首，主歌、副歌、合唱各一遍。D 大调，2/4，每分钟 72 拍（书里说第 1 首是慢的）。",
+      "audio": "sketches/roll-jordan-1867.mp3",
+      "project": "sketches/roll-jordan-1867.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "领唱和众人",
+      "note": "领唱唱主歌；副歌「Roll, Jordan, roll」由八个人一齐接，另有五个人低八度。众人进来时晚几十毫秒，领唱滑进副歌的第一个字。",
+      "audio": "sketches/roll-jordan-basers.mp3",
+      "project": "sketches/roll-jordan-basers.muser.json"
+    }
+  ],
+  "extras_title": "更多演示",
+  "extras_note": "人声都是 muser 自带的共振峰歌声（<code>yinse.voice.*</code>），<code>language</code> 设为 <code>english</code>，歌词用今天的拼写。一轨里 <code>\"singers\": 8</code> 就是八个人齐唱同一条线，每人的音色、音准和起音都差一点。2/4 拍写成 <code>time_signature</code>；「Swing Low」里「low」上的延长记号用 <code>\"fermata\": true</code>，四个声部一起等。桨声借用 muser-yinse 的 <code>kit/vsco/percussion</code>：大鼓轻轻一下算下桨，低音木鼓加响棒算桨在桨架里响，只是示意。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "一分钟 24 桨",
+      "note": "第 31 首「Michael row the boat ashore」。书里记的划法：两小节一桨，一分钟平均 24 桨，换成速度是每分钟 96 拍。领唱唱一句，众人接「Hallelujah」，唱四段。",
+      "audio": "sketches/michael-row-24.mp3",
+      "project": "sketches/michael-row-24.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "船重时，一分钟 16 桨",
+      "note": "同一首，按渡船最慢的 16 桨，每分钟 64 拍。书里说船重、逆潮的时候就唱这首。",
+      "audio": "sketches/michael-row-16.mp3",
+      "project": "sketches/michael-row-16.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "1872 年的四个声部",
+      "note": "《Jubilee Songs》第 6 页「Swing Low, Sweet Chariot」的副歌，照谱上的女高、女低、男高、男低四声部，每部两三个人。「Swing low, sweet chariot」只有上面两个声部，「Coming for to carry me home」四个声部一起进来。F 大调，每分钟 56 拍。不是费斯克禧年歌手的唱法。",
+      "audio": "sketches/swing-low-1872.mp3",
+      "project": "sketches/swing-low-1872.muser.json"
+    }
+  ],
+  "muser_prompt": "请用 muser 做一段叫和应（call and response）的灵歌示意：2/4 拍，每分钟 72 拍，D 大调。\n\n一轨 yinse.voice.alto 做领唱，instrument_params 里 language 设为 english，唱主歌「My brother sitting on the tree of life, and he heard when Jordan roll」；接着副歌「Roll, Jordan, roll」三遍，由另一轨 yinse.voice.alto 唱，instrument_params 里 singers 设为 8，每个音晚 0.06 拍进来；再加一轨 yinse.voice.tenor，singers 设为 5，低一个八度跟着副歌。一个多音节的词，第一个音写整个词，后面的音写 +。每句开头标 breath。\n\n请保存 .muser.json 工程，校验后导出 WAV，告诉我领唱和众人各唱了几个音。",
+  "credits": [
+    "曲谱影像：William Francis Allen、Charles Pickard Ware、Lucy McKim Garrison 编《Slave Songs of the United States》，New York: A. Simpson & Co., 1867；Smithsonian Libraries 藏本，经 Internet Archive 与<a href=\"https://commons.wikimedia.org/wiki/File:Slave_songs_of_the_United_States_(IA_slavesongsofunit00alle).pdf\">维基共享资源</a>（公有领域）；本站裁切，引言上的红线为本站所加。",
+    "《Jubilee Songs, as sung by the Jubilee Singers of Fisk University》，New York: Biglow & Main, 1872，记谱 Theodore F. Seward；Emory University 藏本，经 Internet Archive 与<a href=\"https://commons.wikimedia.org/wiki/File:Jubilee_songs_-_as_sung_by_the_Jubilee_singers_of_Fisk_university_(Nashville,_Tenn.)_under_the_auspices_of_the_American_Missionary_Association_(IA_29208201.4853.emory.edu).pdf\">维基共享资源</a>（公有领域）；本站裁切，序上的红线为本站所加。",
+    "巡演经过：J. B. T. Marsh《The Story of the Jubilee Singers; with their Songs》，Boston: Houghton, Mifflin, 1881，<a href=\"https://archive.org/details/cu31924022492304\">Internet Archive</a>（Cornell University Library，美国境内无已知版权限制）；本站转述。",
+    "1909 年录音：Fisk University Jubilee Quartet「Swing Low, Sweet Chariot」，Victor 16453，1909 年 12 月 1 日录于新泽西 Camden，<a href=\"https://www.loc.gov/item/jukebox-128141/\">美国国会图书馆 National Jukebox</a>；<a href=\"https://commons.wikimedia.org/wiki/File:Swing_Low,_Sweet_Chariot_-_Fisk_Jubilee_Singers_(1909).mp3\">维基共享资源</a>（公有领域）。本站不转载录音，请到原处收听。",
+    "演示由 <a href=\"https://github.com/claw-works/muser\">muser</a> 合成，人声是 muser 自带的歌声；桨声来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a> 的 VSCO 2 CE 打击乐（CC0）。谱是本站从扫描页上逐音读的，读法见各段的说明。"
+  ]
+}

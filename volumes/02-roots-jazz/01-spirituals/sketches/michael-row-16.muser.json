@@ -1,0 +1,666 @@
+{
+ "name": "michael-row-16",
+ "description": "《Slave Songs of the United States》（1867）第 31 首「Michael row the boat ashore」。按书里记的划法：两小节一桨，第一小节下桨，第二小节桨在桨架里响；一分钟 16 桨，♩=64。领唱唱一句，众人接 Hallelujah。桨声是示意。muser 合成的示意，不是当年的唱法。",
+ "tempo": 64,
+ "time_signature": {
+  "numerator": 2,
+  "denominator": 4
+ },
+ "lyrics": "Michael row the boat ashore\nBrother lend a helping hand\nSister help to trim that boat\nJordan stream is wide and deep",
+ "tracks": [
+  {
+   "name": "领唱 leader",
+   "instrument": "yinse.voice.tenor",
+   "gain_db": 5.7,
+   "instrument_params": {
+    "language": "english",
+    "vibrato_depth": 18,
+    "jitter": 0.5
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 28.485,
+     "notes": [
+      {
+       "pitch": 63,
+       "start": 0.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Michael",
+       "breath": true
+      },
+      {
+       "pitch": 67,
+       "start": 0.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 1.0,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "row"
+      },
+      {
+       "pitch": 67,
+       "start": 1.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "the"
+      },
+      {
+       "pitch": 70,
+       "start": 2.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "boat"
+      },
+      {
+       "pitch": 70,
+       "start": 2.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "ashore"
+      },
+      {
+       "pitch": 70,
+       "start": 3.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 63,
+       "start": 8.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Brother",
+       "breath": true
+      },
+      {
+       "pitch": 67,
+       "start": 8.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 9.0,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "lend"
+      },
+      {
+       "pitch": 67,
+       "start": 9.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "a"
+      },
+      {
+       "pitch": 70,
+       "start": 10.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "helping"
+      },
+      {
+       "pitch": 70,
+       "start": 10.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 11.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "hand"
+      },
+      {
+       "pitch": 63,
+       "start": 16.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Sister",
+       "breath": true
+      },
+      {
+       "pitch": 67,
+       "start": 16.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 17.0,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "help"
+      },
+      {
+       "pitch": 67,
+       "start": 17.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "to"
+      },
+      {
+       "pitch": 70,
+       "start": 18.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "trim"
+      },
+      {
+       "pitch": 70,
+       "start": 18.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "that"
+      },
+      {
+       "pitch": 70,
+       "start": 19.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "boat"
+      },
+      {
+       "pitch": 63,
+       "start": 24.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Jordan",
+       "breath": true
+      },
+      {
+       "pitch": 67,
+       "start": 24.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 25.0,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "stream"
+      },
+      {
+       "pitch": 67,
+       "start": 25.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "is"
+      },
+      {
+       "pitch": 70,
+       "start": 26.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "wide"
+      },
+      {
+       "pitch": 70,
+       "start": 26.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "and"
+      },
+      {
+       "pitch": 70,
+       "start": 27.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "deep"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "众人 everyone",
+   "instrument": "yinse.voice.tenor",
+   "gain_db": 4.7,
+   "instrument_params": {
+    "language": "english",
+    "vibrato_depth": 18,
+    "jitter": 0.5,
+    "singers": 8
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 33.02,
+     "notes": [
+      {
+       "pitch": 67,
+       "start": 4.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Hallelujah",
+       "breath": true
+      },
+      {
+       "pitch": 70,
+       "start": 4.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 5.05,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 7.05,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 12.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Hallelujah",
+       "breath": true
+      },
+      {
+       "pitch": 70,
+       "start": 12.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 13.05,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 15.05,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 20.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Hallelujah",
+       "breath": true
+      },
+      {
+       "pitch": 70,
+       "start": 20.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 21.05,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 23.05,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 28.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Hallelujah",
+       "breath": true
+      },
+      {
+       "pitch": 70,
+       "start": 28.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 29.05,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 31.05,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "众人（高）everyone, high",
+   "instrument": "yinse.voice.alto",
+   "gain_db": 1.7,
+   "instrument_params": {
+    "language": "english",
+    "vibrato_depth": 18,
+    "jitter": 0.5,
+    "singers": 6
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 33.02,
+     "notes": [
+      {
+       "pitch": 67,
+       "start": 4.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Hallelujah",
+       "breath": true
+      },
+      {
+       "pitch": 70,
+       "start": 4.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 5.05,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 7.05,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 12.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Hallelujah",
+       "breath": true
+      },
+      {
+       "pitch": 70,
+       "start": 12.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 13.05,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 15.05,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 20.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Hallelujah",
+       "breath": true
+      },
+      {
+       "pitch": 70,
+       "start": 20.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 21.05,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 23.05,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 28.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Hallelujah",
+       "breath": true
+      },
+      {
+       "pitch": 70,
+       "start": 28.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 29.05,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 70,
+       "start": 31.05,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "桨 oars",
+   "instrument": "yinse:kit/vsco/percussion",
+   "gain_db": 1.7,
+   "instrument_params": {
+    "bass_drum": {
+     "tone": 0.15,
+     "decay": 0.5
+    },
+    "log_drum_low": {
+     "level": 0.8
+    }
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 34,
+     "notes": [
+      {
+       "pitch": 36,
+       "start": 1,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 77,
+       "start": 3,
+       "length": 0.25,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 76,
+       "start": 3.12,
+       "length": 0.25,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 36,
+       "start": 5,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 77,
+       "start": 7,
+       "length": 0.25,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 76,
+       "start": 7.12,
+       "length": 0.25,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 36,
+       "start": 9,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 77,
+       "start": 11,
+       "length": 0.25,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 76,
+       "start": 11.120000000000001,
+       "length": 0.25,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 36,
+       "start": 13,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 77,
+       "start": 15,
+       "length": 0.25,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 76,
+       "start": 15.120000000000001,
+       "length": 0.25,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 36,
+       "start": 17,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 77,
+       "start": 19,
+       "length": 0.25,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 76,
+       "start": 19.12,
+       "length": 0.25,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 36,
+       "start": 21,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 77,
+       "start": 23,
+       "length": 0.25,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 76,
+       "start": 23.12,
+       "length": 0.25,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 36,
+       "start": 25,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 77,
+       "start": 27,
+       "length": 0.25,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 76,
+       "start": 27.12,
+       "length": 0.25,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 36,
+       "start": 29,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 77,
+       "start": 31,
+       "length": 0.25,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 76,
+       "start": 31.12,
+       "length": 0.25,
+       "velocity": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

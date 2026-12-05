@@ -1,0 +1,950 @@
+{
+ "name": "roll-jordan-basers",
+ "description": "同一首，按 1867 年引言的描写做的示意：领唱唱主歌，副歌时众人接进来（稍晚一点，有人低八度）。不是复原，书上没有这些声部。muser 合成的示意，不是当年的唱法。",
+ "tempo": 72,
+ "time_signature": {
+  "numerator": 2,
+  "denominator": 4
+ },
+ "lyrics": "My brother sitting on the tree of life, and he heard when Jordan roll\nRoll, Jordan, roll, Jordan, roll, Jordan, roll\nO march the angel march, O march the angel march\nO my soul arise in heaven, Lord, for to hear when Jordan roll",
+ "tracks": [
+  {
+   "name": "领唱 leader",
+   "instrument": "yinse.voice.alto",
+   "gain_db": 4.9,
+   "instrument_params": {
+    "language": "english",
+    "vibrato_depth": 18,
+    "jitter": 0.5
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 32.47,
+     "notes": [
+      {
+       "pitch": 69,
+       "start": 0.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "My",
+       "breath": true
+      },
+      {
+       "pitch": 74,
+       "start": 0.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "brother"
+      },
+      {
+       "pitch": 74,
+       "start": 0.75,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 74,
+       "start": 1.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "sitting"
+      },
+      {
+       "pitch": 74,
+       "start": 1.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 78,
+       "start": 2.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "on"
+      },
+      {
+       "pitch": 76,
+       "start": 2.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "the"
+      },
+      {
+       "pitch": 74,
+       "start": 2.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "tree"
+      },
+      {
+       "pitch": 74,
+       "start": 3.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "of"
+      },
+      {
+       "pitch": 74,
+       "start": 3.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "life"
+      },
+      {
+       "pitch": 69,
+       "start": 4.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "and"
+      },
+      {
+       "pitch": 71,
+       "start": 4.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "he"
+      },
+      {
+       "pitch": 72,
+       "start": 4.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "heard"
+      },
+      {
+       "pitch": 72,
+       "start": 4.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 5.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "when"
+      },
+      {
+       "pitch": 71,
+       "start": 5.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Jordan"
+      },
+      {
+       "pitch": 71,
+       "start": 6.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 69,
+       "start": 6.5,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "roll"
+      },
+      {
+       "pitch": 66,
+       "start": 7.5,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 66,
+       "start": 16.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "O",
+       "breath": true
+      },
+      {
+       "pitch": 62,
+       "start": 16.5,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "march"
+      },
+      {
+       "pitch": 62,
+       "start": 17.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "the"
+      },
+      {
+       "pitch": 66,
+       "start": 17.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "angel"
+      },
+      {
+       "pitch": 69,
+       "start": 18.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 71,
+       "start": 18.5,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "march"
+      },
+      {
+       "pitch": 71,
+       "start": 20.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "O"
+      },
+      {
+       "pitch": 69,
+       "start": 20.5,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "march"
+      },
+      {
+       "pitch": 69,
+       "start": 21.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "the"
+      },
+      {
+       "pitch": 66,
+       "start": 21.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "angel"
+      },
+      {
+       "pitch": 62,
+       "start": 22.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 64,
+       "start": 22.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "march"
+      },
+      {
+       "pitch": 69,
+       "start": 23.0,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "O"
+      },
+      {
+       "pitch": 66,
+       "start": 24.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "my"
+      },
+      {
+       "pitch": 62,
+       "start": 24.5,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "soul"
+      },
+      {
+       "pitch": 64,
+       "start": 25.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "arise"
+      },
+      {
+       "pitch": 66,
+       "start": 25.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 26.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "in"
+      },
+      {
+       "pitch": 69,
+       "start": 26.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "heaven"
+      },
+      {
+       "pitch": 71,
+       "start": 26.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 69,
+       "start": 27.0,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "Lord"
+      },
+      {
+       "pitch": 67,
+       "start": 28.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "for"
+      },
+      {
+       "pitch": 67,
+       "start": 28.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "to"
+      },
+      {
+       "pitch": 66,
+       "start": 28.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "hear"
+      },
+      {
+       "pitch": 66,
+       "start": 28.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 66,
+       "start": 29.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "when"
+      },
+      {
+       "pitch": 64,
+       "start": 29.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Jordan"
+      },
+      {
+       "pitch": 64,
+       "start": 30.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 30.5,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "roll"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "众人 basers",
+   "instrument": "yinse.voice.alto",
+   "gain_db": 2.9,
+   "instrument_params": {
+    "language": "english",
+    "vibrato_depth": 18,
+    "jitter": 0.5,
+    "singers": 8
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 32.52,
+     "notes": [
+      {
+       "pitch": 67,
+       "start": 8.56,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "Roll",
+       "breath": true,
+       "slide": true
+      },
+      {
+       "pitch": 67,
+       "start": 9.56,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Jordan"
+      },
+      {
+       "pitch": 69,
+       "start": 10.06,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 66,
+       "start": 10.56,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "Roll"
+      },
+      {
+       "pitch": 62,
+       "start": 11.56,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Jordan"
+      },
+      {
+       "pitch": 66,
+       "start": 12.06,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 64,
+       "start": 12.56,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "Roll"
+      },
+      {
+       "pitch": 61,
+       "start": 13.56,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Jordan"
+      },
+      {
+       "pitch": 61,
+       "start": 14.06,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 14.56,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "roll"
+      },
+      {
+       "pitch": 66,
+       "start": 16.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "O",
+       "breath": true
+      },
+      {
+       "pitch": 62,
+       "start": 16.55,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "march"
+      },
+      {
+       "pitch": 62,
+       "start": 17.3,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "the"
+      },
+      {
+       "pitch": 66,
+       "start": 17.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "angel"
+      },
+      {
+       "pitch": 69,
+       "start": 18.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 71,
+       "start": 18.55,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "march"
+      },
+      {
+       "pitch": 71,
+       "start": 20.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "O"
+      },
+      {
+       "pitch": 69,
+       "start": 20.55,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "march"
+      },
+      {
+       "pitch": 69,
+       "start": 21.3,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "the"
+      },
+      {
+       "pitch": 66,
+       "start": 21.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "angel"
+      },
+      {
+       "pitch": 62,
+       "start": 22.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 64,
+       "start": 22.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "march"
+      },
+      {
+       "pitch": 69,
+       "start": 23.05,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "O"
+      },
+      {
+       "pitch": 66,
+       "start": 24.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "my"
+      },
+      {
+       "pitch": 62,
+       "start": 24.55,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "soul"
+      },
+      {
+       "pitch": 64,
+       "start": 25.3,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "arise"
+      },
+      {
+       "pitch": 66,
+       "start": 25.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 26.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "in"
+      },
+      {
+       "pitch": 69,
+       "start": 26.55,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "heaven"
+      },
+      {
+       "pitch": 71,
+       "start": 26.8,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 69,
+       "start": 27.05,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "Lord"
+      },
+      {
+       "pitch": 67,
+       "start": 28.05,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "for"
+      },
+      {
+       "pitch": 67,
+       "start": 28.3,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "to"
+      },
+      {
+       "pitch": 66,
+       "start": 28.55,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "hear"
+      },
+      {
+       "pitch": 66,
+       "start": 28.8,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 66,
+       "start": 29.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "when"
+      },
+      {
+       "pitch": 64,
+       "start": 29.55,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Jordan"
+      },
+      {
+       "pitch": 64,
+       "start": 30.05,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 30.55,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "roll"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "众人低八度 basers, an octave down",
+   "instrument": "yinse.voice.tenor",
+   "gain_db": 0.9,
+   "instrument_params": {
+    "language": "english",
+    "vibrato_depth": 18,
+    "jitter": 0.5,
+    "singers": 5
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 32.55,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 8.6,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "Roll",
+       "breath": true
+      },
+      {
+       "pitch": 55,
+       "start": 9.6,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Jordan"
+      },
+      {
+       "pitch": 57,
+       "start": 10.1,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 54,
+       "start": 10.6,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "Roll"
+      },
+      {
+       "pitch": 50,
+       "start": 11.6,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Jordan"
+      },
+      {
+       "pitch": 54,
+       "start": 12.1,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 52,
+       "start": 12.6,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "Roll"
+      },
+      {
+       "pitch": 49,
+       "start": 13.6,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Jordan"
+      },
+      {
+       "pitch": 49,
+       "start": 14.1,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 50,
+       "start": 14.6,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "roll"
+      },
+      {
+       "pitch": 50,
+       "start": 16.58,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "march",
+       "breath": true
+      },
+      {
+       "pitch": 50,
+       "start": 17.33,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "the"
+      },
+      {
+       "pitch": 54,
+       "start": 17.58,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "angel"
+      },
+      {
+       "pitch": 57,
+       "start": 18.08,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 59,
+       "start": 18.58,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "march"
+      },
+      {
+       "pitch": 59,
+       "start": 20.08,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "O"
+      },
+      {
+       "pitch": 57,
+       "start": 20.58,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "march"
+      },
+      {
+       "pitch": 57,
+       "start": 21.33,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "the"
+      },
+      {
+       "pitch": 54,
+       "start": 21.58,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "angel"
+      },
+      {
+       "pitch": 50,
+       "start": 22.08,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 52,
+       "start": 22.58,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "march"
+      },
+      {
+       "pitch": 57,
+       "start": 23.08,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "O"
+      },
+      {
+       "pitch": 54,
+       "start": 24.08,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "my"
+      },
+      {
+       "pitch": 50,
+       "start": 24.58,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "soul"
+      },
+      {
+       "pitch": 52,
+       "start": 25.33,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "arise"
+      },
+      {
+       "pitch": 54,
+       "start": 25.58,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 55,
+       "start": 26.08,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "in"
+      },
+      {
+       "pitch": 57,
+       "start": 26.58,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "heaven"
+      },
+      {
+       "pitch": 59,
+       "start": 26.83,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 57,
+       "start": 27.08,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "Lord"
+      },
+      {
+       "pitch": 55,
+       "start": 28.08,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "for"
+      },
+      {
+       "pitch": 55,
+       "start": 28.33,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "to"
+      },
+      {
+       "pitch": 54,
+       "start": 28.58,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "hear"
+      },
+      {
+       "pitch": 54,
+       "start": 28.83,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 54,
+       "start": 29.08,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "when"
+      },
+      {
+       "pitch": 52,
+       "start": 29.58,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Jordan"
+      },
+      {
+       "pitch": 52,
+       "start": 30.08,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 50,
+       "start": 30.58,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "roll"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

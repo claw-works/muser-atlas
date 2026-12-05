@@ -1,0 +1,742 @@
+{
+ "name": "swing-low-1872",
+ "description": "《Jubilee Songs》（1872）第 6 页「Swing Low, Sweet Chariot」副歌，按谱上的四个声部：唱「Swing low, sweet chariot」时下面一行谱休止，到「Coming for to carry me home」四声部一起。F 大调，2/4。muser 合成的示意，不是费斯克禧年歌手的唱法。",
+ "tempo": 56,
+ "time_signature": {
+  "numerator": 2,
+  "denominator": 4
+ },
+ "lyrics": "Swing low, sweet chariot, coming for to carry me home\nSwing low, sweet chariot, coming for to carry me home",
+ "tracks": [
+  {
+   "name": "女高 soprano",
+   "instrument": "yinse.voice.soprano",
+   "gain_db": 1.2,
+   "instrument_params": {
+    "language": "english",
+    "vibrato_depth": 18,
+    "jitter": 0.5,
+    "singers": 3
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 16.94,
+     "notes": [
+      {
+       "pitch": 69,
+       "start": 0.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Swing",
+       "breath": true
+      },
+      {
+       "pitch": 65,
+       "start": 0.5,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "low",
+       "fermata": true
+      },
+      {
+       "pitch": 69,
+       "start": 1.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "sweet"
+      },
+      {
+       "pitch": 65,
+       "start": 2.0,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "chariot"
+      },
+      {
+       "pitch": 65,
+       "start": 2.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 3.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 60,
+       "start": 3.25,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 65,
+       "start": 4.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "Coming"
+      },
+      {
+       "pitch": 65,
+       "start": 4.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 65,
+       "start": 4.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "for"
+      },
+      {
+       "pitch": 65,
+       "start": 4.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "to"
+      },
+      {
+       "pitch": 69,
+       "start": 5.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "carry"
+      },
+      {
+       "pitch": 72,
+       "start": 5.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 5.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "me"
+      },
+      {
+       "pitch": 72,
+       "start": 6.0,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "home"
+      },
+      {
+       "pitch": 72,
+       "start": 8.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Swing",
+       "breath": true
+      },
+      {
+       "pitch": 69,
+       "start": 8.5,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "low",
+       "fermata": true
+      },
+      {
+       "pitch": 72,
+       "start": 9.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "sweet"
+      },
+      {
+       "pitch": 65,
+       "start": 10.0,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "chariot"
+      },
+      {
+       "pitch": 65,
+       "start": 10.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 11.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 60,
+       "start": 11.25,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 65,
+       "start": 12.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "Coming"
+      },
+      {
+       "pitch": 65,
+       "start": 12.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 65,
+       "start": 12.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "for"
+      },
+      {
+       "pitch": 65,
+       "start": 12.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "to"
+      },
+      {
+       "pitch": 69,
+       "start": 13.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "carry"
+      },
+      {
+       "pitch": 69,
+       "start": 13.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 13.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "me"
+      },
+      {
+       "pitch": 65,
+       "start": 14.0,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "home"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "女低 alto",
+   "instrument": "yinse.voice.alto",
+   "gain_db": 0.2,
+   "instrument_params": {
+    "language": "english",
+    "vibrato_depth": 18,
+    "jitter": 0.5,
+    "singers": 3
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 16.94,
+     "notes": [
+      {
+       "pitch": 69,
+       "start": 0.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Swing",
+       "breath": true
+      },
+      {
+       "pitch": 65,
+       "start": 0.5,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "low"
+      },
+      {
+       "pitch": 69,
+       "start": 1.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "sweet"
+      },
+      {
+       "pitch": 65,
+       "start": 2.0,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "chariot"
+      },
+      {
+       "pitch": 65,
+       "start": 2.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 3.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 60,
+       "start": 3.25,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 65,
+       "start": 4.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "Coming"
+      },
+      {
+       "pitch": 65,
+       "start": 4.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 65,
+       "start": 4.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "for"
+      },
+      {
+       "pitch": 65,
+       "start": 4.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "to"
+      },
+      {
+       "pitch": 65,
+       "start": 5.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "carry"
+      },
+      {
+       "pitch": 69,
+       "start": 5.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 69,
+       "start": 5.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "me"
+      },
+      {
+       "pitch": 69,
+       "start": 6.0,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "home"
+      },
+      {
+       "pitch": 72,
+       "start": 8.0,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "Swing",
+       "breath": true
+      },
+      {
+       "pitch": 69,
+       "start": 8.5,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "low"
+      },
+      {
+       "pitch": 72,
+       "start": 9.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "sweet"
+      },
+      {
+       "pitch": 65,
+       "start": 10.0,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "chariot"
+      },
+      {
+       "pitch": 65,
+       "start": 10.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 11.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 60,
+       "start": 11.25,
+       "length": 0.728,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 65,
+       "start": 12.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "Coming"
+      },
+      {
+       "pitch": 65,
+       "start": 12.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 65,
+       "start": 12.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "for"
+      },
+      {
+       "pitch": 65,
+       "start": 12.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "to"
+      },
+      {
+       "pitch": 65,
+       "start": 13.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "carry"
+      },
+      {
+       "pitch": 65,
+       "start": 13.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 64,
+       "start": 13.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "me"
+      },
+      {
+       "pitch": 65,
+       "start": 14.0,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "home"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "男高 tenor",
+   "instrument": "yinse.voice.tenor",
+   "gain_db": 0.2,
+   "instrument_params": {
+    "language": "english",
+    "vibrato_depth": 18,
+    "jitter": 0.5,
+    "singers": 3
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 16.94,
+     "notes": [
+      {
+       "pitch": 57,
+       "start": 4.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "Coming",
+       "breath": true
+      },
+      {
+       "pitch": 57,
+       "start": 4.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 57,
+       "start": 4.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "for"
+      },
+      {
+       "pitch": 57,
+       "start": 4.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "to"
+      },
+      {
+       "pitch": 60,
+       "start": 5.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "carry"
+      },
+      {
+       "pitch": 60,
+       "start": 5.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 60,
+       "start": 5.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "me"
+      },
+      {
+       "pitch": 60,
+       "start": 6.0,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "home"
+      },
+      {
+       "pitch": 57,
+       "start": 12.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "Coming",
+       "breath": true
+      },
+      {
+       "pitch": 57,
+       "start": 12.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 57,
+       "start": 12.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "for"
+      },
+      {
+       "pitch": 57,
+       "start": 12.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "to"
+      },
+      {
+       "pitch": 60,
+       "start": 13.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "carry"
+      },
+      {
+       "pitch": 60,
+       "start": 13.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 58,
+       "start": 13.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "me"
+      },
+      {
+       "pitch": 57,
+       "start": 14.0,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "home"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "男低 bass",
+   "instrument": "yinse.voice.bass",
+   "gain_db": 1.2,
+   "instrument_params": {
+    "language": "english",
+    "vibrato_depth": 18,
+    "jitter": 0.5,
+    "singers": 2
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 16.94,
+     "notes": [
+      {
+       "pitch": 53,
+       "start": 4.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "Coming",
+       "breath": true
+      },
+      {
+       "pitch": 53,
+       "start": 4.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 53,
+       "start": 4.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "for"
+      },
+      {
+       "pitch": 53,
+       "start": 4.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "to"
+      },
+      {
+       "pitch": 53,
+       "start": 5.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "carry"
+      },
+      {
+       "pitch": 53,
+       "start": 5.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 53,
+       "start": 5.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "me"
+      },
+      {
+       "pitch": 53,
+       "start": 6.0,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "home"
+      },
+      {
+       "pitch": 53,
+       "start": 12.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "Coming",
+       "breath": true
+      },
+      {
+       "pitch": 53,
+       "start": 12.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 53,
+       "start": 12.5,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "for"
+      },
+      {
+       "pitch": 53,
+       "start": 12.75,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "to"
+      },
+      {
+       "pitch": 48,
+       "start": 13.0,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "carry"
+      },
+      {
+       "pitch": 48,
+       "start": 13.25,
+       "length": 0.242,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 48,
+       "start": 13.5,
+       "length": 0.485,
+       "velocity": 0.7,
+       "lyric": "me"
+      },
+      {
+       "pitch": 53,
+       "start": 14.0,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "home"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
