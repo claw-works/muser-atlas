@@ -90,7 +90,7 @@
 
   <section aria-labelledby="listen-title">
     <div class="volume"><span>昆曲</span><h2 id="listen-title">演示：同一句，有没有板眼</h2></div>
-    <p>「原来姹紫嫣红开遍」这一句。A 只照《遏云阁曲谱》字旁的工尺唱，一个工尺一拍，不管板眼；B 按 He (2022) 对青春版《牡丹亭》的记谱唱，有长有短，多了工尺里没写的经过音和倚音，拍板敲板，板鼓点眼。都比记谱高一个八度。声音是 muser 合成的示意，不是昆曲演员的唱法。</p>
+    <p>「原来姹紫嫣红开遍」这一句。A 只照《遏云阁曲谱》字旁的工尺唱，一个工尺一拍，不管板眼；B 按 He (2022) 对青春版《牡丹亭》的记谱唱，有长有短，「原」上的波音、几个字前的倚音和「来」上的延长记号都照谱例标，还多了工尺里没写的经过音；拍板敲板，板鼓点眼。唱的是本站作者录的声库，由 muser 拼接合成，不是昆曲演员的唱法。</p>
     <figure class="listen-figure"><img src="line.svg" loading="lazy" alt="两版演示的音符图。A 每个音一样长；B 同样的骨架，有的音拖得很长，有的很短，还多出一些经过音和倚音。左边标着工尺。"></figure>
     <div class="recordings"><article class="recording">
       <h3><i>A</i> 只看工尺</h3><p>《遏云阁曲谱》（序 1870）字旁的工尺，一个工尺一拍，不管板眼。按本谱工尺读出的骨干音，不是演员的唱法。</p>
@@ -98,16 +98,16 @@
       <div><a download href="sketches/gongche-plain.muser.json">下载工程 ↓</a><a download href="sketches/gongche-plain.mp3">MP3 ↓</a></div>
     </article>
 <article class="recording">
-      <h3><i>B</i> 按现代记谱</h3><p>He (2022) 记下的青春版唱法：每分钟 32 拍，「来」上有延长；拍板敲每小节第一拍（板），板鼓点其余三拍（眼）。</p>
+      <h3><i>B</i> 按现代记谱</h3><p>He (2022) 记下的青春版唱法：每分钟 32 拍，「来」的长音按延长记号拖到 1.6 倍，鼓板跟着等；拍板敲每小节第一拍（板），板鼓点其余三拍（眼）。</p>
       <audio controls preload="none" aria-label="试听 B · 按现代记谱" src="sketches/zaoluopao-sung.mp3"></audio>
       <div><a download href="sketches/zaoluopao-sung.muser.json">下载工程 ↓</a><a download href="sketches/zaoluopao-sung.mp3">MP3 ↓</a></div>
     </article></div>
   </section>
   <section class="extras" aria-labelledby="extras-title">
     <div class="volume"><h2 id="extras-title">更多演示</h2></div>
-    <p>唱用 muser 0.8.0-dev 自带的共振峰女声 <code>yinse.voice.soprano</code>，<code>language</code> 设为 <code>pinyin</code>，一个字的第一个音写拼音，后面的音写 <code>+</code>（拖腔）。曲笛是 muser-yinse 的 <code>blow/cloudbeer/qudi</code>（CC0），拍板（<code>ban</code>，键 39）和板鼓（<code>bangu</code>，键 40）借用 <code>kit/cloudbeer/jingju-luogu</code>，那是京剧锣鼓的音色，这里只用来示意板和眼。</p>
+    <p>唱用的是 <code>ysvocal:cloudbeer-kunqu</code>：本站作者用 <code>muser voice record</code> 录的声库，只有这一句的八个字，每个字都在 E4 上唱；旋律放在谱例原来的音高（「原」唱 A3），离录音不超过七个半音。这个声库没有公开，下载工程后把 <code>instrument</code> 换成 muser 自带的 <code>yinse.voice.tenor</code> 也能渲染。倚音、波音和延长记号是 muser 0.8.0-dev 的音符标记：<code>"grace": [64]</code>、<code>"mordent": true</code>、<code>"fermata": true</code>，倚音按秒算（唱的约 110 毫秒），落在拍子前面；延长记号把那一段的拍子整体放慢，别的声部一起等。曲笛是 muser-yinse 的 <code>blow/cloudbeer/qudi</code>（CC0），拍板（<code>ban</code>，键 39）和板鼓（<code>bangu</code>，键 40）借用 <code>kit/cloudbeer/jingju-luogu</code>，那是京剧锣鼓的音色，这里只用来示意板和眼。</p>
     <div class="recordings"><article class="recording">
-      <h3><i>1</i> 加一支曲笛</h3><p>同 B，再加一支曲笛跟着唱腔走。昆曲的主奏乐器就是曲笛。</p>
+      <h3><i>1</i> 加一支曲笛</h3><p>同 B，再加一支曲笛，高一个八度跟着唱腔走，倚音、波音也一样。昆曲的主奏乐器就是曲笛。</p>
       <audio controls preload="none" aria-label="试听 1 · 加一支曲笛" src="sketches/zaoluopao-qudi.mp3"></audio>
       <div><a download href="sketches/zaoluopao-qudi.muser.json">下载工程 ↓</a><a download href="sketches/zaoluopao-qudi.mp3">MP3 ↓</a></div>
     </article></div>
@@ -116,13 +116,13 @@
   <section class="prompt-section" aria-labelledby="prompt-title">
     <div class="volume"><h2 id="prompt-title">muser 提示词</h2></div>
     <p>复制下面这段话，发给已安装 muser 的 AI 助手。</p>
-    <blockquote>请用 muser 唱一句昆曲【皂罗袍】的开头「原来姹紫嫣红开遍」：一轨 yinse.voice.soprano，instrument_params 里 language 设为 pinyin。
+    <blockquote>请用 muser 唱一句昆曲【皂罗袍】的开头「原来姹紫嫣红开遍」：一轨 yinse.voice.tenor，instrument_params 里 language 设为 pinyin。
 
-音高按工尺谱，小工调「上」= D：原 合（A4），来 四（B4），姹 六 五 尺 上（A5 B5 E5 D5），紫 四 上，嫣 尺，红 上 尺 工 尺，开 上 尺 工，遍 六 五 尺 上 四。一个字的第一个音写拼音，同一个字后面的音写 +。速度每分钟 32 拍，字少腔多，让长的拖腔慢慢走；再加一轨 yinse:blow/cloudbeer/qudi 跟着唱腔。
+音高按工尺谱，小工调「上」= D：原 合（A3），来 四（B3），姹 六 五 尺 上（A4 B4 E4 D4），紫 四 上，嫣 尺，红 上 尺 工 尺，开 上 尺 工，遍 六 五 尺 上 四。一个字的第一个音写拼音，同一个字后面的音写 +。速度每分钟 32 拍，字少腔多，让长的拖腔慢慢走。「原」上加一个波音（mordent），「来」的长音前加一个倚音（grace）并标延长记号（fermata）；再加一轨 yinse:blow/cloudbeer/qudi 高八度跟着唱腔。
 
 请保存 .muser.json 工程，校验后导出 WAV，告诉我每个字唱了几个音。</blockquote>
   </section>
-  <section class="credits" aria-labelledby="credits-title"><h2 id="credits-title">出处</h2><ul><li>曲谱影像：《遏云阁曲谱》，清王锡纯辑，序署「同治九年冬月遏云阁主人书」（1870）；北京大学图书馆藏本，CADAL 扫描，经 Internet Archive 与<a href="https://commons.wikimedia.org/wiki/File:%E9%81%8F%E9%9B%B2%E9%96%A3%E6%9B%B2%E8%AD%9C(%E4%BA%94).djvu">维基共享资源</a>（公有领域）；本站裁切、缩放，序上的红框为本站所加。</li><li>对照本：《纳书楹曲谱 · 牡丹亭全谱》，叶堂编，乾隆壬子（1792）刻，<a href="https://commons.wikimedia.org/wiki/File:SSID-13075110_%E7%B4%8D%E6%9B%B8%E6%A5%B9%E6%9B%B2%E8%AD%9C_%E7%89%A1%E4%B8%B9%E4%BA%AD%E5%85%A8%E8%AD%9C_%E4%B8%8A.pdf">维基共享资源</a>（公有领域）；本站裁切。</li><li>板眼记号：王季烈《螾庐曲谈》，《集成曲谱》金集卷一卷首（1925），<a href="https://commons.wikimedia.org/wiki/File:SSID-12362063_%E9%9B%86%E6%88%90%E6%9B%B2%E8%AD%9C%E9%87%91%E9%9B%86_%E5%8D%B71.pdf">维基共享资源</a>（公有领域）；本站转述。</li><li>现代记谱：He, T. (2022). Music Practice in The Peony Pavilion (Youth Version): An Aesthetic Perspective. <i>Art and Design Review</i>, 10, 317–329, <a href="https://doi.org/10.4236/adr.2022.103023">doi:10.4236/adr.2022.103023</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；谱例转为 WebP，内容未改。演示 B 按这份谱例写成，高一个八度，「来」上的延长记号按一拍算。</li><li>《红楼梦》第二十三回引文：<a href="https://zh.wikisource.org/wiki/%E7%B4%85%E6%A8%93%E5%A4%A2/%E7%AC%AC023%E5%9B%9E">维基文库</a>。</li><li>演示与工程由 <a href="https://github.com/claw-works/muser">muser</a> 生成；曲笛和锣鼓音色来自 <a href="https://github.com/claw-works/muser-yinse">muser-yinse</a>（曲笛 CC0，京剧锣鼓 Apache-2.0）。</li></ul></section>
+  <section class="credits" aria-labelledby="credits-title"><h2 id="credits-title">出处</h2><ul><li>曲谱影像：《遏云阁曲谱》，清王锡纯辑，序署「同治九年冬月遏云阁主人书」（1870）；北京大学图书馆藏本，CADAL 扫描，经 Internet Archive 与<a href="https://commons.wikimedia.org/wiki/File:%E9%81%8F%E9%9B%B2%E9%96%A3%E6%9B%B2%E8%AD%9C(%E4%BA%94).djvu">维基共享资源</a>（公有领域）；本站裁切、缩放，序上的红框为本站所加。</li><li>对照本：《纳书楹曲谱 · 牡丹亭全谱》，叶堂编，乾隆壬子（1792）刻，<a href="https://commons.wikimedia.org/wiki/File:SSID-13075110_%E7%B4%8D%E6%9B%B8%E6%A5%B9%E6%9B%B2%E8%AD%9C_%E7%89%A1%E4%B8%B9%E4%BA%AD%E5%85%A8%E8%AD%9C_%E4%B8%8A.pdf">维基共享资源</a>（公有领域）；本站裁切。</li><li>板眼记号：王季烈《螾庐曲谈》，《集成曲谱》金集卷一卷首（1925），<a href="https://commons.wikimedia.org/wiki/File:SSID-12362063_%E9%9B%86%E6%88%90%E6%9B%B2%E8%AD%9C%E9%87%91%E9%9B%86_%E5%8D%B71.pdf">维基共享资源</a>（公有领域）；本站转述。</li><li>现代记谱：He, T. (2022). Music Practice in The Peony Pavilion (Youth Version): An Aesthetic Perspective. <i>Art and Design Review</i>, 10, 317–329, <a href="https://doi.org/10.4236/adr.2022.103023">doi:10.4236/adr.2022.103023</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；谱例转为 WebP，内容未改。演示 B 按这份谱例写成，音高相同，延长记号按 muser 默认的 1.6 倍。</li><li>《红楼梦》第二十三回引文：<a href="https://zh.wikisource.org/wiki/%E7%B4%85%E6%A8%93%E5%A4%A2/%E7%AC%AC023%E5%9B%9E">维基文库</a>。</li><li>演示与工程由 <a href="https://github.com/claw-works/muser">muser</a> 生成，人声是本站作者录的声库 cloudbeer-kunqu；曲笛和锣鼓音色来自 <a href="https://github.com/claw-works/muser-yinse">muser-yinse</a>（曲笛 CC0，京剧锣鼓 Apache-2.0）。</li></ul></section>
 </main>
 </body>
 </html>

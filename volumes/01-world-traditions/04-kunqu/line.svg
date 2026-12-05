@@ -61,44 +61,44 @@
 <text x="60" y="361.0" font-size="17" text-anchor="end" fill="#5d5f55">六</text>
 <line x1="70" y1="335.0" x2="620" y2="335.0" stroke="#ccc6b6" stroke-width="1"/>
 <text x="60" y="341.0" font-size="17" text-anchor="end" fill="#5d5f55">五</text>
-<rect x="70.0" y="471.0" width="2.5" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="71.7" y="452.0" width="1.7" height="6" rx="2" fill="#2c6f6b"/>
+<rect x="70.0" y="471.0" width="25.7" height="8" rx="3" fill="#2c6f6b"/>
 <text x="70.0" y="512" font-size="20" fill="#262a24">原</text>
-<rect x="73.3" y="451.0" width="2.5" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="76.6" y="471.0" width="19.4" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="97.5" y="451.0" width="24.3" height="8" rx="3" fill="#2c6f6b"/>
-<text x="97.5" y="512" font-size="20" fill="#262a24">来</text>
-<rect x="123.3" y="401.0" width="2.5" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="125.0" y="421.0" width="81.0" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="205.9" y="331.0" width="2.5" height="8" rx="3" fill="#2c6f6b"/>
-<text x="205.9" y="512" font-size="20" fill="#262a24">姹</text>
-<rect x="207.5" y="351.0" width="19.1" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="228.1" y="331.0" width="5.4" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="235.0" y="401.0" width="8.8" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="245.3" y="381.0" width="2.5" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="248.8" y="401.0" width="5.4" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="255.6" y="421.0" width="5.4" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="262.5" y="451.0" width="51.8" height="8" rx="3" fill="#2c6f6b"/>
-<text x="262.5" y="512" font-size="20" fill="#262a24">紫</text>
-<rect x="315.8" y="471.0" width="2.5" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="317.5" y="421.0" width="53.5" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="372.5" y="401.0" width="26.0" height="8" rx="3" fill="#2c6f6b"/>
-<text x="372.5" y="512" font-size="20" fill="#262a24">嫣</text>
-<rect x="400.0" y="421.0" width="12.2" height="8" rx="3" fill="#2c6f6b"/>
-<text x="400.0" y="512" font-size="20" fill="#262a24">红</text>
-<rect x="413.8" y="401.0" width="5.4" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="420.6" y="381.0" width="5.4" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="427.5" y="401.0" width="26.0" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="455.0" y="421.0" width="12.2" height="8" rx="3" fill="#2c6f6b"/>
-<text x="455.0" y="512" font-size="20" fill="#262a24">开</text>
-<rect x="468.8" y="401.0" width="5.4" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="475.6" y="381.0" width="5.4" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="482.5" y="351.0" width="19.1" height="8" rx="3" fill="#2c6f6b"/>
-<text x="482.5" y="512" font-size="20" fill="#262a24">遍</text>
-<rect x="503.1" y="331.0" width="5.4" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="510.0" y="401.0" width="8.8" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="520.3" y="381.0" width="2.5" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="523.8" y="401.0" width="5.4" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="530.6" y="421.0" width="5.4" height="8" rx="3" fill="#2c6f6b"/>
-<rect x="537.5" y="451.0" width="81.0" height="8" rx="3" fill="#2c6f6b"/>
-<text x="24" y="566" font-size="17" fill="#5d5f55">横向是时间，每行按自己的长度铺满；纵向是音高，左边是工尺（上 = D）。</text>
+<rect x="97.2" y="451.0" width="25.7" height="8" rx="3" fill="#2c6f6b"/>
+<text x="97.2" y="512" font-size="20" fill="#262a24">来</text>
+<rect x="124.5" y="421.0" width="85.6" height="8" rx="3" fill="#2c6f6b"/>
+<circle cx="124.4" cy="405.0" r="3" fill="#2c6f6b"/>
+<path d="M128.5 415.0 a7 7 0 0 1 14 0" fill="none" stroke="#2c6f6b" stroke-width="2"/><circle cx="135.5" cy="413.0" r="1.8" fill="#2c6f6b"/>
+<rect x="211.6" y="351.0" width="18.9" height="8" rx="3" fill="#2c6f6b"/>
+<circle cx="211.5" cy="335.0" r="3" fill="#2c6f6b"/>
+<text x="211.6" y="512" font-size="20" fill="#262a24">姹</text>
+<rect x="232.0" y="331.0" width="5.3" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="238.8" y="401.0" width="8.7" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="249.0" y="381.0" width="2.5" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="252.4" y="401.0" width="5.3" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="259.2" y="421.0" width="5.3" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="266.0" y="451.0" width="53.0" height="8" rx="3" fill="#2c6f6b"/>
+<text x="266.0" y="512" font-size="20" fill="#262a24">紫</text>
+<rect x="320.5" y="421.0" width="53.0" height="8" rx="3" fill="#2c6f6b"/>
+<circle cx="320.4" cy="475.0" r="3" fill="#2c6f6b"/>
+<rect x="375.0" y="401.0" width="25.7" height="8" rx="3" fill="#2c6f6b"/>
+<text x="375.0" y="512" font-size="20" fill="#262a24">嫣</text>
+<rect x="402.2" y="421.0" width="12.1" height="8" rx="3" fill="#2c6f6b"/>
+<text x="402.2" y="512" font-size="20" fill="#262a24">红</text>
+<rect x="415.8" y="401.0" width="5.3" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="422.6" y="381.0" width="5.3" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="429.4" y="401.0" width="25.7" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="456.6" y="421.0" width="12.1" height="8" rx="3" fill="#2c6f6b"/>
+<text x="456.6" y="512" font-size="20" fill="#262a24">开</text>
+<rect x="470.2" y="401.0" width="5.3" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="477.1" y="381.0" width="5.3" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="483.9" y="351.0" width="18.9" height="8" rx="3" fill="#2c6f6b"/>
+<text x="483.9" y="512" font-size="20" fill="#262a24">遍</text>
+<rect x="504.3" y="331.0" width="5.3" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="511.1" y="401.0" width="8.7" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="521.3" y="381.0" width="2.5" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="524.7" y="401.0" width="5.3" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="531.5" y="421.0" width="5.3" height="8" rx="3" fill="#2c6f6b"/>
+<rect x="538.3" y="451.0" width="80.2" height="8" rx="3" fill="#2c6f6b"/>
+<text x="24" y="566" font-size="17" fill="#5d5f55">每行按自己的长度铺满；左边是工尺（上 = D）。圆点是倚音，弧线是延长记号。</text>
 </svg>
