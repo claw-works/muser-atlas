@@ -13,6 +13,9 @@ from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = Template((ROOT / 'templates/episode.html').read_text())
+VOLUME_TEMPLATE = Template((ROOT / 'templates/volume.html').read_text())
+# The home page lists this many of the newest episodes; every episode is on its volume's page.
+LATEST = 6
 # Changes with atlas.css, so browsers fetch the new sheet instead of a cached one (Pages caches it for 4 hours).
 CSS_VERSION = hashlib.sha1((ROOT / 'atlas.css').read_bytes()).hexdigest()[:8]
 
@@ -118,14 +121,67 @@ def render(record):
     return TEMPLATE.substitute(fields)
 
 
-def render_index():
+def entry(folder, data, root):
+    """One catalog row, linked from a page whose path to the site root is `root`."""
+    if not data.get('date'):
+        raise ValueError(f'Episode without a date: {folder}')
+    small = [data['date']]
+    if data.get('bilibili_url') and data.get('duration'):
+        small.append(f"视频 {data['duration']}")
+    small.append('工程与试听')
+    subtitle = data.get('subtitle', '')
+    href = escape(root + folder.relative_to(ROOT).as_posix() + '/')
+    return (f'<a class="episode" href="{href}"><span class="num">{escape(data["code"])}</span><div>'
+            f'<small>{escape(" · ".join(small))}</small><h3>{escape(data["title"])}'
+            + (f'<span class="subtitle">{escape(subtitle)}</span>' if subtitle else '') + '</h3></div></a>')
+
+
+def newest_first(items):
+    """Newest date first; on the same date the later episode code first."""
+    return sorted(items, key=lambda it: (it[1]['date'], it[1]['code']), reverse=True)
+
+
+def render_volume(folder, volume, items):
+    fields = {k: escape(str(v)) for k, v in volume.items()}
+    fields.update(root='../../', css_version=CSS_VERSION, count=str(len(items)),
+                  episodes='\n'.join(entry(f, d, '../../') for f, d in newest_first(items)))
+    (folder / 'index.html').write_text(VOLUME_TEMPLATE.substitute(fields))
+
+
+def render_index(volumes):
+    """The home page: the newest episodes across all volumes, then one row per volume. Written between the
+    <!-- catalog --> and <!-- /catalog --> markers; the rest of index.html is edited by hand."""
+    import re
+    everything = [it for _, _, items in volumes for it in items]
+    latest = '\n'.join(entry(f, d, '') for f, d in newest_first(everything)[:LATEST])
+    rows = []
+    for folder, volume, items in sorted(volumes, key=lambda v: v[1]['number']):
+        last = newest_first(items)[0][1]['date'] if items else ''
+        rows.append(f'<a class="episode volume-row" href="{escape(folder.relative_to(ROOT).as_posix())}/">'
+                    f'<span class="num">{escape(volume["label"])}</span><div><small>{len(items)} 集'
+                    + (f' · 最近更新 {escape(last)}' if last else '') + f'</small><h3>{escape(volume["title"])}</h3></div></a>')
+    catalog = (f'<!-- catalog -->\n<section class="catalog" id="latest"><div class="volume"><span>最新</span><h2>最近更新</h2></div>\n'
+               f'{latest}</section>\n<section class="catalog" id="volumes"><div class="volume"><span>分卷</span><h2>按卷浏览</h2></div>\n'
+               + '\n'.join(rows) + '</section>\n<!-- /catalog -->')
     index = ROOT / 'index.html'
     html = index.read_text()
-    import re
+    html, n = re.subn(r'<!-- catalog -->.*?<!-- /catalog -->', lambda m: catalog, html, flags=re.S)
+    if n != 1:
+        raise ValueError('index.html needs exactly one <!-- catalog --> … <!-- /catalog --> block')
     index.write_text(re.sub(r'href="atlas\.css(\?v=[0-9a-f]+)?"', f'href="atlas.css?v={CSS_VERSION}"', html))
 
 
 if __name__ == '__main__':
-    for record in sorted(ROOT.glob('volumes/*/*/episode.json')):
-        record.with_name('index.html').write_text(render(record))
-    render_index()
+    volumes = []
+    for vfile in sorted(ROOT.glob('volumes/*/volume.json')):
+        items = []
+        for record in sorted(vfile.parent.glob('*/episode.json')):
+            record.with_name('index.html').write_text(render(record))
+            items.append((record.parent, json.loads(record.read_text())))
+        volume = json.loads(vfile.read_text())
+        render_volume(vfile.parent, volume, items)
+        volumes.append((vfile.parent, volume, items))
+    stray = set(ROOT.glob('volumes/*/*/episode.json')) - {f / 'episode.json' for _, _, its in volumes for f, _ in its}
+    if stray:
+        raise ValueError(f'Episodes in a folder without volume.json: {sorted(stray)}')
+    render_index(volumes)
