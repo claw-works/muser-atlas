@@ -1,0 +1,68 @@
+{
+  "volume": "卷二 · 根源与爵士",
+  "number": 2,
+  "code": "02-02",
+  "genre": "拉格泰姆",
+  "title": "永远不要弹快",
+  "subtitle": "拉格泰姆 · 切分音",
+  "date": "2026-12-05",
+  "intro": "1899 年，密苏里州的小城 Sedalia 出了一首钢琴曲「Maple Leaf Rag」，作曲的是 Scott Joplin。九年后，他自己出了一本只有六条练习的小书，教人怎么弹，第一条练习就写着：慢慢弹，直到抓住那股摇摆，任何时候都不要把拉格泰姆弹快。",
+  "illustration": {
+    "src": "school-ex1.webp",
+    "alt": "1908 年《School of Ragtime》练习 1 的一页：上面一段英文说明，最后一句 Play slowly until you catch the swing, and never play ragtime fast at any time 画了红线；下面是三行谱，标着 Slow march tempo (Count Two)，最上面一行和中间一行之间有竖的虚线相连。"
+  },
+  "listen_title": "演示：切分在哪里",
+  "listen_note": "「Maple Leaf Rag」开头一段（A 段，16 小节），同样每分钟 80 拍。A 把右手「不切分」：照 Joplin 练习 1 最上面那行谱的写法，凡是在两个半拍点之间弹下、又拖过下一个点的音，都在那个点上再弹一次。B 照谱弹。左手两版完全一样。都是 muser 合成的示意。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "不切分",
+      "note": "右手 78 次落键里，有 13 次是切分的；A 把这 13 个音都在半拍点上补弹一次，听起来就是一首规规矩矩的进行曲。这条规则是本站照练习 1 推出来的，不是 Joplin 印的谱。",
+      "audio": "sketches/maple-a-straight.mp3",
+      "project": "sketches/maple-a-straight.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "照谱弹",
+      "note": "1899 年版的 A 段。那 13 个音弹下去以后就拖着，下一个半拍点上不再弹，重音落到了拍子的缝里。",
+      "audio": "sketches/maple-a.mp3",
+      "project": "sketches/maple-a.muser.json"
+    }
+  ],
+  "extras_title": "更多演示",
+  "extras_note": "钢琴用 muser-yinse 的 <code>strike/grand-piano</code>（Salamander 三角钢琴采样提取的模态乐器）。谱来自 Mutopia 第 23 号的 MIDI（读成 muser 的音符，一拍一个四分音符），2/4 拍写成 <code>time_signature</code>。Joplin 没给速度数字，每分钟 80 拍和 72 拍是本站选的「慢」。左手拍上的低音比拍后的和弦稍重一点（<code>velocity</code> 0.74 对 0.6），其余没有加任何表情。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "只弹左手",
+      "note": "A 段的左手：拍上一个低音，拍后一个和弦，一拍一拍走，像进行曲。每分钟 80 拍。",
+      "audio": "sketches/maple-a-left.mp3",
+      "project": "sketches/maple-a-left.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "1908 年的练习 1",
+      "note": "先弹最上面那行（Joplin 说这一行「不切分，不要弹」，这里弹一遍作对照），停一小节，再照下面两行弹，反复一次。C 大调，每分钟 72 拍。",
+      "audio": "sketches/school-ex1.mp3",
+      "project": "sketches/school-ex1.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "弹快一倍",
+      "note": "演示 B 的 A 段，每分钟 160 拍。音符一个没改。",
+      "audio": "sketches/maple-a-fast.mp3",
+      "project": "sketches/maple-a-fast.muser.json"
+    }
+  ],
+  "muser_prompt": "请用 muser 写一段 8 小节的拉格泰姆式钢琴示意，2/4 拍，降 A 大调，乐器 yinse:strike/grand-piano。\n\n左手像进行曲：每拍前半拍一个低八度的根音或五音，后半拍一个三音和弦，拍上的音 velocity 0.74，拍后的 0.6。右手写一条旋律，其中至少 4 个音从一拍里的第二个或第四个十六分音符弹下，并且一直拖过下一个八分音符的位置（这就是切分）。\n\n存两个工程：一个每分钟 80 拍，一个每分钟 160 拍，音符完全一样。校验后各导出一个 WAV，告诉我右手哪几个音是切分的。",
+  "credits": [
+    "曲谱影像：Scott Joplin「Maple Leaf Rag」，Sedalia, Mo.: John Stark &amp; Son, 1899，美国国会图书馆版权呈缴本（<a href=\"https://www.loc.gov/item/ihas.200033264/\">ihas.200033264</a>，公有领域）；后来的 Stark Music Co. 版封面，国会图书馆著录为 1911 年（<a href=\"https://www.loc.gov/item/ihas.200033265/\">ihas.200033265</a>，公有领域）。",
+    "Scott Joplin《School of Ragtime: 6 Exercises for Piano》，New York: Scott Joplin, 1908，美国国会图书馆版权呈缴本（<a href=\"https://www.loc.gov/item/ihas.200033489/\">ihas.200033489</a>，公有领域）；本站裁切，红线为本站所加。",
+    "演示的谱：<a href=\"https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=23\">Mutopia Project 第 23 号</a>，Chris Sawer 据 1899 年原版排谱，公有领域；本站和 1899 年呈缴本逐小节对过。",
+    "封面画的来历：G. Henle Verlag《Scott Joplin: Ragtimes》（HN 1728）校订说明；Edward A. Berlin《King of Ragtime: Scott Joplin and His Era》（Oxford University Press, 1994），据维基共享资源著录转引；Neely Tucker，「<a href=\"https://blogs.loc.gov/loc/2024/11/scott-joplin-the-magical-maple-leaf-rag/\">Scott Joplin &amp; the Magical “Maple Leaf Rag”</a>」，美国国会图书馆博客，2024-11-21。",
+    "为什么是歧视：美国国会图书馆「Songs of America」专题文章《<a href=\"https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/popular-songs-of-the-day/minstrel-songs/\">Minstrel Songs</a>》；史密森尼非裔美国人历史文化博物馆《<a href=\"https://nmaahc.si.edu/explore/stories/blackface-birth-american-stereotype\">Blackface: The Birth of an American Stereotype</a>》；史密森尼美国国家历史博物馆 Regan Shrumm《<a href=\"https://americanhistory.si.edu/explore/stories/who-takes-cake-history-cakewalk\">Who takes the cake? The history of the cakewalk</a>》（2016-05-18）；David Suisman《<a href=\"https://www.loc.gov/static/programs/national-recording-preservation-board/documents/WilliamsAndWalker1901Recordings.pdf\">Bert Williams and George Walker—Victor Releases (1901)</a>》，美国国会图书馆国家录音保护委员会。均为本站转述，引号里的短语是原文。",
+    "照片：《In Dahomey》（1903）剧照，Wisconsin Center for Film and Theater Research（WHI 5271），经<a href=\"https://commons.wikimedia.org/wiki/File:In_Dahomey_1903.jpg\">维基共享资源</a>（公有领域）；Aida Overton Walker 肖像，White Studio，1914 年以前，经<a href=\"https://commons.wikimedia.org/wiki/File:Aida-overton-walker-pearl-necklace-white-studio-84-cpy.jpg\">维基共享资源</a>（公有领域）。",
+    "录音：United States Marine Band「Maple Leaf Rag」，Victor 4911，1906 年 10 月，<a href=\"https://commons.wikimedia.org/wiki/File:1906_-_Scott_Joplin%27s_Maple_Leaf_Rag_(1899)_played_by_the_United_States_Marine_Band.ogg\">维基共享资源</a>（公有领域）；Scott Joplin 1916 年钢琴纸卷（Uni-Record 202705）扫描成 MIDI 后的重放，<a href=\"https://commons.wikimedia.org/wiki/File:Maple_leaf_rag_-_played_by_Scott_Joplin_1916_V2.ogg\">维基共享资源</a>（公有领域）。本站不转载录音，速度是本站量的。",
+    "演示与工程由 <a href=\"https://github.com/claw-works/muser\">muser</a> 生成；钢琴是 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a> 的 grand-piano，从 Alexander Holm 录制的 Salamander Grand Piano（<a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>）提取。"
+  ]
+}
