@@ -6,6 +6,7 @@
   "title": "原来姹紫嫣红开遍",
   "subtitle": "昆曲 · 工尺谱",
   "date": "2026-12-05",
+  "duration": "7:09",
   "intro": "林黛玉在墙外听见的两句戏文，出自《牡丹亭 · 游园》的【皂罗袍】。翻开 1870 年的《遏云阁曲谱》，每个字旁边挤着一串小字和小圈小点：工尺记音高，板眼记拍子。",
   "illustration": {
     "src": "two-scores.webp",
@@ -51,6 +52,48 @@
     "板眼记号：王季烈《螾庐曲谈》，《集成曲谱》金集卷一卷首（1925），<a href=\"https://commons.wikimedia.org/wiki/File:SSID-12362063_%E9%9B%86%E6%88%90%E6%9B%B2%E8%AD%9C%E9%87%91%E9%9B%86_%E5%8D%B71.pdf\">维基共享资源</a>（公有领域）；本站转述。",
     "现代记谱：He, T. (2022). Music Practice in The Peony Pavilion (Youth Version): An Aesthetic Perspective. <i>Art and Design Review</i>, 10, 317–329, <a href=\"https://doi.org/10.4236/adr.2022.103023\">doi:10.4236/adr.2022.103023</a>，<a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>；谱例转为 WebP，内容未改。演示 B 按这份谱例写成，音高相同，延长记号按 muser 默认的 1.6 倍。",
     "《红楼梦》第二十三回引文：<a href=\"https://zh.wikisource.org/wiki/%E7%B4%85%E6%A8%93%E5%A4%A2/%E7%AC%AC023%E5%9B%9E\">维基文库</a>。",
-    "演示与工程由 <a href=\"https://github.com/claw-works/muser\">muser</a> 生成，人声是本站作者录的声库 cloudbeer-kunqu；曲笛和锣鼓音色来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>（曲笛 CC0，京剧锣鼓 Apache-2.0）。"
+    "蟹老师、虾小弟的声音为 AI 克隆；演示、工程与配乐由 <a href=\"https://github.com/claw-works/muser\">muser</a> 生成，人声是本站作者录的声库 cloudbeer-kunqu；曲笛和锣鼓音色来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>（曲笛 CC0，京剧锣鼓 Apache-2.0）；配乐乐器另有 muser-yinse 的 VSCO 2 CE 中提琴组、低音提琴（CC0）和 muser 自带的琵琶。"
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "D 五声音阶（小工调，上 = D），慢而疏：中提琴组持续空五度，每两小节换一次，低音提琴垫着根音；琵琶每小节弹一下；曲笛唱两句原创的慢旋律，不是【皂罗袍】，前后各两遍，中间留出只有琵琶和弦乐的段落。约 7 分钟，视频里一直垫在底下。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐；琵琶用的是 muser 自带的 <code>yinse.pluck.pipa</code>，不用另装。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install bow/vsco/violas bow/vsco/contrabass blow/cloudbeer/qudi"
+  },
+  "bilibili_url": "https://www.bilibili.com/video/BV1btkazaEfw",
+  "video_note": "蟹老师和虾小弟从林黛玉在墙外听见的两句讲起：1870 年的《遏云阁曲谱》怎么写这一句，工尺怎么翻成简谱，板眼在哪里打拍子，再拿一份现代记谱对一对，听谱上没写的那一半。7 分 9 秒。",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      18,
+      "墙外听见的两句"
+    ],
+    [
+      88,
+      "旁注工尺，外加板眼"
+    ],
+    [
+      123,
+      "工尺：一套唱名"
+    ],
+    [
+      203,
+      "两本谱并排"
+    ],
+    [
+      220,
+      "板眼：在哪里打拍子"
+    ],
+    [
+      280,
+      "谱上写的，台上唱的"
+    ],
+    [
+      391,
+      "润腔"
+    ]
   ]
 }
