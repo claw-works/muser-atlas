@@ -62,6 +62,57 @@
   "credits": [
     "故事：Rick Snoman，「<a href=\"https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Your-Love_Snoman.pdf\">“Your Love”--Jamie Principle (1986) / Jamie Principle/Frankie Knuckles (1987)</a>」，美国国会图书馆国家录音名录入藏短文，2026 年；美国国会图书馆人名规范档「<a href=\"https://id.loc.gov/authorities/names/n92002910\">Knuckles, Frankie</a>」；「<a href=\"https://www.musicradar.com/news/tech/interview-frankie-knuckles-talks-the-birth-of-house-music-531865\">Interview: Frankie Knuckles talks the birth of house music</a>」，MusicRadar，2012。均为本站转述，引号里的短语是原文。",
     "《Your Love》和「Feels Good (Carrots & Beets)」仍在版权期内，本站不转载，也不用它们的音。演示是 <a href=\"https://github.com/claw-works/muser\">muser</a> 写的原创示意。",
-    "插画：本站用 Qwen Image 2.1 生成的 3D 示意图（俱乐部、磁带），不是照片，也不是按史料复原的当年样子。"
-  ]
+    "插画：本站用 Qwen Image 2.1 生成的 3D 示意图（俱乐部、磁带、卧室录音角），不是照片，也不是按史料复原的当年样子。视频里的场景插画同此；角色的俱乐部装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。"
+  ],
+  "duration": "6:55",
+  "bilibili_url": "https://www.bilibili.com/video/BV1YbCgzLEZy",
+  "video_note": "蟹老师和虾小弟换上俱乐部装，从芝加哥的一座旧厂房讲起：DJ 把迪斯科唱片剪长、重拼，「House」这个名字的来历；一个在家做音乐的年轻人写了《Your Love》，录着它的磁带被朋友悄悄交给了 DJ，先在俱乐部里流传了一年多。再用 muser 一层层搭一段 House，把琶音改成三小节一轮，听它怎么和鼓错开。视频按故事讲，出处在下面的文章里。6 分 55 秒。",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "俱乐部里长出来的音乐"
+    ],
+    [
+      33,
+      "Warehouse 和 DJ"
+    ],
+    [
+      82,
+      "在家里写的一首歌"
+    ],
+    [
+      102,
+      "一盘被悄悄带走的磁带"
+    ],
+    [
+      143,
+      "一层层搭起来：四小节和三小节"
+    ],
+    [
+      274,
+      "名字被拿掉了"
+    ],
+    [
+      308,
+      "完整一段"
+    ],
+    [
+      404,
+      "片尾"
+    ]
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "F 小调的深浩室，每分钟 120 拍：轻的四拍底鼓、反拍的镲和第二四拍的拍手，风琴贝斯在反拍上，铺底在 Fm9、D♭maj7、E♭sus、Cm7 四个和弦之间换，跟着底鼓起伏（sidechain）。开头 8 小节只有铺底，中间每隔一段抽掉底鼓 8 小节。调和速度特意和演示（A 小调、118 拍）分开。原创。约 6 分半。运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐，只用 muser 内置音色。",
+    "project": "music/bgm.muser.json",
+    "install": "（不用装：只用 muser 内置的 drums.house、drums.909、poly.house_organ_bass、poly.warm_analog_pad）"
+  }
 }
