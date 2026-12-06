@@ -1,0 +1,120 @@
+{
+ "name": "回声的间隔",
+ "description": "同一下敲鼓边：不加回声，回声晚 50、135、300 毫秒。",
+ "tempo": 60,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "tracks": [
+  {
+   "name": "敲鼓边 · 干",
+   "instrument": "yinse:kit/cloudbeer/acoustic-drums",
+   "gain_db": 4,
+   "pan": 0.0,
+   "humanize": {},
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 1.2,
+     "notes": [
+      {
+       "pitch": 37,
+       "start": 0,
+       "length": 0.2,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "敲鼓边 · 50 ms",
+   "instrument": "yinse:kit/cloudbeer/acoustic-drums",
+   "gain_db": 4,
+   "pan": 0.0,
+   "humanize": {},
+   "effects": [
+    {
+     "type": "delay",
+     "time_seconds": 0.05,
+     "feedback": 0.0,
+     "mix": 0.45
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 4.2,
+     "notes": [
+      {
+       "pitch": 37,
+       "start": 3,
+       "length": 0.2,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "敲鼓边 · 135 ms",
+   "instrument": "yinse:kit/cloudbeer/acoustic-drums",
+   "gain_db": 4,
+   "pan": 0.0,
+   "humanize": {},
+   "effects": [
+    {
+     "type": "delay",
+     "time_seconds": 0.135,
+     "feedback": 0.0,
+     "mix": 0.45
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 7.2,
+     "notes": [
+      {
+       "pitch": 37,
+       "start": 6,
+       "length": 0.2,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "敲鼓边 · 300 ms",
+   "instrument": "yinse:kit/cloudbeer/acoustic-drums",
+   "gain_db": 4,
+   "pan": 0.0,
+   "humanize": {},
+   "effects": [
+    {
+     "type": "delay",
+     "time_seconds": 0.3,
+     "feedback": 0.0,
+     "mix": 0.45
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 10.2,
+     "notes": [
+      {
+       "pitch": 37,
+       "start": 9,
+       "length": 0.2,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

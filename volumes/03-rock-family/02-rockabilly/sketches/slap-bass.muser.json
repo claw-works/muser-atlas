@@ -1,0 +1,219 @@
+{
+ "name": "拍弦低音提琴",
+ "description": "前四小节只拨弦，后四小节在第 2、4 拍加上拍弦的「啪」：没有鼓的鼓。",
+ "tempo": 160,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "tracks": [
+  {
+   "name": "低音提琴",
+   "instrument": "yinse:pluck/karoryfer/meatbass-pizz",
+   "gain_db": -1,
+   "pan": 0.0,
+   "humanize": {
+    "swing": 57,
+    "timing_ms": 6,
+    "velocity": 0.07,
+    "drift": 0.3
+   },
+   "effects": [
+    {
+     "type": "eq",
+     "shape": "highpass",
+     "frequency": 40
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 31.9,
+     "notes": [
+      {
+       "pitch": 28,
+       "start": 0.0,
+       "length": 0.9,
+       "velocity": 0.86
+      },
+      {
+       "pitch": 35,
+       "start": 2.0,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 28,
+       "start": 4.0,
+       "length": 0.9,
+       "velocity": 0.86
+      },
+      {
+       "pitch": 35,
+       "start": 6.0,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 33,
+       "start": 8.0,
+       "length": 0.9,
+       "velocity": 0.86
+      },
+      {
+       "pitch": 40,
+       "start": 10.0,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 28,
+       "start": 12.0,
+       "length": 0.9,
+       "velocity": 0.86
+      },
+      {
+       "pitch": 35,
+       "start": 14.0,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 28,
+       "start": 16.0,
+       "length": 0.9,
+       "velocity": 0.86
+      },
+      {
+       "pitch": 35,
+       "start": 18.0,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 28,
+       "start": 20.0,
+       "length": 0.9,
+       "velocity": 0.86
+      },
+      {
+       "pitch": 35,
+       "start": 22.0,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 33,
+       "start": 24.0,
+       "length": 0.9,
+       "velocity": 0.86
+      },
+      {
+       "pitch": 40,
+       "start": 26.0,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 28,
+       "start": 28.0,
+       "length": 0.9,
+       "velocity": 0.86
+      },
+      {
+       "pitch": 35,
+       "start": 30.0,
+       "length": 0.9,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "拍弦",
+   "instrument": "yinse:kit/cloudbeer/acoustic-drums",
+   "gain_db": 11,
+   "pan": 0.0,
+   "humanize": {
+    "timing_ms": 4,
+    "velocity": 0.08
+   },
+   "effects": [
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 3200
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 32.6,
+     "notes": [
+      {
+       "pitch": 37,
+       "start": 17.0,
+       "length": 0.1,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 37,
+       "start": 19.0,
+       "length": 0.1,
+       "velocity": 0.66
+      },
+      {
+       "pitch": 37,
+       "start": 21.0,
+       "length": 0.1,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 37,
+       "start": 23.0,
+       "length": 0.1,
+       "velocity": 0.66
+      },
+      {
+       "pitch": 37,
+       "start": 23.5,
+       "length": 0.1,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 37,
+       "start": 25.0,
+       "length": 0.1,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 37,
+       "start": 27.0,
+       "length": 0.1,
+       "velocity": 0.66
+      },
+      {
+       "pitch": 37,
+       "start": 29.0,
+       "length": 0.1,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 37,
+       "start": 31.0,
+       "length": 0.1,
+       "velocity": 0.66
+      },
+      {
+       "pitch": 37,
+       "start": 31.5,
+       "length": 0.1,
+       "velocity": 0.42
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
