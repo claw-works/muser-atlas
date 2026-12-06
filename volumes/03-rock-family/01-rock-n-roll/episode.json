@@ -56,7 +56,58 @@
     "故事和说法：Steve Propes，「<a href=\"https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Rocket-88_Propes.pdf\">“Rocket ‘88’”--Jackie Brenston &amp; his Delta Cats (1951)</a>」，美国国会图书馆国家录音名录（National Recording Registry）入藏短文，2024 年；Mississippi Blues Trail「<a href=\"https://msbluestrail.org/blues-trail-markers/rocket-88\">Rocket “88”</a>」标志牌（内容 © Mississippi Blues Commission）；「The turn to noise: rock guitar from the 1950s to the 1970s」，<i>The Cambridge Companion to the Guitar</i>，Cambridge University Press，2003。均为本站转述，引号里的短语是原文。",
     "录音日期的另一种说法（3 月 7 日）出自 Peter Guralnick《Sam Phillips: The Man Who Invented Rock ’n’ Roll》（Little, Brown, 2015），据标志牌转引。",
     "《Rocket 88》（1951）的录音和词曲仍在版权期内，本站不转载，也不转写。演示和配乐都是 <a href=\"https://github.com/claw-works/muser\">muser</a> 写的原创示意。",
-    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（公路、地图、录音间、音箱），不是照片，也不是按史料复原的当年样子。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（公路、地图、录音间、音箱），不是照片，也不是按史料复原的当年样子。视频里的场景插画同此；角色的摇滚装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
     "乐器：muser-yinse 的 FreePats 电吉他直录与干净音箱、cabinet 模型，Karoryfer meatbass（CC0），MTG 次中音萨克斯（CC BY 4.0），Salamander 三角钢琴（Alexander Holm，CC BY 3.0），cloudbeer 套鼓与 crunch 音箱模型。"
-  ]
+  ],
+  "duration": "7:22",
+  "bilibili_url": "https://www.bilibili.com/video/BV1FiCuzXEAc",
+  "video_note": "蟹老师和虾小弟穿上摇滚装，从 61 号公路上摔坏的一只音箱讲起：掉的是什么、从哪掉的、纸是谁塞的，几种说法并排摆出来；再用三只音箱听同一串音，听失真是怎么来的；最后讲《Rocket 88》红了以后，名字没印上去的人，和「第一张摇滚唱片」这个说法。视频按故事讲，出处的细节在下面的文章里。7 分 22 秒。",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "一只摔坏的音箱"
+    ],
+    [
+      37,
+      "61 号公路"
+    ],
+    [
+      73,
+      "对口供"
+    ],
+    [
+      127,
+      "孟菲斯的小录音室"
+    ],
+    [
+      162,
+      "三只音箱：失真是怎么来的"
+    ],
+    [
+      255,
+      "唱片红了，名字没印上"
+    ],
+    [
+      308,
+      "「第一张摇滚唱片」？"
+    ],
+    [
+      430,
+      "片尾"
+    ]
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "F 调的慢速 12 小节 shuffle，压在对白底下：低音提琴拨弦在一、三拍上走根音和五音，换和弦前带一个经过音；电吉他接干净的小音箱和弹簧混响，在二、四拍上弹七和弦、九和弦；轻轻的踩镲和底鼓。有几轮由吉他弹一句原创的应答短句，有几轮只剩低音和踩镲；最后两小节慢下来，停在 F9 和弦上。原创，不是《Rocket 88》。约 7 分钟。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install pluck/karoryfer/meatbass-pizz pluck/freepats/electric-guitar-di amp/freepats/clean kit/cloudbeer/acoustic-drums"
+  }
 }
