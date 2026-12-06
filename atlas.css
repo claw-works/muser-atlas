@@ -73,3 +73,4 @@
 .plain-list {padding-left:0;list-style:none;line-height:1.9}.plain-list b {display:inline-block;min-width:1.8em;color:var(--red);font:700 20px "Songti SC","Noto Serif CJK SC",serif}
 .volume-head {padding:clamp(32px,5vw,64px) 0 8px}.volume-head h1 {font-size:clamp(36px,4.6vw,62px);line-height:1.19}.chapter-meta a:hover {text-decoration:underline;text-underline-offset:3px}
 .volume-row .num {font:600 26px "Songti SC","Noto Serif CJK SC","STSong",serif;letter-spacing:.04em}
+.accounts-table td:first-child {font:inherit;font-weight:600;white-space:nowrap}.accounts-table td {vertical-align:top}

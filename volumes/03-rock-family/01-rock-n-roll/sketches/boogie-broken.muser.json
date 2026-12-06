@@ -1,0 +1,627 @@
+{
+ "name": "boogie-broken",
+ "description": "muser 原创示意，不是《Rocket 88》。同一条 12 小节布吉低音线（根音、三度、五度、六度、降七度来回走，布吉伍吉的常见写法），G 调，摇摆八分，♩=138。「纸盆破了的音箱」：先过一级压暗的 fuzz，再进开大的小音箱，声音变糊、带沙。这是我们的示意，不是 Kizart 那只音箱的模型。",
+ "tempo": 138,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "tracks": [
+  {
+   "name": "电吉他 · broken",
+   "instrument": "yinse:pluck/freepats/electric-guitar-di",
+   "gain_db": -4.0,
+   "humanize": {
+    "swing": 64,
+    "timing_ms": 5,
+    "velocity": 0.06,
+    "drift": 0.3
+   },
+   "effects": [
+    {
+     "type": "distortion",
+     "mode": "fuzz",
+     "drive_db": 24,
+     "tone_hz": 3000,
+     "low_cut_hz": 80,
+     "cabinet": "none"
+    },
+    {
+     "type": "amp",
+     "model": "yinse:amp/freepats/clean",
+     "gain": 8,
+     "treble": 4,
+     "output_db": 5
+    },
+    {
+     "type": "spring_reverb",
+     "mix": 0.12
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 48.95,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 0.0,
+       "length": 0.45,
+       "velocity": 0.88
+      },
+      {
+       "pitch": 59,
+       "start": 0.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 1.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 1.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 65,
+       "start": 2.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 2.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 3.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 59,
+       "start": 3.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 55,
+       "start": 4.0,
+       "length": 0.45,
+       "velocity": 0.88
+      },
+      {
+       "pitch": 59,
+       "start": 4.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 5.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 5.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 65,
+       "start": 6.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 6.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 7.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 59,
+       "start": 7.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 55,
+       "start": 8.0,
+       "length": 0.45,
+       "velocity": 0.88
+      },
+      {
+       "pitch": 59,
+       "start": 8.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 9.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 9.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 65,
+       "start": 10.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 10.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 11.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 59,
+       "start": 11.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 55,
+       "start": 12.0,
+       "length": 0.45,
+       "velocity": 0.88
+      },
+      {
+       "pitch": 59,
+       "start": 12.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 13.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 13.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 65,
+       "start": 14.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 14.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 15.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 59,
+       "start": 15.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 60,
+       "start": 16.0,
+       "length": 0.45,
+       "velocity": 0.88
+      },
+      {
+       "pitch": 64,
+       "start": 16.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 67,
+       "start": 17.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 17.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 70,
+       "start": 18.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 18.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 67,
+       "start": 19.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 19.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 60,
+       "start": 20.0,
+       "length": 0.45,
+       "velocity": 0.88
+      },
+      {
+       "pitch": 64,
+       "start": 20.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 67,
+       "start": 21.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 21.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 70,
+       "start": 22.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 22.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 67,
+       "start": 23.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 23.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 55,
+       "start": 24.0,
+       "length": 0.45,
+       "velocity": 0.88
+      },
+      {
+       "pitch": 59,
+       "start": 24.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 25.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 25.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 65,
+       "start": 26.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 26.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 27.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 59,
+       "start": 27.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 55,
+       "start": 28.0,
+       "length": 0.45,
+       "velocity": 0.88
+      },
+      {
+       "pitch": 59,
+       "start": 28.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 29.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 29.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 65,
+       "start": 30.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 30.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 31.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 59,
+       "start": 31.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 32.0,
+       "length": 0.45,
+       "velocity": 0.88
+      },
+      {
+       "pitch": 66,
+       "start": 32.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 33.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 71,
+       "start": 33.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 72,
+       "start": 34.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 71,
+       "start": 34.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 35.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 66,
+       "start": 35.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 60,
+       "start": 36.0,
+       "length": 0.45,
+       "velocity": 0.88
+      },
+      {
+       "pitch": 64,
+       "start": 36.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 67,
+       "start": 37.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 37.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 70,
+       "start": 38.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 38.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 67,
+       "start": 39.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 39.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 55,
+       "start": 40.0,
+       "length": 0.45,
+       "velocity": 0.88
+      },
+      {
+       "pitch": 59,
+       "start": 40.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 41.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 41.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 65,
+       "start": 42.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 42.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 43.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 59,
+       "start": 43.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 44.0,
+       "length": 0.45,
+       "velocity": 0.88
+      },
+      {
+       "pitch": 66,
+       "start": 44.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 45.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 71,
+       "start": 45.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 72,
+       "start": 46.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 71,
+       "start": 46.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 47.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 66,
+       "start": 47.5,
+       "length": 0.45,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

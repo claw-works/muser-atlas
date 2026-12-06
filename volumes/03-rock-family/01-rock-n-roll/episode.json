@@ -1,0 +1,62 @@
+{
+  "volume": "卷三 · 摇滚全家族",
+  "number": 1,
+  "code": "03-01",
+  "genre": "摇滚乐",
+  "title": "掉在公路上的音箱",
+  "subtitle": "摇滚乐 · 失真",
+  "date": "2026-12-06",
+  "intro": "1951 年 3 月，五个十几岁的乐手从密西西比州的 Clarksdale 开车上 61 号公路，去孟菲斯一间小录音室。路上吉他手的音箱摔坏了，录出来的声音毛、糊、带沙。这张叫《Rocket 88》的唱片，后来常被叫作「第一张摇滚唱片」，那只坏音箱的声音也成了摇滚吉他的招牌：失真。",
+  "illustration": {
+    "src": "amp.webp",
+    "alt": "墨线手绘：一只 1950 年代的小吉他音箱，正面的喇叭布撕开了，露出裂成两半的圆形纸盆，裂缝里塞着一团揉皱的纸，前面盘着一根吉他线。本站用 AI 生成的示意插画。"
+  },
+  "listen_title": "演示：同一条线，三只音箱",
+  "listen_note": "同一条 12 小节的布吉低音线，G 调，摇摆八分，每分钟 138 拍，电吉他直录以后分别接三只音箱。三版的响度调成差不多，只有「脏」的程度不同。muser 原创示意，不是《Rocket 88》。",
+  "listen_figure": {
+    "src": "waveforms.svg",
+    "alt": "三条波形，从上到下：干净、推到 crunch、纸盆破了。同一个吉他音的 12 毫秒。干净的一条起伏圆滑；crunch 的峰更尖、更密；纸盆破了的那条（红色）很多峰被削成了平顶，中间夹着不规则的小抖动。"
+  },
+  "takes": [
+    {
+      "label": "A",
+      "title": "干净的音箱",
+      "note": "muser-yinse 的 amp/freepats/clean（按一只干净小音箱实测的模型），增益开到 3：音箱还跟得上琴弦，波形是圆的。",
+      "audio": "sketches/boogie-clean.mp3",
+      "project": "sketches/boogie-clean.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "推到 crunch",
+      "note": "换成 amp/cloudbeer/crunch，增益 6.5：前级被推过了头，重一点的音开始发毛。经典摇滚的节奏吉他大多在这个范围。",
+      "audio": "sketches/boogie-crunch.mp3",
+      "project": "sketches/boogie-crunch.muser.json"
+    },
+    {
+      "label": "C",
+      "title": "「纸盆破了」",
+      "note": "先过一级把高音压暗的 fuzz（distortion，mode: fuzz），再进开大的干净小音箱：声音变糊、带沙，每个音的头上都有一层嗡嗡声。这是本站对「破喇叭」的示意，不是 Kizart 那只音箱的模型。",
+      "audio": "sketches/boogie-broken.mp3",
+      "project": "sketches/boogie-broken.muser.json"
+    }
+  ],
+  "extras_title": "更多演示",
+  "extras_note": "乐器都来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>：电吉他直录 <code>pluck/freepats/electric-guitar-di</code>，钢琴 <code>strike/grand-piano</code>，低音提琴拨弦 <code>pluck/karoryfer/meatbass-pizz</code>，次中音萨克斯 <code>blow/mtg/tenor-sax</code>，套鼓 <code>kit/cloudbeer/acoustic-drums</code>。摇摆用 <code>humanize</code> 的 <code>swing: 64</code>。布吉低音线是布吉伍吉里很常见的写法（根音、三度、五度、六度、降七度，再走回来），12 小节按 I I I I · IV IV I I · V IV I V 走。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "整支乐队",
+      "note": "像故事里那样的编制：钢琴先弹 4 小节布吉，然后两遍 12 小节。鼓在第二、四拍上打军鼓（反拍），低音提琴和「纸盆破了」的电吉他走同一条低音线，第二遍加进次中音萨克斯的短句。",
+      "audio": "sketches/band.mp3",
+      "project": "sketches/band.muser.json"
+    }
+  ],
+  "muser_prompt": "请用 muser 写一段 12 小节的布吉吉他示意，G 调，4/4 拍，每分钟 138 拍，摇摆八分（humanize 的 swing 64）。\n\n乐器 yinse:pluck/freepats/electric-guitar-di。每小节八个八分音符，按和弦的根音走：根音、三度、五度、六度、降七度、六度、五度、三度；12 小节的和弦是 I I I I、IV IV I I、V IV I V。\n\n存三个工程，音符完全一样，只换效果链：一个接 yinse:amp/freepats/clean（gain 3），一个接 yinse:amp/cloudbeer/crunch（gain 6.5），一个先接 distortion（mode fuzz，drive_db 24，tone_hz 3000），再接 clean 音箱（gain 8）。用 muser mix-report 把三个调到差不多响，各导出一个 WAV，告诉我三版听起来哪里不一样。",
+  "credits": [
+    "故事和说法：Steve Propes，「<a href=\"https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Rocket-88_Propes.pdf\">“Rocket ‘88’”--Jackie Brenston &amp; his Delta Cats (1951)</a>」，美国国会图书馆国家录音名录（National Recording Registry）入藏短文，2024 年；Mississippi Blues Trail「<a href=\"https://msbluestrail.org/blues-trail-markers/rocket-88\">Rocket “88”</a>」标志牌（内容 © Mississippi Blues Commission）；「The turn to noise: rock guitar from the 1950s to the 1970s」，<i>The Cambridge Companion to the Guitar</i>，Cambridge University Press，2003。均为本站转述，引号里的短语是原文。",
+    "录音日期的另一种说法（3 月 7 日）出自 Peter Guralnick《Sam Phillips: The Man Who Invented Rock ’n’ Roll》（Little, Brown, 2015），据标志牌转引。",
+    "《Rocket 88》（1951）的录音和词曲仍在版权期内，本站不转载，也不转写。演示和配乐都是 <a href=\"https://github.com/claw-works/muser\">muser</a> 写的原创示意。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（公路、地图、录音间、音箱），不是照片，也不是按史料复原的当年样子。",
+    "乐器：muser-yinse 的 FreePats 电吉他直录与干净音箱、cabinet 模型，Karoryfer meatbass（CC0），MTG 次中音萨克斯（CC BY 4.0），Salamander 三角钢琴（Alexander Holm，CC BY 3.0），cloudbeer 套鼓与 crunch 音箱模型。"
+  ]
+}
