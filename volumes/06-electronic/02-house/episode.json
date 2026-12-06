@@ -1,0 +1,67 @@
+{
+  "volume": "卷六 · 电子音乐全家族",
+  "number": 2,
+  "code": "06-02",
+  "genre": "浩室",
+  "title": "一盘被悄悄带走的磁带",
+  "subtitle": "浩室 · 鼓机与循环",
+  "date": "2026-12-06",
+  "intro": "1980 年代初的芝加哥，一个白天上班的年轻人在家里用鼓机做了一首歌。他的朋友把录着它的磁带悄悄交给了俱乐部 DJ Frankie Knuckles，这首《Your Love》在俱乐部里以磁带的样子流传了一年多才出唱片，很多人以为它是欧洲来的进口货。它的循环三小节一轮，和后来的 House 都不太一样。",
+  "illustration": {
+    "src": "tape-reel.webp",
+    "alt": "3D 黏土风格的特写：一盘棕色磁带放在打开的纸盒里，旁边是一台唱机，背景是模糊的彩色灯光。本站用 AI 生成的示意插画。"
+  },
+  "listen_title": "演示：四小节一轮，三小节一轮",
+  "listen_note": "同样的鼓（四拍底鼓、第二四拍的拍手、反拍的开镲），同样四个和弦的琶音音型，每分钟 118 拍，12 小节。A 版琶音四小节一轮（Am Am F G），和鼓的「四小节一句」每次都一起开头；B 版缩成三小节一轮（Am F G），每一轮都比鼓的乐句早开头，到第 13 小节才又对齐。muser 原创示意，不是《Your Love》。",
+  "listen_figure": {
+    "src": "loops.svg",
+    "alt": "三行色块，横轴是 1 到 12 小节。第一行是鼓，每四小节一句；第二行琶音四小节一轮，粗竖线和鼓的竖线对齐；第三行琶音三小节一轮，粗竖线落在第 4、7、10 小节，和鼓错开。"
+  },
+  "takes": [
+    {
+      "label": "A",
+      "title": "四小节一轮",
+      "note": "琶音 Am、Am、F、G，一小节一个和弦，四小节一轮，跟鼓的乐句一起转。",
+      "audio": "sketches/loop-4.mp3",
+      "project": "sketches/loop-4.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "三小节一轮",
+      "note": "同样的音型去掉一个 Am，三小节一轮。听第 4、7、10 小节：琶音回到开头的时候，鼓还在乐句中间。",
+      "audio": "sketches/loop-3.mp3",
+      "project": "sketches/loop-3.muser.json"
+    }
+  ],
+  "extras_title": "一层一层搭起来",
+  "extras_note": "鼓是 muser 内置的 <code>drums.house</code>（底鼓）和 <code>drums.909</code>（拍手、镲），琶音 <code>poly.house_pluck</code> 带一点八分附点的延迟，贝斯 <code>poly.house_organ_bass</code> 在反拍上，铺底 <code>poly.warm_analog_pad</code>。贝斯和铺底各接一个压缩器，<code>sidechain</code> 指向底鼓：底鼓一响就把它们压下去一点，听起来跟着底鼓一起「呼吸」。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "只有底鼓",
+      "note": "每拍一下，四拍底鼓（four on the floor），8 小节。",
+      "audio": "sketches/kick.mp3",
+      "project": "sketches/kick.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "加上拍手和镲",
+      "note": "第二、四拍拍手，八分音符的闭镲，反拍上一个开镲。",
+      "audio": "sketches/groove.mp3",
+      "project": "sketches/groove.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "完整一段",
+      "note": "32 小节，约 1 分钟：底鼓先进，再加镲和拍手、贝斯，然后是三小节一轮的琶音和铺底；第 21 到 24 小节抽掉底鼓，再放回来。",
+      "audio": "sketches/track.mp3",
+      "project": "sketches/track.muser.json"
+    }
+  ],
+  "muser_prompt": "请用 muser 写一段 12 小节的 House 示意，4/4 拍，每分钟 118 拍，A 小调。\n\n鼓：drums.house 的底鼓每拍一下；drums.909 在第二、四拍拍手，八分音符闭镲，每个反拍一个开镲。\n\n琶音：poly.house_pluck，十六分音符，一小节一个和弦。存两个工程：一个四小节一轮（Am、Am、F、G），一个三小节一轮（Am、F、G），鼓完全一样。\n\n两个都校验、导出 WAV，告诉我三小节那一版在第几小节和鼓的乐句错开、第几小节又对齐。",
+  "credits": [
+    "故事：Rick Snoman，「<a href=\"https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Your-Love_Snoman.pdf\">“Your Love”--Jamie Principle (1986) / Jamie Principle/Frankie Knuckles (1987)</a>」，美国国会图书馆国家录音名录入藏短文，2026 年；美国国会图书馆人名规范档「<a href=\"https://id.loc.gov/authorities/names/n92002910\">Knuckles, Frankie</a>」；「<a href=\"https://www.musicradar.com/news/tech/interview-frankie-knuckles-talks-the-birth-of-house-music-531865\">Interview: Frankie Knuckles talks the birth of house music</a>」，MusicRadar，2012。均为本站转述，引号里的短语是原文。",
+    "《Your Love》和「Feels Good (Carrots & Beets)」仍在版权期内，本站不转载，也不用它们的音。演示是 <a href=\"https://github.com/claw-works/muser\">muser</a> 写的原创示意。",
+    "插画：本站用 Qwen Image 2.1 生成的 3D 示意图（俱乐部、磁带），不是照片，也不是按史料复原的当年样子。"
+  ]
+}
