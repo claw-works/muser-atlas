@@ -1,0 +1,63 @@
+{
+ "name": "弹簧自己的声音",
+ "description": "同一下敲鼓边：先不加混响，再只听弹簧箱里出来的声音。",
+ "tempo": 60,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "tracks": [
+  {
+   "name": "敲鼓边 · 干",
+   "instrument": "yinse:kit/cloudbeer/acoustic-drums",
+   "gain_db": 6,
+   "pan": 0.0,
+   "humanize": {},
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 1.2,
+     "notes": [
+      {
+       "pitch": 37,
+       "start": 0,
+       "length": 0.2,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "敲鼓边 · 只听弹簧",
+   "instrument": "yinse:kit/cloudbeer/acoustic-drums",
+   "gain_db": 12,
+   "pan": 0.0,
+   "humanize": {},
+   "effects": [
+    {
+     "type": "spring_reverb",
+     "model": "yinse:pedal/cloudbeer/spring-tank",
+     "mix": 1.0,
+     "decay_seconds": 2.6,
+     "drip": 0.85
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 5.2,
+     "notes": [
+      {
+       "pitch": 37,
+       "start": 4,
+       "length": 0.2,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

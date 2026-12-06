@@ -1,0 +1,77 @@
+{
+  "volume": "卷三 · 摇滚全家族",
+  "number": 3,
+  "code": "03-03",
+  "genre": "冲浪摇滚",
+  "title": "装在箱子里的弹簧",
+  "subtitle": "冲浪摇滚 Surf Rock · 弹簧混响",
+  "date": "2026-12-07",
+  "intro": "1939 年，一个造电风琴的人想让客厅里的风琴听起来像在教堂里，他用的是几根弹簧。二十多年后，这箱弹簧被装进了吉他音箱，在加州海边的舞厅里，和一种飞快地来回拨弦的弹法碰到了一起：冲浪摇滚。",
+  "illustration": {
+    "src": "wave.webp",
+    "alt": "墨线手绘：晴天的海滩上看过去，一道大浪卷成管状，白色的浪花和水雾，几只海鸥，远处一座小木栈桥，水里没有人。本站用 AI 生成的示意插画。"
+  },
+  "listen_title": "演示：同一段，干的、弹簧、大厅",
+  "listen_note": "同一段 8 小节，E 小调，每分钟 168 拍：前四小节是轮指的旋律（每个音用十六分音符一直拨），后四小节是短促的和弦。三版只换了效果。muser 原创示意，不是《Let's Go Trippin'》或《Misirlou》。",
+  "listen_figure": {
+    "src": "tails.svg",
+    "alt": "三条声音的包络，从上到下：干的敲鼓边，一下就衰减；只听弹簧箱出来的声音，晚了三四十毫秒才出来，之后是一阵一阵、参差不齐的峰；只听大厅混响出来的声音，起得早，之后比较平滑地慢慢变弱。"
+  },
+  "takes": [
+    {
+      "label": "A",
+      "title": "干声",
+      "note": "电吉他直录（muser-yinse 的 pluck/freepats/electric-guitar-di，Fender 式的琴桥拾音器），接干净的小音箱（amp/freepats/clean 和 combo-1x12 箱体），不加混响。短和弦一停就没了。",
+      "audio": "sketches/dry.mp3",
+      "project": "sketches/dry.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "弹簧混响箱",
+      "note": "音箱后面接 spring_reverb，箱子用 muser-yinse 的 pedal/cloudbeer/spring-tank（三根弹簧，来回一趟 37、43、51 毫秒），mix 0.5、drip 0.85，开得和冲浪乐手一样大。听后四小节每个短和弦后面的那一下「滴答」。",
+      "audio": "sketches/spring.mp3",
+      "project": "sketches/spring.muser.json"
+    },
+    {
+      "label": "C",
+      "title": "大厅混响",
+      "note": "换成 muser 自带的 reverb，3.2 秒，像在一座大厅里：尾巴更长、更平滑，没有弹簧的「滴答」。",
+      "audio": "sketches/hall.mp3",
+      "project": "sketches/hall.muser.json"
+    }
+  ],
+  "extras_title": "更多演示",
+  "extras_note": "乐器、音箱、箱体和弹簧箱都来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>：主音吉他 <code>pluck/freepats/electric-guitar-di</code>，节奏吉他 <code>pluck/karoryfer/emily-guitar-di</code>，贝斯 <code>pluck/karoryfer/babyblue-bass</code>（用拨片弹），鼓 <code>kit/cloudbeer/acoustic-drums</code>，音箱 <code>amp/freepats/clean</code> 和 <code>cabinet/freepats/combo-1x12</code>，弹簧箱 <code>pedal/cloudbeer/spring-tank</code>。大厅混响是 muser 自带的 <code>reverb</code>。和弦按 Em Em C D Em Em Am B7 走，旋律是原创的。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "弹簧自己的声音",
+      "note": "同一下敲鼓边：先不加混响，再只听从弹簧箱里出来的声音（<code>mix</code> 1）。后面那一串，是声音在弹簧里来回跑的样子。上面的图就是这一下。",
+      "audio": "sketches/knock.mp3",
+      "project": "sketches/knock.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "拨一下，一直拨",
+      "note": "同样的四个音：前两小节每个音只拨一下，后两小节用轮指一直拨（十六分音符，下拨比上拨重一点），都接弹簧箱。",
+      "audio": "sketches/tremolo.mp3",
+      "project": "sketches/tremolo.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "冲浪乐队",
+      "note": "鼓先打两小节通鼓，然后两轮 8 小节：鼓在第二、四拍打军鼓，每四小节加一串通鼓；贝斯用拨片弹八分音符；节奏吉他第一轮在反拍上弹短和弦，第二轮每拍都弹；主音吉他轮指。最后一小节主音吉他一路往下滑，全队停在 Em 上。",
+      "audio": "sketches/band.mp3",
+      "project": "sketches/band.muser.json"
+    }
+  ],
+  "muser_prompt": "请用 muser 写一段 8 小节的冲浪吉他示意，E 小调，4/4 拍，每分钟 168 拍，和弦 Em Em C D Em Em Am B7。\n\n乐器 yinse:pluck/freepats/electric-guitar-di，接 yinse:amp/freepats/clean（gain 3.5，箱体 yinse:cabinet/freepats/combo-1x12）。前四小节写一条旋律，每小节两个二分音符，每个音都用十六分音符一直拨（轮指），下拨比上拨重一点；后四小节在每小节第 1 拍、第 2 拍后半拍、第 4 拍后半拍弹短促的和弦。\n\n存三个工程，音符完全一样：一个不加混响；一个加 spring_reverb（model yinse:pedal/cloudbeer/spring-tank，mix 0.5，drip 0.85）；一个加 reverb（3.2 秒）。用 muser mix-report 调到差不多响，各导出一个 WAV，告诉我三版的短和弦后面听起来有什么不同。",
+  "credits": [
+    "Hammond 的专利：Laurens Hammond，「Electrical Musical Instrument」，美国专利 2,230,836，1939 年 7 月 15 日申请，1941 年 2 月 4 日授权（公有领域；<a href=\"https://www.sounddesign.uni-bonn.de/sound-design/dokumente/patent-spring-reverb-1941.pdf\">波恩大学存档的 PDF</a>）。「项链式」弹簧箱据 <a href=\"http://accutronicsreverb.com/pages/history.php\">Accutronics 公司史</a>。",
+    "Fender 混响箱：<a href=\"https://www.guitarworld.com/features/classic-gear-fender-reverb\">Guitar World「Classic gear: Fender Reverb」</a>，<a href=\"https://www.tonebox.com/pedal/fender-6g15\">tonebox「Fender 6G15」</a>，<a href=\"https://www.imperialvintageguitars.com/blogs/ivg-blog/whats-the-deal-with-fender-reverb-units\">Imperial Vintage Guitars</a>。",
+    "Dick Dale：美联社 2019 年的讣告（<a href=\"https://www.cbc.ca/news/entertainment/obit-dick-dale-1.5060861\">CBC 转载</a>）；<a href=\"https://www.npr.org/transcripts/704562476\">NPR（2019）</a>；<a href=\"https://www.guitarplayer.com/gear/before-the-100-watt-marshall-stack-there-was-the-mighty-fender-showman\">Guitar Player，Fender Showman 一文</a>；<a href=\"https://www.latimes.com/socal/daily-pilot/news/tn-dpt-xpm-2003-03-16-export26027-story.html\">Daily Pilot（2003）</a>。均为本站转述。",
+    "《Let's Go Trippin'》（1961）、《Misirlou》（Dale 的 1962 年版）和这些录音仍在版权期内，本站不转载，也不转写。演示和配乐都是 <a href=\"https://github.com/claw-works/muser\">muser</a> 写的原创示意。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（教堂、客厅、弹簧箱、作坊、海边的舞厅、浪），不是照片，也不是按史料复原的当年样子。视频里的场景插画同此；角色的冲浪装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
+    "乐器：muser-yinse 的 FreePats 电吉他直录、干净音箱与 1x12 箱体模型（CC0），Karoryfer emily 电吉他与 babyblue 贝斯（CC0），cloudbeer 套鼓与三弹簧混响箱模型（Apache-2.0）。"
+  ]
+}
