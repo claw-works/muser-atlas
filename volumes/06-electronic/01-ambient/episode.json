@@ -48,6 +48,57 @@
   "credits": [
     "Brian Eno 的话：《Discreet Music》唱片说明（Obscure Records，1975），据 audiolabo.free.fr「Ambient Music」页的转录；「Ambient Music」，《Ambient 1: Music for Airports》唱片说明（1978），据多处转引；Brian Eno，「<a href=\"https://inmotionmagazine.com/eno1.html\">Generative Music</a>」，1996 年 6 月 8 日旧金山 Imagination Conference 演讲，In Motion Magazine 刊载的文字稿。均为本站转述，引号里的短语是原文。",
     "《Discreet Music》《Music for Airports》的录音和作品仍在版权期内，本站不转载，也不用原曲的音。演示是 <a href=\"https://github.com/claw-works/muser\">muser</a> 写的原创示意。",
-    "插画：本站用 Qwen Image 2.1 生成的 3D 示意图（卧室、录音室、候机厅、唱片），不是照片，也不是按史料复原的当年样子。"
-  ]
+    "插画：本站用 Qwen Image 2.1 生成的 3D 示意图（卧室、录音室、候机厅、唱片），不是照片，也不是按史料复原的当年样子。视频里的场景插画同此；角色的 3D 定妆图由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。"
+  ],
+  "duration": "5:41",
+  "bilibili_url": "https://www.bilibili.com/video/BV1hhCMzKEGB",
+  "video_note": "蟹老师和虾小弟换成 3D 的样子，从 1975 年一台只响了一边的音响讲起：Eno 躺在床上，听一张几乎听不见的竖琴唱片，想到了「可以不去听，也值得去听」的音乐；再讲他怎么把几个唱出来的音录在长短不一的磁带圈上，最后用 muser 做一遍：同样六个音，8 秒一圈和长短不一，听得出差别。视频按故事讲，原话的出处在下面的文章里。5 分 41 秒。",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "最安静的电子音乐"
+    ],
+    [
+      33,
+      "一台只响了一边的音响"
+    ],
+    [
+      79,
+      "像雨声一样"
+    ],
+    [
+      96,
+      "可以不听，也值得听"
+    ],
+    [
+      130,
+      "绕在椅子上的磁带"
+    ],
+    [
+      171,
+      "六条循环，两种转法"
+    ],
+    [
+      299,
+      "没人理的唱片"
+    ],
+    [
+      329,
+      "片尾"
+    ]
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "F 调的慢速铺底，压在对白底下：柔和的正弦铺底音色在 Fmaj9、Dm9、B♭maj7、C6sus 四个和弦之间慢慢换，每个和弦四小节；偶尔几个高音的玻璃音色，底下一个很长的低音 F。没有用合唱，好和演示里唱出来的音分开。原创。约 5 分钟。这里只放工程：运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐，只用 muser 内置音色，不用装别的乐器。",
+    "project": "music/bgm.muser.json",
+    "install": "（不用装：只用 muser 内置的 poly.soft_sine_pad、poly.warm_analog_pad、poly.glass_pad）"
+  }
 }

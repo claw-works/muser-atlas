@@ -17,7 +17,17 @@
     <div><p class="chapter-meta">06-01 · <a href="../">卷六 · 电子音乐全家族</a></p><h1>绕在椅子上的磁带<span class="subtitle">氛围音乐 · 循环与相位</span></h1><p class="lede">1975 年，Brian Eno 出了个意外，只能躺在床上。朋友带来一张竖琴唱片，他放上以后才发现音量开得极小，还有一边喇叭不响，可他起不来，只好就这么听。三年后，他把几个唱出来的音录在长短不一的磁带圈上，最长的一条要绕过录音室里的一排椅子，让它们各转各的：这就是《Music for Airports》里的一首。</p></div>
     <img class="chapter-art" src="studio-loops.webp" alt="3D 黏土风格的微缩场景：1970 年代的录音室，左边一台盘式录音机，一条长长的棕色磁带从机器上拉出来，绕过一排镀铬的铝管椅子，旁边有一支话筒和一张小调音台。本站用 AI 生成的示意插画。">
   </section>
-  
+  <section class="watch" aria-labelledby="watch-title">
+    <div class="volume"><span>视频讲解</span><h2 id="watch-title">先看一遍</h2></div>
+    <div class="watch-row">
+      <div class="player"><iframe src="https://player.bilibili.com/player.html?bvid=BV1hhCMzKEGB&amp;page=1&amp;autoplay=0&amp;high_quality=1"
+        title="视频：绕在椅子上的磁带" loading="lazy" allowfullscreen
+        sandbox="allow-scripts allow-same-origin allow-popups allow-presentation"></iframe></div>
+      <div class="watch-side"><p>蟹老师和虾小弟换成 3D 的样子，从 1975 年一台只响了一边的音响讲起：Eno 躺在床上，听一张几乎听不见的竖琴唱片，想到了「可以不去听，也值得去听」的音乐；再讲他怎么把几个唱出来的音录在长短不一的磁带圈上，最后用 muser 做一遍：同样六个音，8 秒一圈和长短不一，听得出差别。视频按故事讲，原话的出处在下面的文章里。5 分 41 秒。</p>
+        <ol class="chapters"><li><a href="https://www.bilibili.com/video/BV1hhCMzKEGB?t=0"><time>00:00</time>片头</a></li><li><a href="https://www.bilibili.com/video/BV1hhCMzKEGB?t=7"><time>00:07</time>标题</a></li><li><a href="https://www.bilibili.com/video/BV1hhCMzKEGB?t=14"><time>00:14</time>最安静的电子音乐</a></li><li><a href="https://www.bilibili.com/video/BV1hhCMzKEGB?t=33"><time>00:33</time>一台只响了一边的音响</a></li><li><a href="https://www.bilibili.com/video/BV1hhCMzKEGB?t=79"><time>01:19</time>像雨声一样</a></li><li><a href="https://www.bilibili.com/video/BV1hhCMzKEGB?t=96"><time>01:36</time>可以不听，也值得听</a></li><li><a href="https://www.bilibili.com/video/BV1hhCMzKEGB?t=130"><time>02:10</time>绕在椅子上的磁带</a></li><li><a href="https://www.bilibili.com/video/BV1hhCMzKEGB?t=171"><time>02:51</time>六条循环，两种转法</a></li><li><a href="https://www.bilibili.com/video/BV1hhCMzKEGB?t=299"><time>04:59</time>没人理的唱片</a></li><li><a href="https://www.bilibili.com/video/BV1hhCMzKEGB?t=329"><time>05:29</time>片尾</a></li></ol>
+        <p><a class="out" href="https://www.bilibili.com/video/BV1hhCMzKEGB">到 B 站观看、评论 ↗</a></p></div>
+    </div>
+  </section>
   <article class="manuscript-story" aria-labelledby="story-title">
   <figure><a href="bedroom.webp"><img src="bedroom.webp" loading="lazy" width="1000" height="562" alt="3D 黏土风格的微缩场景：一间小卧室，单人床上搭着青绿色的毯子，床边柜上一台唱机，两边各一只小音箱，窗外在下雨，台灯亮着暖光。本站用 AI 生成的示意插画。"></a><figcaption>1975 年的卧室，本站的示意插画，不是照片。点击放大。</figcaption></figure>
   <div><h2 id="story-title">一台只响了一边的音响</h2>
@@ -69,7 +79,15 @@
       <div><a download href="sketches/one-loop.muser.json">下载工程 ↓</a><a download href="sketches/one-loop.mp3">MP3 ↓</a></div>
     </article></div>
   </section>
-  
+  <section class="bgm" aria-labelledby="bgm-title">
+    <div class="volume"><h2 id="bgm-title">本集配乐</h2></div>
+    <div class="bgm-row">
+      <div><p>F 调的慢速铺底，压在对白底下：柔和的正弦铺底音色在 Fmaj9、Dm9、B♭maj7、C6sus 四个和弦之间慢慢换，每个和弦四小节；偶尔几个高音的玻璃音色，底下一个很长的低音 F。没有用合唱，好和演示里唱出来的音分开。原创。约 5 分钟。这里只放工程：运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐，只用 muser 内置音色，不用装别的乐器。</p>
+        
+        <div class="downloads"><a download href="music/bgm.muser.json">下载工程 ↓</a></div></div>
+      <div class="needs"><strong>先装好乐器</strong><code>（不用装：只用 muser 内置的 poly.soft_sine_pad、poly.warm_analog_pad、poly.glass_pad）</code></div>
+    </div>
+  </section>
   <section class="prompt-section" aria-labelledby="prompt-title">
     <div class="volume"><h2 id="prompt-title">muser 提示词</h2></div>
     <p>复制下面这段话，发给已安装 muser 的 AI 助手。</p>
@@ -79,7 +97,7 @@
 
 再存一个对照工程：同样六个音，间隔都改成 8 秒。两个都校验、导出 WAV，告诉我听起来有什么不同，以及第一个工程要过多久才会完整地重复一次。</blockquote>
   </section>
-  <section class="credits" aria-labelledby="credits-title"><h2 id="credits-title">出处</h2><ul><li>Brian Eno 的话：《Discreet Music》唱片说明（Obscure Records，1975），据 audiolabo.free.fr「Ambient Music」页的转录；「Ambient Music」，《Ambient 1: Music for Airports》唱片说明（1978），据多处转引；Brian Eno，「<a href="https://inmotionmagazine.com/eno1.html">Generative Music</a>」，1996 年 6 月 8 日旧金山 Imagination Conference 演讲，In Motion Magazine 刊载的文字稿。均为本站转述，引号里的短语是原文。</li><li>《Discreet Music》《Music for Airports》的录音和作品仍在版权期内，本站不转载，也不用原曲的音。演示是 <a href="https://github.com/claw-works/muser">muser</a> 写的原创示意。</li><li>插画：本站用 Qwen Image 2.1 生成的 3D 示意图（卧室、录音室、候机厅、唱片），不是照片，也不是按史料复原的当年样子。</li></ul></section>
+  <section class="credits" aria-labelledby="credits-title"><h2 id="credits-title">出处</h2><ul><li>Brian Eno 的话：《Discreet Music》唱片说明（Obscure Records，1975），据 audiolabo.free.fr「Ambient Music」页的转录；「Ambient Music」，《Ambient 1: Music for Airports》唱片说明（1978），据多处转引；Brian Eno，「<a href="https://inmotionmagazine.com/eno1.html">Generative Music</a>」，1996 年 6 月 8 日旧金山 Imagination Conference 演讲，In Motion Magazine 刊载的文字稿。均为本站转述，引号里的短语是原文。</li><li>《Discreet Music》《Music for Airports》的录音和作品仍在版权期内，本站不转载，也不用原曲的音。演示是 <a href="https://github.com/claw-works/muser">muser</a> 写的原创示意。</li><li>插画：本站用 Qwen Image 2.1 生成的 3D 示意图（卧室、录音室、候机厅、唱片），不是照片，也不是按史料复原的当年样子。视频里的场景插画同此；角色的 3D 定妆图由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。</li></ul></section>
 </main>
 </body>
 </html>
