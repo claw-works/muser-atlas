@@ -9,7 +9,7 @@
  "tracks": [
   {
    "name": "木吉他",
-   "instrument": "yinse:pluck/freepats/steel-string-guitar",
+   "instrument": "yinse:pluck/meta/steel-guitar",
    "gain_db": -10,
    "pan": -0.35,
    "humanize": {
@@ -3274,8 +3274,8 @@
   },
   {
    "name": "电吉他 · 回声",
-   "instrument": "yinse:pluck/freepats/electric-guitar-di",
-   "gain_db": -2,
+   "instrument": "yinse:pluck/karoryfer/emily-guitar-di",
+   "gain_db": -5,
    "pan": 0.25,
    "humanize": {
     "swing": 57,
@@ -3287,6 +3287,7 @@
     {
      "type": "amp",
      "model": "yinse:amp/freepats/clean",
+     "cabinet": "yinse:cabinet/freepats/combo-1x12",
      "gain": 3,
      "treble": 6.5,
      "output_db": 8

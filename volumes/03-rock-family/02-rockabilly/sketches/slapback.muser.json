@@ -9,8 +9,8 @@
  "tracks": [
   {
    "name": "电吉他 · 回声",
-   "instrument": "yinse:pluck/freepats/electric-guitar-di",
-   "gain_db": 0,
+   "instrument": "yinse:pluck/karoryfer/emily-guitar-di",
+   "gain_db": -3,
    "pan": 0.0,
    "humanize": {
     "swing": 57,
@@ -22,6 +22,7 @@
     {
      "type": "amp",
      "model": "yinse:amp/freepats/clean",
+     "cabinet": "yinse:cabinet/freepats/combo-1x12",
      "gain": 3,
      "treble": 6.5,
      "output_db": 8
