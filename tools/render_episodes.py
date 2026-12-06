@@ -34,7 +34,30 @@ def clock(seconds):
     return f'{seconds // 60:02d}:{seconds % 60:02d}'
 
 
-def render(record):
+def sidebar(volumes, root, here=None):
+    """The volume menu, a sticky sidebar on wide screens (hidden below 1080 px, where the home page's
+    「按卷浏览」 section does the job). `here` is the folder of the current volume or episode: that volume
+    opens to list its episodes in code order, and the current page is marked."""
+    rows = []
+    for folder, volume, items in sorted(volumes, key=lambda v: v[1]['number']):
+        opened = here is not None and (here == folder or here.parent == folder)
+        href = escape(root + folder.relative_to(ROOT).as_posix() + '/')
+        mark = ' aria-current="page"' if here == folder else ''
+        state = ' class="open"' if opened else ''
+        row = (f'<li{state}><a href="{href}"{mark}><span>{escape(volume["label"])}</span>'
+               f'{escape(volume["title"])}<small>{len(items)} 集</small></a>')
+        if opened and items:
+            row += '<ol>' + ''.join(
+                f'<li><a href="{escape(root + f.relative_to(ROOT).as_posix())}/"'
+                + (' aria-current="page"' if here == f else '')
+                + f'><span>{escape(d["code"])}</span>{escape(d["title"])}</a></li>'
+                for f, d in sorted(items, key=lambda it: it[1]['code'])) + '</ol>'
+        rows.append(row + '</li>')
+    return ('<aside class="sidebar" aria-label="分卷目录"><p class="sidebar-title">分卷目录</p><ol>'
+            + ''.join(rows) + '</ol></aside>')
+
+
+def render(record, volumes):
     data = json.loads(record.read_text())
     folder = record.parent
 
@@ -57,6 +80,7 @@ def render(record):
     fields = {k: escape(str(v)) for k, v in data.items() if isinstance(v, (str, int, float))}
     fields['root'] = '../' * len(folder.relative_to(ROOT).parts)
     fields['css_version'] = CSS_VERSION
+    fields['sidebar'] = sidebar(volumes, fields['root'], folder)
     fields['code'] = escape(data.get('code') or f"第 {data['number']} 集")
     # Every episode from 01-02 on has a subtitle naming what it is about: 课本里的第二条线 / 奥尔加农 · 早期复调.
     subtitle = data.get('subtitle', '')
@@ -141,16 +165,18 @@ def newest_first(items):
     return sorted(items, key=lambda it: (it[1]['date'], it[1]['code']), reverse=True)
 
 
-def render_volume(folder, volume, items):
+def render_volume(folder, volume, items, volumes):
     fields = {k: escape(str(v)) for k, v in volume.items()}
     fields.update(root='../../', css_version=CSS_VERSION, count=str(len(items)),
+                  sidebar=sidebar(volumes, '../../', folder),
                   episodes='\n'.join(entry(f, d, '../../') for f, d in newest_first(items)))
     (folder / 'index.html').write_text(VOLUME_TEMPLATE.substitute(fields))
 
 
 def render_index(volumes):
     """The home page: the newest episodes across all volumes, then one row per volume. Written between the
-    <!-- catalog --> and <!-- /catalog --> markers; the rest of index.html is edited by hand."""
+    <!-- catalog --> and <!-- /catalog --> markers, and the volume sidebar between <!-- sidebar --> and
+    <!-- /sidebar -->; the rest of index.html is edited by hand."""
     import re
     everything = [it for _, _, items in volumes for it in items]
     latest = '\n'.join(entry(f, d, '') for f, d in newest_first(everything)[:LATEST])
@@ -168,20 +194,24 @@ def render_index(volumes):
     html, n = re.subn(r'<!-- catalog -->.*?<!-- /catalog -->', lambda m: catalog, html, flags=re.S)
     if n != 1:
         raise ValueError('index.html needs exactly one <!-- catalog --> … <!-- /catalog --> block')
+    side = f'<!-- sidebar -->{sidebar(volumes, "")}<!-- /sidebar -->'
+    html, n = re.subn(r'<!-- sidebar -->.*?<!-- /sidebar -->', lambda m: side, html, flags=re.S)
+    if n != 1:
+        raise ValueError('index.html needs exactly one <!-- sidebar --> … <!-- /sidebar --> block')
     index.write_text(re.sub(r'href="atlas\.css(\?v=[0-9a-f]+)?"', f'href="atlas.css?v={CSS_VERSION}"', html))
 
 
 if __name__ == '__main__':
+    # Read every record first: each page's sidebar lists all volumes.
     volumes = []
     for vfile in sorted(ROOT.glob('volumes/*/volume.json')):
-        items = []
-        for record in sorted(vfile.parent.glob('*/episode.json')):
-            record.with_name('index.html').write_text(render(record))
-            items.append((record.parent, json.loads(record.read_text())))
-        volume = json.loads(vfile.read_text())
-        render_volume(vfile.parent, volume, items)
-        volumes.append((vfile.parent, volume, items))
+        items = [(r.parent, json.loads(r.read_text())) for r in sorted(vfile.parent.glob('*/episode.json'))]
+        volumes.append((vfile.parent, json.loads(vfile.read_text()), items))
     stray = set(ROOT.glob('volumes/*/*/episode.json')) - {f / 'episode.json' for _, _, its in volumes for f, _ in its}
     if stray:
         raise ValueError(f'Episodes in a folder without volume.json: {sorted(stray)}')
+    for folder, volume, items in volumes:
+        for episode, _ in items:
+            (episode / 'index.html').write_text(render(episode / 'episode.json', volumes))
+        render_volume(folder, volume, items, volumes)
     render_index(volumes)
