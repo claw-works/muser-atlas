@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 520" font-family="Noto Sans CJK SC, PingFang SC, sans-serif">
+<rect width="1180" height="520" fill="#f2eee3"/>
+<text x="20" y="36" font-size="19" font-weight="700" fill="#262a24">都是 8 秒一圈：每 8 秒一模一样</text>
+<line x1="110.0" y1="50" x2="110.0" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="110.0" y="226" font-size="13" fill="#8f897a" text-anchor="middle">0</text>
+<line x1="196.7" y1="50" x2="196.7" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="196.7" y="226" font-size="13" fill="#8f897a" text-anchor="middle">5</text>
+<line x1="283.3" y1="50" x2="283.3" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="283.3" y="226" font-size="13" fill="#8f897a" text-anchor="middle">10</text>
+<line x1="370.0" y1="50" x2="370.0" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="370.0" y="226" font-size="13" fill="#8f897a" text-anchor="middle">15</text>
+<line x1="456.7" y1="50" x2="456.7" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="456.7" y="226" font-size="13" fill="#8f897a" text-anchor="middle">20</text>
+<line x1="543.3" y1="50" x2="543.3" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="543.3" y="226" font-size="13" fill="#8f897a" text-anchor="middle">25</text>
+<line x1="630.0" y1="50" x2="630.0" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="630.0" y="226" font-size="13" fill="#8f897a" text-anchor="middle">30</text>
+<line x1="716.7" y1="50" x2="716.7" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="716.7" y="226" font-size="13" fill="#8f897a" text-anchor="middle">35</text>
+<line x1="803.3" y1="50" x2="803.3" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="803.3" y="226" font-size="13" fill="#8f897a" text-anchor="middle">40</text>
+<line x1="890.0" y1="50" x2="890.0" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="890.0" y="226" font-size="13" fill="#8f897a" text-anchor="middle">45</text>
+<line x1="976.7" y1="50" x2="976.7" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="976.7" y="226" font-size="13" fill="#8f897a" text-anchor="middle">50</text>
+<line x1="1063.3" y1="50" x2="1063.3" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="1063.3" y="226" font-size="13" fill="#8f897a" text-anchor="middle">55</text>
+<line x1="1150.0" y1="50" x2="1150.0" y2="206" stroke="#d4cebe" stroke-width="1"/>
+<text x="1150.0" y="226" font-size="13" fill="#8f897a" text-anchor="middle">60</text>
+<text x="20" y="68" font-size="15" fill="#8f897a">A3</text>
+<rect x="110.0" y="55" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="248.7" y="55" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="387.3" y="55" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="526.0" y="55" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="664.7" y="55" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="803.3" y="55" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<text x="20" y="94" font-size="15" fill="#8f897a">D4</text>
+<rect x="133.1" y="81" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="271.8" y="81" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="410.4" y="81" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="549.1" y="81" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="687.8" y="81" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="826.4" y="81" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<text x="20" y="120" font-size="15" fill="#8f897a">E4</text>
+<rect x="156.2" y="107" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="294.9" y="107" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="433.6" y="107" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="572.2" y="107" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="710.9" y="107" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="849.6" y="107" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<text x="20" y="146" font-size="15" fill="#8f897a">F#4</text>
+<rect x="179.3" y="133" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="318.0" y="133" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="456.7" y="133" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="595.3" y="133" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="734.0" y="133" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="872.7" y="133" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<text x="20" y="172" font-size="15" fill="#8f897a">A4</text>
+<rect x="202.4" y="159" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="341.1" y="159" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="479.8" y="159" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="618.4" y="159" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="757.1" y="159" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="895.8" y="159" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<text x="20" y="198" font-size="15" fill="#8f897a">C#5</text>
+<rect x="225.6" y="185" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="364.2" y="185" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="502.9" y="185" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="641.6" y="185" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<rect x="780.2" y="185" width="95.3" height="16" rx="6" fill="#8f897a" opacity="0.8"/>
+<text x="20" y="286" font-size="19" font-weight="700" fill="#262a24">17.3 到 31.3 秒一圈，互相除不尽：一直在变</text>
+<line x1="110.0" y1="300" x2="110.0" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="110.0" y="476" font-size="13" fill="#8f897a" text-anchor="middle">0</text>
+<line x1="196.7" y1="300" x2="196.7" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="196.7" y="476" font-size="13" fill="#8f897a" text-anchor="middle">5</text>
+<line x1="283.3" y1="300" x2="283.3" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="283.3" y="476" font-size="13" fill="#8f897a" text-anchor="middle">10</text>
+<line x1="370.0" y1="300" x2="370.0" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="370.0" y="476" font-size="13" fill="#8f897a" text-anchor="middle">15</text>
+<line x1="456.7" y1="300" x2="456.7" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="456.7" y="476" font-size="13" fill="#8f897a" text-anchor="middle">20</text>
+<line x1="543.3" y1="300" x2="543.3" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="543.3" y="476" font-size="13" fill="#8f897a" text-anchor="middle">25</text>
+<line x1="630.0" y1="300" x2="630.0" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="630.0" y="476" font-size="13" fill="#8f897a" text-anchor="middle">30</text>
+<line x1="716.7" y1="300" x2="716.7" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="716.7" y="476" font-size="13" fill="#8f897a" text-anchor="middle">35</text>
+<line x1="803.3" y1="300" x2="803.3" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="803.3" y="476" font-size="13" fill="#8f897a" text-anchor="middle">40</text>
+<line x1="890.0" y1="300" x2="890.0" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="890.0" y="476" font-size="13" fill="#8f897a" text-anchor="middle">45</text>
+<line x1="976.7" y1="300" x2="976.7" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="976.7" y="476" font-size="13" fill="#8f897a" text-anchor="middle">50</text>
+<line x1="1063.3" y1="300" x2="1063.3" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="1063.3" y="476" font-size="13" fill="#8f897a" text-anchor="middle">55</text>
+<line x1="1150.0" y1="300" x2="1150.0" y2="456" stroke="#d4cebe" stroke-width="1"/>
+<text x="1150.0" y="476" font-size="13" fill="#8f897a" text-anchor="middle">60</text>
+<text x="20" y="318" font-size="15" fill="#8f897a">A3</text>
+<rect x="110.0" y="305" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<rect x="409.9" y="305" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<rect x="709.7" y="305" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<rect x="1009.6" y="305" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<text x="20" y="344" font-size="15" fill="#8f897a">D4</text>
+<rect x="163.7" y="331" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<rect x="505.2" y="331" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<rect x="846.7" y="331" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<text x="20" y="370" font-size="15" fill="#8f897a">E4</text>
+<rect x="220.9" y="357" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<rect x="586.7" y="357" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<rect x="952.4" y="357" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<text x="20" y="396" font-size="15" fill="#8f897a">F#4</text>
+<rect x="139.5" y="383" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<rect x="553.7" y="383" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<rect x="968.0" y="383" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<text x="20" y="422" font-size="15" fill="#8f897a">A4</text>
+<rect x="269.5" y="409" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<rect x="728.8" y="409" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<text x="20" y="448" font-size="15" fill="#8f897a">C#5</text>
+<rect x="189.7" y="435" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<rect x="732.3" y="435" width="95.3" height="16" rx="6" fill="#2c6f6b" opacity="0.8"/>
+<text x="1160" y="512" font-size="13" fill="#8f897a" text-anchor="end">横轴：秒 · 每一格是一个唱出来的音</text>
+</svg>

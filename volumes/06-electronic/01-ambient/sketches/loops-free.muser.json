@@ -1,0 +1,451 @@
+{
+ "name": "loops-free",
+ "description": "muser 原创示意，不是 Eno 的作品：六个唱出来的音（A3、D4、E4、F#4、A4、C#5），每个音一条循环。六条循环分别是 17.3、19.7、21.1、23.9、26.5、31.3 秒一圈，互相除不尽。",
+ "tempo": 60,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_effects": [
+  {
+   "type": "tape",
+   "drive_db": 3,
+   "wow_cents": 6,
+   "flutter_cents": 2,
+   "mix": 0.7
+  },
+  {
+   "type": "reverb",
+   "mix": 0.42,
+   "decay_seconds": 7.0
+  }
+ ],
+ "tracks": [
+  {
+   "name": "loop 1 · A3 · every 17.3 s",
+   "instrument": "choir.ooh",
+   "gain_db": -4,
+   "pan": -0.6,
+   "instrument_params": {
+    "singers": 3,
+    "attack": 1.4,
+    "release": 2.8,
+    "vibrato_depth": 8,
+    "breathiness": 0.3
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 180,
+     "notes": [
+      {
+       "pitch": 57,
+       "start": 0.0,
+       "length": 5.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 57,
+       "start": 17.3,
+       "length": 5.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 57,
+       "start": 34.6,
+       "length": 5.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 57,
+       "start": 51.9,
+       "length": 5.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 57,
+       "start": 69.2,
+       "length": 5.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 57,
+       "start": 86.5,
+       "length": 5.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 57,
+       "start": 103.8,
+       "length": 5.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 57,
+       "start": 121.1,
+       "length": 5.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 57,
+       "start": 138.4,
+       "length": 5.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 57,
+       "start": 155.7,
+       "length": 5.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 57,
+       "start": 173.0,
+       "length": 5.5,
+       "velocity": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "loop 2 · D4 · every 19.7 s",
+   "instrument": "choir.ooh",
+   "gain_db": -4,
+   "pan": -0.36,
+   "instrument_params": {
+    "singers": 3,
+    "attack": 1.4,
+    "release": 2.8,
+    "vibrato_depth": 8,
+    "breathiness": 0.3
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 180,
+     "notes": [
+      {
+       "pitch": 62,
+       "start": 3.1,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 62,
+       "start": 22.8,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 62,
+       "start": 42.5,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 62,
+       "start": 62.2,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 62,
+       "start": 81.9,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 62,
+       "start": 101.6,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 62,
+       "start": 121.3,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 62,
+       "start": 141.0,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 62,
+       "start": 160.7,
+       "length": 5.5,
+       "velocity": 0.42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "loop 3 · E4 · every 21.1 s",
+   "instrument": "choir.ooh",
+   "gain_db": -4,
+   "pan": -0.12,
+   "instrument_params": {
+    "singers": 3,
+    "attack": 1.4,
+    "release": 2.8,
+    "vibrato_depth": 8,
+    "breathiness": 0.3
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 180,
+     "notes": [
+      {
+       "pitch": 64,
+       "start": 6.4,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 64,
+       "start": 27.5,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 64,
+       "start": 48.6,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 64,
+       "start": 69.7,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 64,
+       "start": 90.8,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 64,
+       "start": 111.9,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 64,
+       "start": 133.0,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 64,
+       "start": 154.1,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 64,
+       "start": 175.2,
+       "length": 5.5,
+       "velocity": 0.42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "loop 4 · F#4 · every 23.9 s",
+   "instrument": "choir.ooh",
+   "gain_db": -4,
+   "pan": 0.12,
+   "instrument_params": {
+    "singers": 3,
+    "attack": 1.4,
+    "release": 2.8,
+    "vibrato_depth": 8,
+    "breathiness": 0.3
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 180,
+     "notes": [
+      {
+       "pitch": 66,
+       "start": 1.7,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 66,
+       "start": 25.6,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 66,
+       "start": 49.5,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 66,
+       "start": 73.4,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 66,
+       "start": 97.3,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 66,
+       "start": 121.2,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 66,
+       "start": 145.1,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 66,
+       "start": 169.0,
+       "length": 5.5,
+       "velocity": 0.42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "loop 5 · A4 · every 26.5 s",
+   "instrument": "choir.ooh",
+   "gain_db": -4,
+   "pan": 0.36,
+   "instrument_params": {
+    "singers": 3,
+    "attack": 1.4,
+    "release": 2.8,
+    "vibrato_depth": 8,
+    "breathiness": 0.3
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 180,
+     "notes": [
+      {
+       "pitch": 69,
+       "start": 9.2,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 69,
+       "start": 35.7,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 69,
+       "start": 62.2,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 69,
+       "start": 88.7,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 69,
+       "start": 115.2,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 69,
+       "start": 141.7,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 69,
+       "start": 168.2,
+       "length": 5.5,
+       "velocity": 0.42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "loop 6 · C#5 · every 31.3 s",
+   "instrument": "choir.ooh",
+   "gain_db": -4,
+   "pan": 0.6,
+   "instrument_params": {
+    "singers": 3,
+    "attack": 1.4,
+    "release": 2.8,
+    "vibrato_depth": 8,
+    "breathiness": 0.3
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 180,
+     "notes": [
+      {
+       "pitch": 73,
+       "start": 4.6,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 73,
+       "start": 35.9,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 73,
+       "start": 67.2,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 73,
+       "start": 98.5,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 73,
+       "start": 129.8,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 73,
+       "start": 161.1,
+       "length": 5.5,
+       "velocity": 0.42
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

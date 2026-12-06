@@ -1,0 +1,64 @@
+{
+ "name": "one-loop",
+ "description": "muser 原创示意，不是 Eno 的作品：六个唱出来的音（A3、D4、E4、F#4、A4、C#5），每个音一条循环。只放第四条：F#4，每 23.9 秒一圈。",
+ "tempo": 60,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_effects": [
+  {
+   "type": "tape",
+   "drive_db": 3,
+   "wow_cents": 6,
+   "flutter_cents": 2,
+   "mix": 0.7
+  },
+  {
+   "type": "reverb",
+   "mix": 0.42,
+   "decay_seconds": 7.0
+  }
+ ],
+ "tracks": [
+  {
+   "name": "loop 4 · F#4 · every 23.9 s",
+   "instrument": "choir.ooh",
+   "gain_db": -4,
+   "pan": 0.12,
+   "instrument_params": {
+    "singers": 3,
+    "attack": 1.4,
+    "release": 2.8,
+    "vibrato_depth": 8,
+    "breathiness": 0.3
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 72,
+     "notes": [
+      {
+       "pitch": 66,
+       "start": 1.7,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 66,
+       "start": 25.6,
+       "length": 5.5,
+       "velocity": 0.42
+      },
+      {
+       "pitch": 66,
+       "start": 49.5,
+       "length": 5.5,
+       "velocity": 0.42
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
