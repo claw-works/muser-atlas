@@ -1,0 +1,73 @@
+{
+  "volume": "卷七 · 非洲与拉丁",
+  "number": 1,
+  "code": "07-01",
+  "genre": "探戈",
+  "title": "漂洋过海的风箱",
+  "subtitle": "探戈 Tango · 班多钮",
+  "date": "2026-12-07",
+  "intro": "1840 年代，德国小城 Krefeld 的一家乐器店改出了一件带风箱的乐器，用老板的名字命名：班多钮。几十年后，它跟着移民和水手过了大西洋，在布宜诺斯艾利斯港口边的酒馆和舞厅里，成了探戈的声音。",
+  "illustration": {
+    "src": "milonga.webp",
+    "alt": "墨线手绘：1930 年代布宜诺斯艾利斯夜里的一座老舞厅，大木地板，四周小圆桌和椅子，水晶吊灯，尽头的高台上摆着四把给班多钮手的椅子、两个小提琴谱架、一台立式钢琴和一把低音提琴，台上还没有人。本站用 AI 生成的示意插画。"
+  },
+  "listen_title": "演示：哈巴涅拉和 marcato",
+  "listen_note": "同一段原创旋律，D 小调，两种伴奏：先是 2/4 拍的哈巴涅拉（每分钟 104 拍，左手的节奏取自 1913 年《El Choclo》印本），再是慢下来的四拍 marcato（每分钟 132 拍，每拍一个和弦，第一、三拍更重）。旋律都由班多钮奏，风箱一句一句推起来。muser 原创示意。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "2/4 · 哈巴涅拉",
+      "note": "钢琴左手每小节：一个附点八分音符的低音，一个十六分音符和一个八分音符的和弦，再一个八分音符的低音。班多钮用 muser 的 yinse.blow.bandoneon（register 选 bandoneon：低音和中音簧片差一个八度），风箱压力 bellows 按两小节一句自动化。",
+      "audio": "sketches/habanera.mp3",
+      "project": "sketches/habanera.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "四拍 · marcato",
+      "note": "同一段旋律，时值都放长一倍，四拍一小节；钢琴每拍一个短和弦，第一、三拍更重，低音提琴拨弦在第一、三拍。",
+      "audio": "sketches/marcato.mp3",
+      "project": "sketches/marcato.muser.json"
+    }
+  ],
+  "extras_title": "更多演示",
+  "extras_note": "钢琴、长笛、小提琴、低音提琴都来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>：立式钢琴 <code>strike/meta/upright-piano</code>，长笛 <code>blow/vsco/flute-vib</code>，独奏小提琴 <code>bow/vsco/violin</code>，小提琴组 <code>bow/vsco/violins</code>，低音提琴拨弦 <code>pluck/vsco/contrabass-pizz</code>。班多钮是 muser 自带的 <code>yinse.blow.bandoneon</code>（yinse 库里还没有班多钮）。和弦按 Dm A7 Dm A7 · Gm Dm A7 Dm 走，旋律都是原创的。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "一个按钮，两个音",
+      "note": "班多钮：同样四个按钮，先拉开风箱按一遍，再压回去按一遍，出来的是另一组音。这只是示意，muser 不模拟风箱的方向，音是按谱写进去的，也不是哪一种班多钮的真实键位。",
+      "audio": "sketches/push-pull.mp3",
+      "project": "sketches/push-pull.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "三人小乐队",
+      "note": "1910 年以前那样的编制，还没有班多钮：长笛奏旋律，小提琴在句尾的空当里应答，钢琴左手是 1913 年谱上那种哈巴涅拉节奏。",
+      "audio": "sketches/trio.mp3",
+      "project": "sketches/trio.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "班多钮来了",
+      "note": "同样八小节，旋律交给班多钮（低一个八度），风箱两小节一句推起来再收回去。",
+      "audio": "sketches/bandoneon.mp3",
+      "project": "sketches/bandoneon.muser.json"
+    },
+    {
+      "label": "4",
+      "title": "典型乐队",
+      "note": "两台班多钮（第二台在下面跟一条和声）、小提琴组、钢琴、低音提琴，四拍 marcato。每小节第一拍前，钢琴和低音提琴从低半音的地方拖上来（arrastre，「拖」），最后两下「锵——锵」收住。",
+      "audio": "sketches/tipica.mp3",
+      "project": "sketches/tipica.muser.json"
+    }
+  ],
+  "muser_prompt": "请用 muser 写一段 8 小节的探戈示意，D 小调，2/4 拍，每分钟 104 拍，和弦 Dm A7 Dm A7 Gm Dm A7 Dm。\n\n旋律用 yinse.blow.bandoneon（instrument_params 里 register 选 bandoneon），给 bellows 加自动化，每两小节从 0.45 推到 0.9 再回落。伴奏用 yinse:strike/meta/upright-piano 的左手：每小节第 1 拍一个附点八分音符的低音，后面一个十六分音符和一个八分音符的和弦，最后一个八分音符的低音（哈巴涅拉节奏）。\n\n再存一个工程：同样的旋律，时值放长一倍，改成 4/4 拍、每分钟 132 拍，伴奏改成每拍一个短和弦、第一和第三拍更重，加一把 yinse:pluck/vsco/contrabass-pizz 在第一、三拍拨低音。两个都导出 WAV，告诉我两版走起来有什么不同。",
+  "credits": [
+    "Heinrich Band 和 Krefeld：<a href=\"https://www.n-tv.de/leben/Bandoneon-zog-von-Krefeld-aus-in-die-Welt-article22517138.html\">n-tv（2021）</a>，<a href=\"https://carl-friedrich-uhlig.de/heinrich-band-von-der-concertina-zum-bandonion/\">Carl-Friedrich-Uhlig 网站</a>；「代替管风琴」一说据 <a href=\"https://blogs.dickinson.edu/glossen/home-2/glossen-46-2020-current-issue/iii-kulturgeschichtliche-analysen-the-german-bandoneon-meets-the-tango/\">《Glossen》第 46 期（2020）</a>。",
+    "探戈的来路、班多钮进入探戈、班多钮日：<a href=\"https://elportaldeltango.com/origins-of-tango/\">El Portal del Tango「Origins of Tango」</a>、<a href=\"https://elportaldeltango.com/bandoneon/\">「Bandoneon」</a>；Vicente Greco 的第一次录音：<a href=\"https://www.todotango.com/historias/cronica/184/La-primera-grabacion-de-una-Orquesta-Tipica/\">Todotango</a>。",
+    "AA 和出口：<a href=\"https://www.carlsfeld.com/bandonion.html\">carlsfeld.com</a>，<a href=\"https://www.lanacion.com.ar/espectaculos/el-fueye-con-acento-aleman-nid94772/\">《La Nación》「El fueye, con acento alemán」</a>，<a href=\"https://www.bbc.com/news/business-29896409\">BBC（2014）</a>。节奏：<a href=\"https://tissimo.co/music-dictionary/tango\">Tissimo「Tango」</a>。均为本站转述。",
+    "谱：Á. G. Villoldo，《El Choclo》，《O Malho》第 573 期，里约热内卢，1913；巴西国家图书馆扫描，经 <a href=\"https://imslp.org/wiki/El_Choclo_(Villoldo,_%C3%81ngel_Gregorio)\">IMSLP</a>（公有领域）。演示只借用了它左手的节奏，旋律和和弦都是原创的。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（乐器店、小教堂、远洋轮、La Boca、酒馆、工厂、舞厅），不是照片，也不是按史料复原的当年样子。视频里的场景插画同此；角色的探戈装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
+    "乐器：muser-yinse 的 Meta 立式钢琴（CC0）、VSCO 长笛、小提琴、小提琴组、低音提琴拨弦（CC0）；muser 自带的班多钮。"
+  ]
+}

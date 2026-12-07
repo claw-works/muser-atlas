@@ -1,0 +1,90 @@
+{
+ "name": "一个按钮，两个音",
+ "description": "班多钮：同样四个按钮，先拉开风箱按一遍，再压回去按一遍，出来的是另一组音。只是示意，不是哪一种班多钮的真实键位。",
+ "tempo": 76,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": 8.5,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 1.6
+  }
+ ],
+ "tracks": [
+  {
+   "name": "班多钮",
+   "instrument": "yinse.blow.bandoneon",
+   "gain_db": -4,
+   "pan": 0.0,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.06
+   },
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 9.9,
+     "notes": [
+      {
+       "pitch": 62,
+       "start": 0,
+       "length": 0.9,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 65,
+       "start": 1,
+       "length": 0.9,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 2,
+       "length": 0.9,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 72,
+       "start": 3,
+       "length": 0.9,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 64,
+       "start": 5,
+       "length": 0.9,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 67,
+       "start": 6,
+       "length": 0.9,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 71,
+       "start": 7,
+       "length": 0.9,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 8,
+       "length": 0.9,
+       "velocity": 0.75
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "register": "bandoneon",
+    "bellows": 0.7
+   }
+  }
+ ]
+}
