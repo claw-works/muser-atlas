@@ -73,5 +73,56 @@
     "《Let's Go Trippin'》（1961）、《Misirlou》（Dale 的 1962 年版）和这些录音仍在版权期内，本站不转载，也不转写。演示和配乐都是 <a href=\"https://github.com/claw-works/muser\">muser</a> 写的原创示意。",
     "插画：本站用 Qwen Image 2.1 生成的墨线示意图（教堂、客厅、弹簧箱、作坊、海边的舞厅、浪），不是照片，也不是按史料复原的当年样子。视频里的场景插画同此；角色的冲浪装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
     "乐器：muser-yinse 的 FreePats 电吉他直录、干净音箱与 1x12 箱体模型（CC0），Karoryfer emily 电吉他与 babyblue 贝斯（CC0），cloudbeer 套鼓与三弹簧混响箱模型（Apache-2.0）。"
-  ]
+  ],
+  "duration": "6:22",
+  "bilibili_url": "https://www.bilibili.com/video/BV1YdkUz7ETz",
+  "video_note": "蟹老师和虾小弟换上夏威夷衫和花环，从 1939 年 Hammond 的弹簧混响专利讲起：本来是想让客厅里的风琴听起来像在教堂里。再到 Fender 的弹簧混响箱、海边舞厅里的 Dick Dale 和他的轮指。用 muser 听弹簧自己的声音，同一段吉他干的、弹簧、大厅三版对比，最后一支冲浪乐队完整来一段。视频按故事讲，出处在下面的文章里。6 分 22 秒。",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "冲浪摇滚和一箱弹簧"
+    ],
+    [
+      37,
+      "教堂和客厅"
+    ],
+    [
+      75,
+      "1939 年的专利"
+    ],
+    [
+      127,
+      "Fender 的弹簧混响箱"
+    ],
+    [
+      155,
+      "海边的舞厅"
+    ],
+    [
+      212,
+      "干的、弹簧、大厅"
+    ],
+    [
+      304,
+      "冲浪乐队"
+    ],
+    [
+      371,
+      "片尾"
+    ]
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "A 小调的轻冲浪器乐，每分钟 150 拍，8 小节一轮（Am Am F G Am Am Dm E）：轻的鼓，拨片贝斯弹八分音符，干净电吉他接三根弹簧的混响箱，在反拍上弹短和弦，每隔几轮弹一句原创的轮指短句；最后停在 Am 和弦上。原创，不是《Let's Go Trippin'》或《Misirlou》。约 6 分钟。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。",
+    "install": "muser yinse install kit/cloudbeer/acoustic-drums pluck/karoryfer/babyblue-bass pluck/freepats/electric-guitar-di amp/freepats/clean cabinet/freepats/combo-1x12 pedal/cloudbeer/spring-tank",
+    "project": "music/bgm.muser.json"
+  }
 }

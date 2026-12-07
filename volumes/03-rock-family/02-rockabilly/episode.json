@@ -5,7 +5,7 @@
   "genre": "山区乡村摇滚",
   "title": "门缝里听到的那首歌",
   "subtitle": "山区乡村摇滚 Rockabilly · 回声",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "intro": "1954 年 7 月的一个晚上，孟菲斯的一间小录音室。19 岁的猫王和两个乐手录了一晚上都不对，休息时唱着玩起一首蓝调老歌，录音师在控制室门口听见了，让他们从头再来一遍。三个人，没有鼓；人声和吉他后面，紧跟着一声晚到一点的回声。",
   "illustration": {
     "src": "studio-night.webp",
@@ -65,5 +65,60 @@
     "《That's All Right》（Arthur Crudup 词曲，1946）、《Blue Moon of Kentucky》（Bill Monroe）和 1954 年的录音仍在版权期内，本站不转载，也不转写。演示和配乐都是 <a href=\"https://github.com/claw-works/muser\">muser</a> 写的原创示意。",
     "插画：本站用 Qwen Image 2.1 生成的墨线示意图（录音室门面、录音间、控制室的门、磁带机、电台），不是照片，也不是按史料复原的当年样子。视频里的场景插画同此；角色的 50 年代装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
     "乐器：muser-yinse 的 Karoryfer emily 电吉他直录与 meatbass 低音提琴（CC0）、Meta 钢弦木吉他（CC0）、FreePats 干净音箱与 1x12 箱体模型（CC0）、cloudbeer 套鼓（Apache-2.0）。"
-  ]
+  ],
+  "duration": "7:35",
+  "bilibili_url": "https://www.bilibili.com/video/BV1DokUz2EqT",
+  "video_note": "蟹老师和虾小弟梳上飞机头、穿上 50 年代的衣服，从 1954 年 7 月 5 日晚上的孟菲斯讲起：三个人录了一晚上都不对，休息时唱着玩的一首歌被门口的录音师听见了。再用 muser 做拍弦低音提琴、干声和回声的对比、回声晚 50 / 135 / 300 毫秒，最后三个人没有鼓完整来一段。视频按故事讲，出处在下面的文章里。7 分 35 秒。",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "山区乡村摇滚"
+    ],
+    [
+      38,
+      "门开着"
+    ],
+    [
+      103,
+      "没有鼓：拍弦"
+    ],
+    [
+      152,
+      "晚到一点的那一声"
+    ],
+    [
+      236,
+      "回声晚多少"
+    ],
+    [
+      285,
+      "电话打进电台"
+    ],
+    [
+      314,
+      "一张唱片的两面"
+    ],
+    [
+      370,
+      "三人组"
+    ],
+    [
+      443,
+      "片尾"
+    ]
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "A 大调的轻山区乡村摇滚，每分钟 126 拍，12 小节一轮，和故事一样<b>没有鼓</b>：低音提琴拨弦在一、三拍上走根音和五音，二、四拍上轻轻拍弦；干净电吉他接小音箱和 135 毫秒的短回声，在反拍上弹闷音和弦，每隔几轮弹一句原创短句；最后停在 A6 和弦上。原创，不是《That's All Right》。约 7 分钟。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。",
+    "install": "muser yinse install pluck/karoryfer/meatbass-pizz pluck/karoryfer/emily-guitar-di amp/freepats/clean cabinet/freepats/combo-1x12 kit/cloudbeer/acoustic-drums",
+    "project": "music/bgm.muser.json"
+  }
 }
