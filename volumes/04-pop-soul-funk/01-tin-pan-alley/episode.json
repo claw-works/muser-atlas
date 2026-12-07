@@ -1,0 +1,65 @@
+{
+  "volume": "卷四 · 流行、灵魂与放克",
+  "number": 1,
+  "code": "04-01",
+  "genre": "锡盘街",
+  "title": "花五百美元请人唱的歌",
+  "subtitle": "锡盘街 Tin Pan Alley · 主歌和副歌",
+  "date": "2026-12-07",
+  "intro": "一百多年前，美国还没有收音机，一首歌火不火，看它的乐谱卖了多少份。1892 年，密尔沃基的 Charles K. Harris 写了一首三拍子的伤心歌《After the Ball》，自己出版，又花钱请当红的歌手在巡演的音乐剧里加唱。乐谱后来卖了几百万份；纽约的出版商把这门生意挤进了一条街：锡盘街。",
+  "illustration": {
+    "src": "office.webp",
+    "alt": "墨线手绘：1900 年代纽约一家乐谱出版公司里，一条长长的走道两边是一个挨一个的小隔间，每间一台立式钢琴和一张彩色的圆凳，琴顶上堆着乐谱，尽头一扇窗。本站用 AI 生成的示意插画。"
+  },
+  "listen_title": "演示：主歌和副歌",
+  "listen_note": "《After the Ball》1892 年原版乐谱的旋律（公有领域），由 muser 的男声 yinse.voice.tenor 用英文唱（比谱低一个八度，原唱 Libbey 是男中音），立式钢琴弹简化的华尔兹伴奏（第一拍低音，第二、三拍和弦），降 B 大调，3/4 拍，每分钟 126 拍。先是第一段主歌的前 16 小节，再是整段副歌。muser 唱英文还不太清楚，歌词见上文。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "主歌：讲故事",
+      "note": "第一段主歌的前 16 小节：「A little maiden climbed an old man's knee, / Begged for a story — \"Do, Uncle, please.\"」旋律低、平，多是二分音符加四分音符，像在讲事。",
+      "audio": "sketches/verse-1892.mp3",
+      "project": "sketches/verse-1892.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "副歌：After the Ball",
+      "note": "整段副歌 32 小节，四小节一句，八句。每句开头是「四分、附点四分、八分」的同一个节奏（Af-ter the），句子越唱越高，最后落回主音。",
+      "audio": "sketches/chorus-1892.mp3",
+      "project": "sketches/chorus-1892.muser.json"
+    }
+  ],
+  "extras_title": "更多演示",
+  "extras_note": "立式钢琴、单簧管、小提琴都来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>：<code>strike/meta/upright-piano</code>、<code>blow/vsco/clarinet</code>、<code>bow/vsco/violin</code>。歌声是 muser 自带的 <code>yinse.voice.tenor</code>（<code>language: english</code>），几个拼写规则读不对的词写成了音素（如 knee 写成 <code>N-IY</code>）。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "客厅里的钢琴",
+      "note": "副歌的前 16 小节，按 1892 年的谱：右手旋律，左手低音加两下和弦，像那时候买了谱回家自己弹。伴奏是简化的，不是原谱上 Jos. Clauder 的编配。",
+      "audio": "sketches/parlor.mp3",
+      "project": "sketches/parlor.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "锡盘街",
+      "note": "四台立式钢琴，一台接一台地加进来，各弹各的原创小曲（华尔兹、进行曲、两步舞、慢歌），各走各的速度。每台都有点走音：每个音用 <code>bend</code> 统一偏几个音分（+18、−27、+35、−14），再加一点 chorus。muser 原创示意。",
+      "audio": "sketches/tin-pans.mp3",
+      "project": "sketches/tin-pans.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "主歌和副歌",
+      "note": "一首原创的三拍子小曲，F 大调，每分钟 152 拍：主歌 1 → 副歌 → 主歌 2 → 副歌，各 8 小节。主歌（单簧管）低一点、平一点；副歌（小提琴）高起来，两遍完全一样，第二遍单簧管在下面十度跟着。",
+      "audio": "sketches/form.mp3",
+      "project": "sketches/form.muser.json"
+    }
+  ],
+  "muser_prompt": "请用 muser 写一首三拍子的原创小曲，F 大调，每分钟 152 拍，按主歌—副歌—主歌—副歌排：主歌 8 小节，旋律低一点、平一点，像在讲事；副歌 8 小节，旋律高起来，两遍完全一样。\n\n主歌用 yinse:blow/vsco/clarinet，副歌用 yinse:bow/vsco/violin，伴奏用 yinse:strike/meta/upright-piano 弹华尔兹：每小节第一拍一个低音，第二、三拍各一个短和弦。\n\n导出 WAV，告诉我哪一段最容易记住，为什么。",
+  "credits": [
+    "Harris、Libbey 和五百美元：<a href=\"https://en.wikipedia.org/wiki/J._Aldrich_Libbey\">英文维基「J. Aldrich Libbey」</a>、<a href=\"https://en.wikipedia.org/wiki/After_the_Ball_(song)\">「After the Ball (song)」</a>；Harris 主动把歌「插进」《A Trip to Chinatown》：<a href=\"http://www.columbia.edu/cu/cjas/salem3.html\">Columbia Journal of American Studies</a>。Sousa 与 1893 年世博会：<a href=\"https://en.wikipedia.org/wiki/Charles_K._Harris\">英文维基「Charles K. Harris」</a>、<a href=\"https://artsandculture.google.com/story/_AXxBDAE3AdXLQ\">Google Arts & Culture「Milwaukee's Musical Heritage」</a>。均为本站转述。",
+    "销量、价钱、钢琴和锡盘街名字的传说：<a href=\"https://historynet.com/tin-pan-alley-where-americas-recording-industry-was-born/\">HistoryNet「Tin Pan Alley: Where America's Recording Industry Was Born」</a>；28 街的打歌员和窗里的钢琴声：<a href=\"https://exhibits.library.jhu.edu/s/mapping-tin-pan-alley/page/welcome\">约翰·霍普金斯大学图书馆「Mapping Tin Pan Alley」</a>。本站转述。",
+    "谱：Chas. K. Harris 词曲，Jos. Clauder 编配，《After the Ball》，Oliver Ditson Company 发行，1892；经 <a href=\"https://imslp.org/wiki/Special:ReverseLookup/98765\">IMSLP</a>（#98765，公有领域）。约翰·霍普金斯大学 Levy 乐谱收藏有同一版。演示的旋律是本站照扫描逐小节读出来的，伴奏简化。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（客厅、印刷所、剧院、世博会、28 街、出版公司、舞台），不是照片，也不是按史料复原的当年样子。视频里的场景插画同此；角色的锡盘街装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
+    "乐器：muser-yinse 的 Meta 立式钢琴（CC0）、VSCO 单簧管和独奏小提琴（CC0）；muser 自带的合成男声 yinse.voice.tenor。"
+  ]
+}
