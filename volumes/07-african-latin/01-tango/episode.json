@@ -49,14 +49,14 @@
     {
       "label": "3",
       "title": "班多钮来了",
-      "note": "同样八小节，旋律交给班多钮（低一个八度），风箱两小节一句推起来再收回去。",
+      "note": "同样八小节，旋律交给班多钮，八度叠奏（原音高加低八度，班多钮常这样奏），钢琴的和弦上移一个八度让开；风箱两小节一句推起来再收回去。",
       "audio": "sketches/bandoneon.mp3",
       "project": "sketches/bandoneon.muser.json"
     },
     {
       "label": "4",
       "title": "典型乐队",
-      "note": "两台班多钮（第二台在下面跟一条和声）、小提琴组、钢琴、低音提琴，四拍 marcato。每小节第一拍前，钢琴和低音提琴从低半音的地方拖上来（arrastre，「拖」），最后两下「锵——锵」收住。",
+      "note": "两台班多钮（第一台八度叠奏旋律，第二台在下面跟一条和声）、小提琴组、钢琴、低音提琴，四拍 marcato。每小节第一拍前，钢琴和低音提琴从低半音的地方拖上来（arrastre，「拖」），最后两下「锵——锵」收住。",
       "audio": "sketches/tipica.mp3",
       "project": "sketches/tipica.muser.json"
     }
