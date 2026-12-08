@@ -1,0 +1,865 @@
+{
+ "name": "教皇马切鲁斯弥撒 · 垂怜经开头",
+ "description": "帕莱斯特里纳《教皇马切鲁斯弥撒》（1567 年罗马初版），垂怜经第 1–9 小节，按 Haberl 编全集版的谱。muser 的合成人声照谱唱，不是录音；第 9 小节一半处收住（谱上还在往下唱）。",
+ "tempo": 132,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "tuning": {
+  "scale": "meantone",
+  "key": "C"
+ },
+ "master_gain_db": 1.1,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.3,
+   "decay_seconds": 3.2
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -2.1
+  }
+ ],
+ "lyrics": "Kyrie eleison",
+ "tracks": [
+  {
+   "name": "Cantus 女高",
+   "instrument": "yinse.voice.soprano",
+   "gain_db": 0,
+   "pan": -0.1,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 72.76,
+     "notes": [
+      {
+       "pitch": 74,
+       "start": 4,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "Ky",
+       "breath": true
+      },
+      {
+       "pitch": 74,
+       "start": 10,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ri"
+      },
+      {
+       "pitch": 74,
+       "start": 12,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "e"
+      },
+      {
+       "pitch": 79,
+       "start": 16,
+       "length": 2.91,
+       "velocity": 0.7,
+       "lyric": "lei"
+      },
+      {
+       "pitch": 77,
+       "start": 19,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 76,
+       "start": 20,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 74,
+       "start": 21,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 22,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 71,
+       "start": 23,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 69,
+       "start": 24,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 25,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 26,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 66,
+       "start": 30,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 32,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "son"
+      },
+      {
+       "pitch": 74,
+       "start": 36,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "Ky"
+      },
+      {
+       "pitch": 71,
+       "start": 40,
+       "length": 2.91,
+       "velocity": 0.7,
+       "lyric": "ri"
+      },
+      {
+       "pitch": 69,
+       "start": 43,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 71,
+       "start": 44,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 45,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 74,
+       "start": 46,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 76,
+       "start": 48,
+       "length": 2.91,
+       "velocity": 0.7,
+       "lyric": "e"
+      },
+      {
+       "pitch": 74,
+       "start": 51,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 52,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 69,
+       "start": 53,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 74,
+       "start": 54,
+       "length": 2.91,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 57,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 58,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 71,
+       "start": 62,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "lei"
+      },
+      {
+       "pitch": 72,
+       "start": 64,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "son"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Altus 女中",
+   "instrument": "yinse.voice.alto",
+   "gain_db": -1,
+   "pan": 0.25,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 72.76,
+     "notes": [
+      {
+       "pitch": 67,
+       "start": 12,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "Ky",
+       "breath": true
+      },
+      {
+       "pitch": 67,
+       "start": 18,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ri"
+      },
+      {
+       "pitch": 67,
+       "start": 20,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "e"
+      },
+      {
+       "pitch": 72,
+       "start": 24,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "lei"
+      },
+      {
+       "pitch": 71,
+       "start": 32,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "son"
+      },
+      {
+       "pitch": 67,
+       "start": 42,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "Ky",
+       "breath": true
+      },
+      {
+       "pitch": 67,
+       "start": 46,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ri"
+      },
+      {
+       "pitch": 67,
+       "start": 48,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "e"
+      },
+      {
+       "pitch": 69,
+       "start": 52,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "lei"
+      },
+      {
+       "pitch": 67,
+       "start": 54,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 66,
+       "start": 58,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 67,
+       "start": 60,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 64,
+       "start": 64,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "son"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tenor I 男高一",
+   "instrument": "yinse.voice.tenor",
+   "gain_db": -2,
+   "pan": -0.35,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 72.76,
+     "notes": [
+      {
+       "pitch": 62,
+       "start": 0,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "Ky",
+       "breath": true
+      },
+      {
+       "pitch": 62,
+       "start": 6,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ri"
+      },
+      {
+       "pitch": 62,
+       "start": 8,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "e"
+      },
+      {
+       "pitch": 67,
+       "start": 12,
+       "length": 2.91,
+       "velocity": 0.7,
+       "lyric": "lei"
+      },
+      {
+       "pitch": 65,
+       "start": 15,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 64,
+       "start": 16,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 18,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 64,
+       "start": 20,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 26,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 60,
+       "start": 28,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "son"
+      },
+      {
+       "pitch": 62,
+       "start": 32,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "Ky"
+      },
+      {
+       "pitch": 59,
+       "start": 36,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ri"
+      },
+      {
+       "pitch": 55,
+       "start": 38,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "e"
+      },
+      {
+       "pitch": 67,
+       "start": 40,
+       "length": 2.91,
+       "velocity": 0.7,
+       "lyric": "lei"
+      },
+      {
+       "pitch": 65,
+       "start": 43,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 64,
+       "start": 44,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 46,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 60,
+       "start": 48,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 64,
+       "start": 50,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 54,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 64,
+       "start": 56,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "son"
+      },
+      {
+       "pitch": 62,
+       "start": 58,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 60,
+       "start": 59,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 60,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 60,
+       "start": 64,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "Ky"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tenor II 男高二",
+   "instrument": "yinse.voice.tenor",
+   "gain_db": -2,
+   "pan": 0.4,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 72.82,
+     "notes": [
+      {
+       "pitch": 62,
+       "start": 32,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "Ky",
+       "breath": true
+      },
+      {
+       "pitch": 62,
+       "start": 38,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ri"
+      },
+      {
+       "pitch": 62,
+       "start": 40,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "e"
+      },
+      {
+       "pitch": 67,
+       "start": 44,
+       "length": 2.91,
+       "velocity": 0.7,
+       "lyric": "lei"
+      },
+      {
+       "pitch": 65,
+       "start": 47,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 64,
+       "start": 48,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 62,
+       "start": 49,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 60,
+       "start": 50,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 59,
+       "start": 51,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 57,
+       "start": 52,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 59,
+       "start": 54,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 60,
+       "start": 56,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "son"
+      },
+      {
+       "pitch": 67,
+       "start": 62,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "Ky",
+       "breath": true
+      },
+      {
+       "pitch": 67,
+       "start": 66,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "ri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bassus I 男低一",
+   "instrument": "yinse.voice.bass",
+   "gain_db": -1,
+   "pan": -0.2,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 72.76,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 8,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "Ky",
+       "breath": true
+      },
+      {
+       "pitch": 55,
+       "start": 14,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ri"
+      },
+      {
+       "pitch": 55,
+       "start": 16,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "e"
+      },
+      {
+       "pitch": 60,
+       "start": 20,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "lei"
+      },
+      {
+       "pitch": 59,
+       "start": 26,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 57,
+       "start": 28,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 55,
+       "start": 32,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "son"
+      },
+      {
+       "pitch": 48,
+       "start": 64,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "Ky",
+       "breath": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bassus II 男低二",
+   "instrument": "yinse.voice.bass",
+   "gain_db": -1,
+   "pan": 0.15,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 72.64,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 36,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "Ky",
+       "breath": true
+      },
+      {
+       "pitch": 55,
+       "start": 42,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ri"
+      },
+      {
+       "pitch": 55,
+       "start": 44,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "e"
+      },
+      {
+       "pitch": 60,
+       "start": 48,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "lei"
+      },
+      {
+       "pitch": 59,
+       "start": 54,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 57,
+       "start": 56,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 55,
+       "start": 60,
+       "length": 11.64,
+       "velocity": 0.7,
+       "lyric": "son"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

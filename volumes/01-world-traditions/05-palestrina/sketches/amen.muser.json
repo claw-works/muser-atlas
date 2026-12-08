@@ -1,0 +1,700 @@
+{
+ "name": "阿们",
+ "description": "muser 原创示意：「Amen」在六个声部之间传来传去，再六个声部一起唱两遍，最后一个和弦拉长。不是帕莱斯特里纳的作品。",
+ "tempo": 88,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "tuning": {
+  "scale": "meantone",
+  "key": "C"
+ },
+ "master_gain_db": 0.0,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.3,
+   "decay_seconds": 3.2
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ],
+ "lyrics": "Amen, Amen, Amen, Amen",
+ "tracks": [
+  {
+   "name": "Cantus 女高",
+   "instrument": "yinse.voice.soprano",
+   "gain_db": 0,
+   "pan": -0.1,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 36.79,
+     "notes": [
+      {
+       "pitch": 74,
+       "start": 0,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A",
+       "breath": true
+      },
+      {
+       "pitch": 72,
+       "start": 2,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 71,
+       "start": 4,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A"
+      },
+      {
+       "pitch": 69,
+       "start": 6,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 67,
+       "start": 8,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A"
+      },
+      {
+       "pitch": 67,
+       "start": 10,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 67,
+       "start": 12,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A"
+      },
+      {
+       "pitch": 66,
+       "start": 14,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 76,
+       "start": 20,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "A",
+       "breath": true
+      },
+      {
+       "pitch": 74,
+       "start": 23,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "men"
+      },
+      {
+       "pitch": 78,
+       "start": 26,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "A"
+      },
+      {
+       "pitch": 74,
+       "start": 29,
+       "length": 6.79,
+       "velocity": 0.72,
+       "lyric": "men",
+       "swell": [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         7,
+         -10
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Altus 女中",
+   "instrument": "yinse.voice.alto",
+   "gain_db": -1,
+   "pan": 0.25,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 36.79,
+     "notes": [
+      {
+       "pitch": 71,
+       "start": 4,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A",
+       "breath": true
+      },
+      {
+       "pitch": 69,
+       "start": 6,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 67,
+       "start": 8,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A"
+      },
+      {
+       "pitch": 67,
+       "start": 10,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 67,
+       "start": 12,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A"
+      },
+      {
+       "pitch": 66,
+       "start": 14,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 67,
+       "start": 20,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "A",
+       "breath": true
+      },
+      {
+       "pitch": 67,
+       "start": 23,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "men"
+      },
+      {
+       "pitch": 69,
+       "start": 26,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "A"
+      },
+      {
+       "pitch": 71,
+       "start": 29,
+       "length": 6.79,
+       "velocity": 0.72,
+       "lyric": "men",
+       "swell": [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         7,
+         -10
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tenor I 男高一",
+   "instrument": "yinse.voice.tenor",
+   "gain_db": -2,
+   "pan": -0.35,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 36.79,
+     "notes": [
+      {
+       "pitch": 67,
+       "start": 2,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A",
+       "breath": true
+      },
+      {
+       "pitch": 67,
+       "start": 4,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 66,
+       "start": 6,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A"
+      },
+      {
+       "pitch": 67,
+       "start": 8,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 67,
+       "start": 10,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A"
+      },
+      {
+       "pitch": 67,
+       "start": 12,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 66,
+       "start": 14,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A"
+      },
+      {
+       "pitch": 67,
+       "start": 16,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 64,
+       "start": 20,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "A",
+       "breath": true
+      },
+      {
+       "pitch": 62,
+       "start": 23,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "men"
+      },
+      {
+       "pitch": 62,
+       "start": 26,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "A"
+      },
+      {
+       "pitch": 67,
+       "start": 29,
+       "length": 6.79,
+       "velocity": 0.72,
+       "lyric": "men",
+       "swell": [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         7,
+         -10
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tenor II 男高二",
+   "instrument": "yinse.voice.tenor",
+   "gain_db": -2,
+   "pan": 0.4,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 36.79,
+     "notes": [
+      {
+       "pitch": 62,
+       "start": 8,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A",
+       "breath": true
+      },
+      {
+       "pitch": 60,
+       "start": 10,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 59,
+       "start": 12,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A"
+      },
+      {
+       "pitch": 57,
+       "start": 14,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 60,
+       "start": 20,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "A",
+       "breath": true
+      },
+      {
+       "pitch": 59,
+       "start": 23,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "men"
+      },
+      {
+       "pitch": 57,
+       "start": 26,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "A"
+      },
+      {
+       "pitch": 62,
+       "start": 29,
+       "length": 6.79,
+       "velocity": 0.72,
+       "lyric": "men",
+       "swell": [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         7,
+         -10
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bassus I 男低一",
+   "instrument": "yinse.voice.bass",
+   "gain_db": -1,
+   "pan": -0.2,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 36.79,
+     "notes": [
+      {
+       "pitch": 57,
+       "start": 6,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A",
+       "breath": true
+      },
+      {
+       "pitch": 55,
+       "start": 8,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 55,
+       "start": 10,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A"
+      },
+      {
+       "pitch": 55,
+       "start": 12,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 54,
+       "start": 14,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A"
+      },
+      {
+       "pitch": 55,
+       "start": 16,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 55,
+       "start": 20,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "A",
+       "breath": true
+      },
+      {
+       "pitch": 55,
+       "start": 23,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "men"
+      },
+      {
+       "pitch": 54,
+       "start": 26,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "A"
+      },
+      {
+       "pitch": 55,
+       "start": 29,
+       "length": 6.79,
+       "velocity": 0.72,
+       "lyric": "men",
+       "swell": [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         7,
+         -10
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bassus II 男低二",
+   "instrument": "yinse.voice.bass",
+   "gain_db": -1,
+   "pan": 0.15,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 36.79,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 10,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A",
+       "breath": true
+      },
+      {
+       "pitch": 55,
+       "start": 12,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 54,
+       "start": 14,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "A"
+      },
+      {
+       "pitch": 55,
+       "start": 16,
+       "length": 1.9,
+       "velocity": 0.66,
+       "lyric": "men"
+      },
+      {
+       "pitch": 48,
+       "start": 20,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "A",
+       "breath": true
+      },
+      {
+       "pitch": 43,
+       "start": 23,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "men"
+      },
+      {
+       "pitch": 50,
+       "start": 26,
+       "length": 2.91,
+       "velocity": 0.72,
+       "lyric": "A"
+      },
+      {
+       "pitch": 43,
+       "start": 29,
+       "length": 6.79,
+       "velocity": 0.72,
+       "lyric": "men",
+       "swell": [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         7,
+         -10
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

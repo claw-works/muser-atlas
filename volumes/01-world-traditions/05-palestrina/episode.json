@@ -1,0 +1,73 @@
+{
+  "volume": "卷一 · 世界古典与传统源流",
+  "number": 5,
+  "code": "01-05",
+  "genre": "文艺复兴复调",
+  "title": "听不清词的弥撒",
+  "subtitle": "文艺复兴复调 Renaissance Polyphony · 模仿与和声",
+  "date": "2026-12-08",
+  "intro": "十六世纪的教堂里，几个声部错开着唱同一句拉丁文，词全叠在一起。后来流传一个故事：一首《教皇马切鲁斯弥撒》救下了复调。我们翻开 1567 年罗马印的原书，看看这个故事有几分是真的。",
+  "illustration": {
+    "src": "chapel.webp",
+    "alt": "墨线手绘：十六世纪罗马一座礼拜堂的唱诗班席，两边是深色的雕花木座椅，中间一个高高的谱架上摊开一本大开本的谱，两支蜡烛。本站用 AI 生成的示意插画。"
+  },
+  "video_note": "从一段听不清词的六声部合唱讲起：翻开 1567 年罗马印的《弥撒曲第二册》，看一个声部占一块的合唱谱；特伦托会议批评了什么、最后只规定了什么；当了三个星期的教皇马切鲁斯二世。用 muser 把同样的六条旋律错开唱一遍、一起唱一遍，再照谱唱《教皇马切鲁斯弥撒》垂怜经和荣耀经的开头；最后讲「救了复调」的传说是怎么来的，蟹老师和虾小弟在教堂中殿唱一段阿们。视频按故事讲，出处在下面的文章里。8 分 05 秒。",
+  "listen_title": "演示：同样的六条旋律，错开唱和一起唱",
+  "listen_note": "两段用的是完全相同的六条旋律（本站原创，词是 Kyrie eleison）：女高、女中、两个男高、两个男低，每个声部 3 人齐唱，拉丁语演唱，中庸全音律。第一版一个声部比一个晚两拍进来，第二版六个声部同时开始。听哪一版能听出每个音节。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "模仿：一个接一个进来",
+      "note": "男高一先唱，女中、女高、男高二、男低一、男低二每隔两拍跟进来；有的唱原句，有的唱高五度的「回答」。同一时刻，几个声部唱的是不同的音节。",
+      "audio": "sketches/imitation.mp3",
+      "project": "sketches/imitation.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "和声式：一起唱字",
+      "note": "六条旋律一个音不改，只是同时开始：原句和「回答」叠起来正好是一串三和弦，每个音节六个声部一起唱。",
+      "audio": "sketches/homophony.mp3",
+      "project": "sketches/homophony.muser.json"
+    }
+  ],
+  "extras_title": "更多演示",
+  "extras_note": "人声都是 muser 自带的 <code>yinse.voice.*</code>（<code>language: latin</code>，按教会拉丁文的读法，<code>singers: 3</code>），律制 <code>meantone</code>，无伴奏。《教皇马切鲁斯弥撒》的两段是本站照 Haberl 版的扫描逐小节读的谱，读谱记录见工程旁的说明；合成人声照谱唱，不是录音。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "《教皇马切鲁斯弥撒》垂怜经，第 1–9 小节",
+      "note": "六个声部一个接一个进来，都唱同一个开头：长音、同音、往上跳四度、一路往下走。顺序是男高一、女高、男低一、女中、男高二、男低二。第 9 小节一半处收在 C 大三和弦上（谱上还在往下唱）。",
+      "audio": "sketches/marcelli-kyrie.mp3",
+      "project": "sketches/marcelli-kyrie.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "《教皇马切鲁斯弥撒》荣耀经，第 1–8 小节",
+      "note": "「Et in terra pax hominibus | bonae voluntatis」：前半句是女高、女中、男高二、男低一四个声部，后半句换下男高二和男低一，换上男高一和男低二。几乎每个音节大家一起唱。",
+      "audio": "sketches/marcelli-gloria.mp3",
+      "project": "sketches/marcelli-gloria.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "阿们",
+      "note": "原创的收尾：「Amen」在六个声部之间传，每个声部比前一个晚两拍，和弦每两拍换一次；然后六个声部一起唱两遍，最后一个 G 大三和弦拉长。",
+      "audio": "sketches/amen.mp3",
+      "project": "sketches/amen.muser.json"
+    }
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "G 调，中庸全音律，像一架文艺复兴时期的室内管风琴：管风琴弱音和脚键盘托着和弦，不揉音的长笛（代竖笛）唱一条二分音符的慢旋律；隔一轮，管风琴的中声部唱出本集的那句「Kyrie」小主题，长笛晚两小节、高八度接过去，算是一点「模仿」。约 7 分 50 秒，视频里一直垫在底下。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install blow/vsco/organ-quiet blow/vsco/organ-quiet-pedal blow/vsco/flute"
+  },
+  "muser_prompt": "请用 muser 写一段六声部的无伴奏合唱，歌词是拉丁文 Kyrie eleison。\n\n六轨分别用 yinse.voice.soprano、alto、tenor、tenor、bass、bass，instrument_params 里 language 选 latin，singers 设 3，vibrato_depth 设 10；律制用 meantone。\n\n先让六个声部用同一句旋律，一个比一个晚两拍进来；再写一版，六个声部同时开始。导出两个 WAV，告诉我哪一版的词听得更清楚，为什么。",
+  "credits": [
+    "原书：Palestrina《Missarum liber secundus》，罗马 Valerio 与 Luigi Dorico 的继承人印，1567；博洛尼亚国际音乐博物馆与图书馆（Museo internazionale e biblioteca della musica di Bologna）藏本，经 <a href=\"https://imslp.org/wiki/Special:ReverseLookup/323454\">IMSLP</a>（#323454，公有领域）。",
+    "谱：F. X. Haberl 编《Pierluigi da Palestrina's Werke》第 11 卷（Zweites Buch der Messen），Breitkopf & Härtel，Leipzig；经 <a href=\"https://imslp.org/wiki/Special:ReverseLookup/323528\">IMSLP</a>（#323528，公有领域）。演示里的两段是本站照扫描读的，读完后和 Humdrum 的 Palestrina 弥撒编码（John Miller 编码）逐音核对过，没有出入；那份编码只用来核对。",
+    "特伦托会议、传说的来历、这首弥撒的写法：<a href=\"https://en.wikipedia.org/wiki/Missa_Papae_Marcelli\">英文维基「Missa Papae Marcelli」</a>（引 Grove Music Online 的 Palestrina 条；Craig Monson, The Council of Trent Revisited, JAMS 55, 2002；Taruskin & Weiss, Music in the Western World, 1984；Taruskin, Oxford History of Western Music 第 1 卷），<a href=\"https://en.wikipedia.org/wiki/Council_of_Trent\">「Council of Trent」</a>。",
+    "马切鲁斯二世和受难日的召见：<a href=\"https://en.wikipedia.org/wiki/Pope_Marcellus_II\">英文维基「Pope Marcellus II」</a>，<a href=\"https://blog.carus-verlag.com/en/music-stories/the-missa-papae-marcelli-and-its-context/\">Carus-Verlag「The Missa Papae Marcelli and its context」</a>，《Historical Dictionary of Sacred Music》「Missa Papae Marcelli」条。帕莱斯特里纳的生平：<a href=\"https://en.wikipedia.org/wiki/Giovanni_Pierluigi_da_Palestrina\">英文维基</a>。均为本站转述。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（礼拜堂的唱诗班席、特伦托大教堂、1555 年的罗马街景、教堂中殿）。视频里的场景插画同此；角色的唱诗班装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
+    "声音：人声是 muser 自带的 yinse.voice；配乐的管风琴、脚键盘和长笛来自 muser-yinse 的 VSCO 2 CE（CC0）。"
+  ]
+}

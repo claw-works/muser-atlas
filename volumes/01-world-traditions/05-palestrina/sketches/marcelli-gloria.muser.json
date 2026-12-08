@@ -1,0 +1,631 @@
+{
+ "name": "教皇马切鲁斯弥撒 · 荣耀经开头",
+ "description": "帕莱斯特里纳《教皇马切鲁斯弥撒》（1567 年罗马初版），荣耀经第 1–8 小节「Et in terra pax hominibus bonae voluntatis」，按 Haberl 编全集版的谱。muser 的合成人声照谱唱，不是录音。",
+ "tempo": 150,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "tuning": {
+  "scale": "meantone",
+  "key": "C"
+ },
+ "master_gain_db": -0.2,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.3,
+   "decay_seconds": 3.2
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ],
+ "lyrics": "Et in terra pax hominibus bonae voluntatis",
+ "tracks": [
+  {
+   "name": "Cantus 女高",
+   "instrument": "yinse.voice.soprano",
+   "gain_db": 0,
+   "pan": -0.1,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.76,
+     "notes": [
+      {
+       "pitch": 74,
+       "start": 0,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "Et",
+       "breath": true
+      },
+      {
+       "pitch": 71,
+       "start": 8,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "in"
+      },
+      {
+       "pitch": 72,
+       "start": 12,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ter"
+      },
+      {
+       "pitch": 72,
+       "start": 16,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ra"
+      },
+      {
+       "pitch": 74,
+       "start": 20,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "pax"
+      },
+      {
+       "pitch": 76,
+       "start": 26,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ho"
+      },
+      {
+       "pitch": 72,
+       "start": 28,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "mi"
+      },
+      {
+       "pitch": 72,
+       "start": 30,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ni"
+      },
+      {
+       "pitch": 71,
+       "start": 32,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "bus"
+      },
+      {
+       "pitch": 74,
+       "start": 36,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "bo"
+      },
+      {
+       "pitch": 74,
+       "start": 42,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "nae"
+      },
+      {
+       "pitch": 76,
+       "start": 44,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "vo"
+      },
+      {
+       "pitch": 76,
+       "start": 48,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "lun"
+      },
+      {
+       "pitch": 77,
+       "start": 52,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ta"
+      },
+      {
+       "pitch": 76,
+       "start": 56,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "tis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Altus 女中",
+   "instrument": "yinse.voice.alto",
+   "gain_db": -1,
+   "pan": 0.25,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.76,
+     "notes": [
+      {
+       "pitch": 67,
+       "start": 0,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "Et",
+       "breath": true
+      },
+      {
+       "pitch": 67,
+       "start": 8,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "in"
+      },
+      {
+       "pitch": 67,
+       "start": 12,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ter"
+      },
+      {
+       "pitch": 69,
+       "start": 16,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ra"
+      },
+      {
+       "pitch": 69,
+       "start": 20,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "pax"
+      },
+      {
+       "pitch": 62,
+       "start": 22,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ho"
+      },
+      {
+       "pitch": 67,
+       "start": 26,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "mi"
+      },
+      {
+       "pitch": 66,
+       "start": 30,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ni"
+      },
+      {
+       "pitch": 67,
+       "start": 32,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "bus"
+      },
+      {
+       "pitch": 71,
+       "start": 36,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "bo"
+      },
+      {
+       "pitch": 71,
+       "start": 42,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "nae"
+      },
+      {
+       "pitch": 72,
+       "start": 44,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "vo"
+      },
+      {
+       "pitch": 72,
+       "start": 48,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "lun"
+      },
+      {
+       "pitch": 69,
+       "start": 52,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ta"
+      },
+      {
+       "pitch": 71,
+       "start": 54,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 72,
+       "start": 56,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "tis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tenor I 男高一",
+   "instrument": "yinse.voice.tenor",
+   "gain_db": -2,
+   "pan": -0.35,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.76,
+     "notes": [
+      {
+       "pitch": 67,
+       "start": 36,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "bo",
+       "breath": true
+      },
+      {
+       "pitch": 67,
+       "start": 42,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "nae"
+      },
+      {
+       "pitch": 67,
+       "start": 44,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "vo"
+      },
+      {
+       "pitch": 69,
+       "start": 48,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "lun"
+      },
+      {
+       "pitch": 65,
+       "start": 52,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ta"
+      },
+      {
+       "pitch": 67,
+       "start": 56,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "tis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tenor II 男高二",
+   "instrument": "yinse.voice.tenor",
+   "gain_db": -2,
+   "pan": 0.4,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 40.76,
+     "notes": [
+      {
+       "pitch": 62,
+       "start": 0,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "Et",
+       "breath": true
+      },
+      {
+       "pitch": 62,
+       "start": 8,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "in"
+      },
+      {
+       "pitch": 64,
+       "start": 12,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ter"
+      },
+      {
+       "pitch": 64,
+       "start": 16,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ra"
+      },
+      {
+       "pitch": 66,
+       "start": 20,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "pax"
+      },
+      {
+       "pitch": 67,
+       "start": 24,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ho"
+      },
+      {
+       "pitch": 60,
+       "start": 28,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "mi"
+      },
+      {
+       "pitch": 60,
+       "start": 30,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ni"
+      },
+      {
+       "pitch": 62,
+       "start": 32,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "bus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bassus I 男低一",
+   "instrument": "yinse.voice.bass",
+   "gain_db": -1,
+   "pan": -0.2,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 40.76,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 0,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "Et",
+       "breath": true
+      },
+      {
+       "pitch": 55,
+       "start": 8,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "in"
+      },
+      {
+       "pitch": 60,
+       "start": 12,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ter"
+      },
+      {
+       "pitch": 57,
+       "start": 16,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ra"
+      },
+      {
+       "pitch": 62,
+       "start": 20,
+       "length": 2.91,
+       "velocity": 0.7,
+       "lyric": "pax"
+      },
+      {
+       "pitch": 60,
+       "start": 23,
+       "length": 0.97,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 59,
+       "start": 24,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "+"
+      },
+      {
+       "pitch": 60,
+       "start": 26,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ho"
+      },
+      {
+       "pitch": 57,
+       "start": 28,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "mi"
+      },
+      {
+       "pitch": 57,
+       "start": 30,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "ni"
+      },
+      {
+       "pitch": 55,
+       "start": 32,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "bus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bassus II 男低二",
+   "instrument": "yinse.voice.bass",
+   "gain_db": -1,
+   "pan": 0.15,
+   "instrument_params": {
+    "language": "latin",
+    "singers": 3,
+    "vibrato_depth": 10,
+    "jitter": 0.35,
+    "ring": 0.25,
+    "breath": 0.8
+   },
+   "humanize": {
+    "timing_ms": 10,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.76,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 36,
+       "length": 5.82,
+       "velocity": 0.7,
+       "lyric": "bo",
+       "breath": true
+      },
+      {
+       "pitch": 55,
+       "start": 42,
+       "length": 1.94,
+       "velocity": 0.7,
+       "lyric": "nae"
+      },
+      {
+       "pitch": 60,
+       "start": 44,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "vo"
+      },
+      {
+       "pitch": 57,
+       "start": 48,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "lun"
+      },
+      {
+       "pitch": 62,
+       "start": 52,
+       "length": 3.88,
+       "velocity": 0.7,
+       "lyric": "ta"
+      },
+      {
+       "pitch": 60,
+       "start": 56,
+       "length": 7.76,
+       "velocity": 0.7,
+       "lyric": "tis"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
