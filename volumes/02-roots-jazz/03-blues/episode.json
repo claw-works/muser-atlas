@@ -11,7 +11,7 @@
     "src": "station.webp",
     "alt": "墨线手绘：1903 年前后密西西比三角洲的一个乡下小火车站，木头站房，站台上一条红色的长椅，一盏路灯，铁轨伸进棉花地，远处一座水塔。本站用 AI 生成的示意插画。"
   },
-  "video_note": "从火车站里那把刀讲起：1903 年前后，W. C. Handy 在 Tutwiler 火车站听到有人用刀压在弦上弹吉他；后来在克利夫兰的舞会上，一支三人小乐队让台下扔上来一地银元。用 muser 学刀滑弦、听夹在大小三度中间的蓝调音，照 1912 年的原谱弹《The Memphis Blues》开头 4 小节，指出谱上的降七音；最后一段 12 小节蓝调和一支铜管乐队，蟹老师和虾小弟走上音乐亭。视频按故事讲，出处在下面的文章里。7 分 11 秒。",
+  "video_note": "从火车站里那把刀讲起：1903 年前后，W. C. Handy 在 Tutwiler 火车站听到有人用刀压在弦上弹吉他；后来在克利夫兰的舞会上，一支三人小乐队让台下扔上来一地银元。用 muser 学刀滑弦、听夹在大小三度中间的蓝调音，照 1912 年的原谱弹《The Memphis Blues》开头 4 小节，指出谱上的降七音；最后一段带摇摆的 12 小节蓝调；再照 1912 年的谱把第一段编给一支铜管乐队，速度按 1914 年的一张唱片，蟹老师和虾小弟走上音乐亭。视频按故事讲，出处在下面的文章里。7 分 00 秒。",
   "listen_title": "演示：三种三度",
   "listen_note": "同一个小句子（E、F♯ 再到三度音）弹三遍：第一遍用大三度 G♯，第二遍用小三度 G，第三遍从 G 往上推 50 音分，停在两者中间。钢弦吉他 pluck/meta/steel-guitar，technique 选 pressed，用 bend 推弦；muser 示意。",
   "takes": [
@@ -31,26 +31,26 @@
     }
   ],
   "extras_title": "更多演示",
-  "extras_note": "乐器都来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>（CC0）：钢弦吉他 <code>pluck/meta/steel-guitar</code>、立式钢琴 <code>strike/meta/upright-piano</code>、小号 <code>blow/vsco/trumpet</code>、单簧管 <code>blow/vsco/clarinet</code>、长号 <code>blow/vsco/trombone</code>、大号 <code>blow/vsco/tuba</code>、套鼓 <code>kit/virtuosity/drums</code>。火车站那首歌没有留下录音和谱，这里的吉他、12 小节和乐队都是原创的。",
+  "extras_note": "乐器都来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>（CC0）：钢弦吉他 <code>pluck/meta/steel-guitar</code>、立式钢琴 <code>strike/meta/upright-piano</code>、小号（揉音）<code>blow/vsco/trumpet-vib</code>、单簧管 <code>blow/vsco/clarinet</code>、长号 <code>blow/vsco/trombone</code>、大号 <code>blow/vsco/tuba</code>、交响打击乐 <code>kit/vsco/percussion</code>。火车站那首歌没有留下录音和谱，这里的吉他和 12 小节是原创的；乐队那段照 1912 年的谱编。",
   "extras": [
     {
       "label": "1",
       "title": "刀压在弦上",
-      "note": "一句旋律弹三遍，每个长音都从低 2 到 4 个半音的地方滑上来（按弦的音用 bend，yinse 的钢弦吉他能滑过 ±2 个半音），拇指在低音 E 上一拍一下。",
+      "note": "一句旋律弹三遍，每个长音都从低 2 到 4 个半音的地方滑上来（按弦的音用 bend，yinse 的钢弦吉他能滑过 ±2 个半音）；E 和 G 抢在拍子前面的反拍上进来，八分音符带摇摆（<code>humanize.swing: 62</code>）。拇指在低音 E 上一拍一下，二、四拍的后半拍加一个轻的高八度。",
       "audio": "sketches/knife.mp3",
       "project": "sketches/knife.muser.json"
     },
     {
       "label": "2",
       "title": "12 小节",
-      "note": "E7 四小节，A7 A7 E7 E7，B7 A7 E7 B7。同一句两遍，第三句回答（AAB），长音都用「刀」滑上去。",
+      "note": "E7 四小节，A7 A7 E7 E7，B7 A7 E7 B7。同一句两遍，第三句回答（AAB）；句子里的 G、B、E 多落在反拍上（切分），八分音符带摇摆，长音都用「刀」滑上去。",
       "audio": "sketches/twelve-bar.mp3",
       "project": "sketches/twelve-bar.muser.json"
     },
     {
       "label": "3",
-      "title": "一支铜管乐队奏蓝调",
-      "note": "同样的 12 小节交给 Handy 那样的乐队：小号（代短号）吹旋律，长音从下面「抹」上去（scoop），单簧管在空当里应答，长号拉和弦里的一个音，大号在一、三拍；小军鼓打二、四拍和反拍，每四小节一个小滚奏，大鼓在一、三拍。",
+      "title": "一支铜管乐队奏《The Memphis Blues》",
+      "note": "照 1912 年印本的第一段编：12 小节，奏两遍（第一结尾、第二结尾）。带揉音的小号（代短号）吹右手最上面的旋律；大号吹左手拍上的低音；长号吹左手反拍上的和弦音，第 7、11 小节滑上 B♮、C；单簧管第一遍吹谱上第 7、11 小节的内声部，第二遍高八度跟旋律；大鼓打两拍，小军鼓打反拍。速度按 1914 年 Victor Military Band 的唱片（每分钟约 120 拍，本站测量）。分给哪件乐器是本站的编法。",
       "audio": "sketches/band.mp3",
       "project": "sketches/band.muser.json"
     }
@@ -61,7 +61,8 @@
     "克利夫兰的舞会、Prince McCoy、「第二个 Sousa」：<a href=\"https://msbluestrail.org/blues-trail-markers/the-enlightenment-of-w-c-handy\">MBT「The Enlightenment of W.C. Handy」</a>（引自传早期手稿和乐队成员 Stack Mangham 1941 年的访谈）。",
     "《The Memphis Blues》的出版、同年别的蓝调：<a href=\"https://en.wikipedia.org/wiki/The_Memphis_Blues\">英文维基「The Memphis Blues」</a>、<a href=\"https://en.wikipedia.org/wiki/Dallas_Blues\">「Dallas Blues」</a>、<a href=\"https://en.wikipedia.org/wiki/Baby_Franklin_Seals\">「Baby Franklin Seals」</a>，<a href=\"https://mississippitoday.org/2023/09/27/1912-w-c-handy-memphis-blues/\">Mississippi Today</a>。均为本站转述。",
     "谱：W. C. Handy《The Memphis Blues (or Mister Crump)》，Theron C. Bennett Co.，1912；经 <a href=\"https://imslp.org/wiki/Special:ReverseLookup/558650\">IMSLP</a>（#558650，公有领域）。演示的旋律是本站照扫描逐小节读的，左手简化。",
+    "速度参考：Victor Military Band《The Memphis Blues》，Victor，1914；美国国会图书馆 <a href=\"https://www.loc.gov/item/jukebox-275361/\">National Jukebox</a>（公有领域）。不是 Handy 自己的乐队：他的乐队 1917 年录音时没有录这首。",
     "插画：本站用 Qwen Image 2.1 生成的墨线示意图（火车站、铁路交叉口、小镇、舞会、出版社、音乐亭）。视频里的场景插画同此；角色的 1903 年装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
-    "乐器：muser-yinse 的 Meta 钢弦吉他和立式钢琴，VSCO 小号、单簧管、长号、大号，Virtuosity 套鼓，Karoryfer 低音提琴（都是 CC0）。"
+    "乐器：muser-yinse 的 Meta 钢弦吉他和立式钢琴，VSCO 小号（揉音）、单簧管、长号、大号，VSCO 交响打击乐，Karoryfer 低音提琴（都是 CC0）。"
   ]
 }

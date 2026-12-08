@@ -6,7 +6,7 @@
   "numerator": 4,
   "denominator": 4
  },
- "master_gain_db": 6.9,
+ "master_gain_db": 6.5,
  "master_effects": [
   {
    "type": "reverb",
@@ -15,7 +15,7 @@
   },
   {
    "type": "limiter",
-   "ceiling_db": -7.9
+   "ceiling_db": -7.5
   }
  ],
  "tracks": [
@@ -26,18 +26,19 @@
    "pan": 0.1,
    "humanize": {
     "timing_ms": 8,
-    "velocity": 0.06
+    "velocity": 0.06,
+    "swing": 62
    },
    "effects": [],
    "clips": [
     {
      "start": 0,
-     "length": 22.8,
+     "length": 24.4,
      "notes": [
       {
        "pitch": 59,
        "start": 0,
-       "length": 0.9,
+       "length": 0.45,
        "velocity": 0.78,
        "bend": [
         [
@@ -52,9 +53,9 @@
       },
       {
        "pitch": 64,
-       "start": 1,
+       "start": 0.5,
        "length": 1.4,
-       "velocity": 0.83,
+       "velocity": 0.85,
        "bend": [
         [
          0,
@@ -68,13 +69,13 @@
       },
       {
        "pitch": 62,
-       "start": 2.5,
-       "length": 0.5,
-       "velocity": 0.68
+       "start": 2,
+       "length": 0.45,
+       "velocity": 0.66
       },
       {
        "pitch": 64,
-       "start": 3,
+       "start": 2.5,
        "length": 0.9,
        "velocity": 0.78,
        "bend": [
@@ -90,9 +91,9 @@
       },
       {
        "pitch": 67,
-       "start": 4,
-       "length": 1.8,
-       "velocity": 0.83,
+       "start": 3.5,
+       "length": 2.3,
+       "velocity": 0.85,
        "bend": [
         [
          0,
@@ -103,11 +104,23 @@
          0
         ]
        ]
+      },
+      {
+       "pitch": 64,
+       "start": 6,
+       "length": 0.45,
+       "velocity": 0.68
+      },
+      {
+       "pitch": 62,
+       "start": 6.5,
+       "length": 0.9,
+       "velocity": 0.66
       },
       {
        "pitch": 59,
        "start": 8,
-       "length": 0.9,
+       "length": 0.45,
        "velocity": 0.81,
        "bend": [
         [
@@ -122,9 +135,9 @@
       },
       {
        "pitch": 64,
-       "start": 9,
+       "start": 8.5,
        "length": 1.4,
-       "velocity": 0.86,
+       "velocity": 0.88,
        "bend": [
         [
          0,
@@ -138,13 +151,13 @@
       },
       {
        "pitch": 62,
-       "start": 10.5,
-       "length": 0.5,
-       "velocity": 0.71
+       "start": 10,
+       "length": 0.45,
+       "velocity": 0.69
       },
       {
        "pitch": 64,
-       "start": 11,
+       "start": 10.5,
        "length": 0.9,
        "velocity": 0.81,
        "bend": [
@@ -160,9 +173,9 @@
       },
       {
        "pitch": 67,
-       "start": 12,
-       "length": 1.8,
-       "velocity": 0.86,
+       "start": 11.5,
+       "length": 2.3,
+       "velocity": 0.88,
        "bend": [
         [
          0,
@@ -173,11 +186,23 @@
          0
         ]
        ]
+      },
+      {
+       "pitch": 64,
+       "start": 14,
+       "length": 0.45,
+       "velocity": 0.71
+      },
+      {
+       "pitch": 62,
+       "start": 14.5,
+       "length": 0.9,
+       "velocity": 0.69
       },
       {
        "pitch": 59,
        "start": 16,
-       "length": 0.9,
+       "length": 0.45,
        "velocity": 0.84,
        "bend": [
         [
@@ -192,9 +217,9 @@
       },
       {
        "pitch": 64,
-       "start": 17,
+       "start": 16.5,
        "length": 1.4,
-       "velocity": 0.89,
+       "velocity": 0.91,
        "bend": [
         [
          0,
@@ -208,13 +233,13 @@
       },
       {
        "pitch": 62,
-       "start": 18.5,
-       "length": 0.5,
-       "velocity": 0.74
+       "start": 18,
+       "length": 0.45,
+       "velocity": 0.72
       },
       {
        "pitch": 64,
-       "start": 19,
+       "start": 18.5,
        "length": 0.9,
        "velocity": 0.84,
        "bend": [
@@ -230,9 +255,9 @@
       },
       {
        "pitch": 67,
-       "start": 20,
-       "length": 1.8,
-       "velocity": 0.89,
+       "start": 19.5,
+       "length": 2.3,
+       "velocity": 0.91,
        "bend": [
         [
          0,
@@ -243,6 +268,18 @@
          0
         ]
        ]
+      },
+      {
+       "pitch": 64,
+       "start": 22,
+       "length": 0.45,
+       "velocity": 0.74
+      },
+      {
+       "pitch": 62,
+       "start": 22.5,
+       "length": 0.9,
+       "velocity": 0.72
       }
      ]
     }
@@ -260,13 +297,14 @@
    "pan": -0.1,
    "humanize": {
     "timing_ms": 8,
-    "velocity": 0.06
+    "velocity": 0.06,
+    "swing": 62
    },
    "effects": [],
    "clips": [
     {
      "start": 0,
-     "length": 24.7,
+     "length": 24.85,
      "notes": [
       {
        "pitch": 40,
@@ -411,6 +449,78 @@
        "start": 23,
        "length": 0.7,
        "velocity": 0.55
+      },
+      {
+       "pitch": 52,
+       "start": 1.5,
+       "length": 0.35,
+       "velocity": 0.43
+      },
+      {
+       "pitch": 52,
+       "start": 3.5,
+       "length": 0.35,
+       "velocity": 0.43
+      },
+      {
+       "pitch": 52,
+       "start": 5.5,
+       "length": 0.35,
+       "velocity": 0.43
+      },
+      {
+       "pitch": 52,
+       "start": 7.5,
+       "length": 0.35,
+       "velocity": 0.43
+      },
+      {
+       "pitch": 52,
+       "start": 9.5,
+       "length": 0.35,
+       "velocity": 0.43
+      },
+      {
+       "pitch": 52,
+       "start": 11.5,
+       "length": 0.35,
+       "velocity": 0.43
+      },
+      {
+       "pitch": 52,
+       "start": 13.5,
+       "length": 0.35,
+       "velocity": 0.43
+      },
+      {
+       "pitch": 52,
+       "start": 15.5,
+       "length": 0.35,
+       "velocity": 0.43
+      },
+      {
+       "pitch": 52,
+       "start": 17.5,
+       "length": 0.35,
+       "velocity": 0.43
+      },
+      {
+       "pitch": 52,
+       "start": 19.5,
+       "length": 0.35,
+       "velocity": 0.43
+      },
+      {
+       "pitch": 52,
+       "start": 21.5,
+       "length": 0.35,
+       "velocity": 0.43
+      },
+      {
+       "pitch": 52,
+       "start": 23.5,
+       "length": 0.35,
+       "velocity": 0.43
       }
      ]
     }
