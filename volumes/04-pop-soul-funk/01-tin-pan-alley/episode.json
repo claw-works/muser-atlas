@@ -5,7 +5,7 @@
   "genre": "锡盘街",
   "title": "花五百美元请人唱的歌",
   "subtitle": "锡盘街 Tin Pan Alley · 主歌和副歌",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "intro": "一百多年前，美国还没有收音机，一首歌火不火，看它的乐谱卖了多少份。1892 年，密尔沃基的 Charles K. Harris 写了一首三拍子的伤心歌《After the Ball》，自己出版，又花钱请当红的歌手在巡演的音乐剧里加唱。乐谱后来卖了几百万份；纽约的出版商把这门生意挤进了一条街：锡盘街。",
   "illustration": {
     "src": "office.webp",
@@ -61,5 +61,80 @@
     "谱：Chas. K. Harris 词曲，Jos. Clauder 编配，《After the Ball》，Oliver Ditson Company 发行，1892；经 <a href=\"https://imslp.org/wiki/Special:ReverseLookup/98765\">IMSLP</a>（#98765，公有领域）。约翰·霍普金斯大学 Levy 乐谱收藏有同一版。演示的旋律是本站照扫描逐小节读出来的，伴奏简化。",
     "插画：本站用 Qwen Image 2.1 生成的墨线示意图（客厅、印刷所、剧院、世博会、28 街、出版公司、舞台），不是照片，也不是按史料复原的当年样子。视频里的场景插画同此；角色的锡盘街装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
     "乐器：muser-yinse 的 Meta 立式钢琴（CC0）、VSCO 单簧管和独奏小提琴（CC0）；muser 自带的合成男声 yinse.voice.tenor。"
-  ]
+  ],
+  "duration": "7:36",
+  "bilibili_url": "https://www.bilibili.com/video/BV1eNkZzVEpM",
+  "video_note": "从「一首歌火不火，是看播放量吗？」讲起：一百多年前，看的是乐谱卖了多少份。照 1892 年的原版乐谱，让 muser 唱一遍《After the Ball》的主歌和副歌；再讲 Harris 花五百美元请 Libbey 在戏里加唱、封面上的「As sung by」、1893 年芝加哥世博会，和满街走音钢琴的锡盘街。最后一首原创的主歌—副歌小曲，蟹老师和虾小弟在舞台中央跳华尔兹。视频按故事讲，出处在下面的文章里。7 分 36 秒。",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "一首歌火不火，看乐谱"
+    ],
+    [
+      47,
+      "客厅里的钢琴"
+    ],
+    [
+      88,
+      "写歌的人和歌里的故事"
+    ],
+    [
+      142,
+      "主歌：1892 年的谱"
+    ],
+    [
+      167,
+      "副歌：After the Ball"
+    ],
+    [
+      240,
+      "五百美元"
+    ],
+    [
+      266,
+      "封面上的「As sung by」"
+    ],
+    [
+      275,
+      "1893 年芝加哥世博会"
+    ],
+    [
+      295,
+      "西 28 街"
+    ],
+    [
+      315,
+      "满街的钢琴"
+    ],
+    [
+      336,
+      "锡盘街这个名字"
+    ],
+    [
+      358,
+      "推歌员"
+    ],
+    [
+      368,
+      "我们的主歌和副歌"
+    ],
+    [
+      444,
+      "片尾"
+    ]
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "降 E 大调的客厅华尔兹，每分钟 104 拍，16 小节一轮（Eb Eb Ab Eb · Bb7 Bb7 Eb Eb · Ab Ab Eb Cm · F7 Bb7 Eb Eb）：立式钢琴轻轻地弹华尔兹伴奏（第一拍低音，第二、三拍和弦），隔一轮单簧管奏一句原创的慢句子，第三轮起单簧管不奏的那几轮由小提琴拉长音；最后停在 Eb 和弦上。原创。约 7 分钟。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。",
+    "install": "muser yinse install strike/meta/upright-piano blow/vsco/clarinet bow/vsco/violin",
+    "project": "music/bgm.muser.json"
+  }
 }
