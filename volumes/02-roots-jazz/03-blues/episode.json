@@ -1,0 +1,67 @@
+{
+  "volume": "卷二 · 根源与爵士",
+  "number": 3,
+  "code": "02-03",
+  "genre": "蓝调",
+  "title": "火车站里那把压在弦上的刀",
+  "subtitle": "蓝调 Blues · 蓝调音",
+  "date": "2026-12-08",
+  "intro": "1903 年前后，乐队领班 W. C. Handy 在密西西比的一个小火车站等车，被身边的吉他声弄醒：一个衣衫褴褛的人用一把刀压在弦上滑着弹，一句歌词唱三遍。九年后，他把三角洲听来的这种音乐印成了谱：《The Memphis Blues》。",
+  "illustration": {
+    "src": "station.webp",
+    "alt": "墨线手绘：1903 年前后密西西比三角洲的一个乡下小火车站，木头站房，站台上一条红色的长椅，一盏路灯，铁轨伸进棉花地，远处一座水塔。本站用 AI 生成的示意插画。"
+  },
+  "video_note": "从火车站里那把刀讲起：1903 年前后，W. C. Handy 在 Tutwiler 火车站听到有人用刀压在弦上弹吉他；后来在克利夫兰的舞会上，一支三人小乐队让台下扔上来一地银元。用 muser 学刀滑弦、听夹在大小三度中间的蓝调音，照 1912 年的原谱弹《The Memphis Blues》开头 4 小节，指出谱上的降七音；最后一段 12 小节蓝调和一支铜管乐队，蟹老师和虾小弟走上音乐亭。视频按故事讲，出处在下面的文章里。7 分 11 秒。",
+  "listen_title": "演示：三种三度",
+  "listen_note": "同一个小句子（E、F♯ 再到三度音）弹三遍：第一遍用大三度 G♯，第二遍用小三度 G，第三遍从 G 往上推 50 音分，停在两者中间。钢弦吉他 pluck/meta/steel-guitar，technique 选 pressed，用 bend 推弦；muser 示意。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "三种三度",
+      "note": "第三遍的那个音不在钢琴的任何一个键上：bend 从 0 推到 +0.5 个半音，再停住。",
+      "audio": "sketches/blue-third.mp3",
+      "project": "sketches/blue-third.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "1912 年的谱",
+      "note": "《The Memphis Blues》1912 年 Bennett 版，第一段开头 4 小节，弹两遍：右手最上面的旋律照原谱，左手按谱上的低音和和弦简化。第 2 小节右手的 E♭5、左手的 E♭，就是 F 大调里的降七音。",
+      "audio": "sketches/memphis-1912.mp3",
+      "project": "sketches/memphis-1912.muser.json"
+    }
+  ],
+  "extras_title": "更多演示",
+  "extras_note": "乐器都来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>（CC0）：钢弦吉他 <code>pluck/meta/steel-guitar</code>、立式钢琴 <code>strike/meta/upright-piano</code>、小号 <code>blow/vsco/trumpet</code>、单簧管 <code>blow/vsco/clarinet</code>、长号 <code>blow/vsco/trombone</code>、大号 <code>blow/vsco/tuba</code>、套鼓 <code>kit/virtuosity/drums</code>。火车站那首歌没有留下录音和谱，这里的吉他、12 小节和乐队都是原创的。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "刀压在弦上",
+      "note": "一句旋律弹三遍，每个长音都从低 2 到 4 个半音的地方滑上来（按弦的音用 bend，yinse 的钢弦吉他能滑过 ±2 个半音），拇指在低音 E 上一拍一下。",
+      "audio": "sketches/knife.mp3",
+      "project": "sketches/knife.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "12 小节",
+      "note": "E7 四小节，A7 A7 E7 E7，B7 A7 E7 B7。同一句两遍，第三句回答（AAB），长音都用「刀」滑上去。",
+      "audio": "sketches/twelve-bar.mp3",
+      "project": "sketches/twelve-bar.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "一支铜管乐队奏蓝调",
+      "note": "同样的 12 小节交给 Handy 那样的乐队：小号（代短号）吹旋律，长音从下面「抹」上去（scoop），单簧管在空当里应答，长号拉和弦里的一个音，大号在一、三拍，小军鼓轻轻打。",
+      "audio": "sketches/band.mp3",
+      "project": "sketches/band.muser.json"
+    }
+  ],
+  "muser_prompt": "请用 muser 写一段 12 小节的乡村蓝调，E 调，4/4 拍，每分钟 80 拍，和弦 E7 E7 E7 E7 A7 A7 E7 E7 B7 A7 E7 B7。\n\n乐器用 yinse:pluck/meta/steel-guitar。旋律那一轨 instrument_params 里 technique 选 pressed，每个长音用 bend 从低 3 个半音的地方滑上来，像用刀压在弦上；另一轨同样的吉他，拇指一拍一个低音。旋律按 AAB：前两句一样，第三句回答。\n\n导出 WAV，告诉我滑音和不滑音听起来差在哪儿。",
+  "credits": [
+    "火车站和那把刀、「Goin' where the Southern cross' the Dog」：<a href=\"https://msbluestrail.org/blues-trail-markers/w-c-handy\">Mississippi Blues Trail「W.C. Handy Encounters the Blues」</a>（引 Handy 1941 年的自传《Father of the Blues》），<a href=\"https://www.nps.gov/locations/lowermsdeltaregion/wc-handy.htm\">National Park Service</a>，<a href=\"https://msbluestrail.org/blues-trail-markers/where-the-southern-crosses-the-dog\">MBT「Where the Southern Cross the Dog」</a>。",
+    "克利夫兰的舞会、Prince McCoy、「第二个 Sousa」：<a href=\"https://msbluestrail.org/blues-trail-markers/the-enlightenment-of-w-c-handy\">MBT「The Enlightenment of W.C. Handy」</a>（引自传早期手稿和乐队成员 Stack Mangham 1941 年的访谈）。",
+    "《The Memphis Blues》的出版、同年别的蓝调：<a href=\"https://en.wikipedia.org/wiki/The_Memphis_Blues\">英文维基「The Memphis Blues」</a>、<a href=\"https://en.wikipedia.org/wiki/Dallas_Blues\">「Dallas Blues」</a>、<a href=\"https://en.wikipedia.org/wiki/Baby_Franklin_Seals\">「Baby Franklin Seals」</a>，<a href=\"https://mississippitoday.org/2023/09/27/1912-w-c-handy-memphis-blues/\">Mississippi Today</a>。均为本站转述。",
+    "谱：W. C. Handy《The Memphis Blues (or Mister Crump)》，Theron C. Bennett Co.，1912；经 <a href=\"https://imslp.org/wiki/Special:ReverseLookup/558650\">IMSLP</a>（#558650，公有领域）。演示的旋律是本站照扫描逐小节读的，左手简化。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（火车站、铁路交叉口、小镇、舞会、出版社、音乐亭）。视频里的场景插画同此；角色的 1903 年装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
+    "乐器：muser-yinse 的 Meta 钢弦吉他和立式钢琴，VSCO 小号、单簧管、长号、大号，Virtuosity 套鼓，Karoryfer 低音提琴（都是 CC0）。"
+  ]
+}

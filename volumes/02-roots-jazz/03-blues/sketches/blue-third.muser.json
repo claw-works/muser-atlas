@@ -1,0 +1,245 @@
+{
+ "name": "三种三度",
+ "description": "muser 示意：同一个小句子弹三遍。第一遍用大三度（G♯），第二遍用小三度（G），第三遍从 G 往上推，停在两者中间（推了 50 音分）。",
+ "tempo": 76,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": 9.1,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.16,
+   "decay_seconds": 1.4
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -10.1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "吉他",
+   "instrument": "yinse:pluck/meta/steel-guitar",
+   "gain_db": -2,
+   "pan": 0.0,
+   "humanize": {
+    "timing_ms": 8,
+    "velocity": 0.06
+   },
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 17.4,
+     "notes": [
+      {
+       "pitch": 64,
+       "start": 0,
+       "length": 0.9,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 66,
+       "start": 1,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 68,
+       "start": 2,
+       "length": 2.4,
+       "velocity": 0.82
+      },
+      {
+       "pitch": 64,
+       "start": 6,
+       "length": 0.9,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 66,
+       "start": 7,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 67,
+       "start": 8,
+       "length": 2.4,
+       "velocity": 0.82
+      },
+      {
+       "pitch": 64,
+       "start": 12,
+       "length": 0.9,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 66,
+       "start": 13,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 67,
+       "start": 14,
+       "length": 2.4,
+       "velocity": 0.82,
+       "bend": [
+        [
+         0,
+         0
+        ],
+        [
+         0.6,
+         0.5
+        ],
+        [
+         2,
+         0.5
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "technique": "pressed",
+    "slide_noise": 0.5,
+    "vibrato": 18
+   }
+  },
+  {
+   "name": "低音",
+   "instrument": "yinse:pluck/meta/steel-guitar",
+   "gain_db": -9,
+   "pan": 0.0,
+   "humanize": {
+    "timing_ms": 8,
+    "velocity": 0.06
+   },
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 18.7,
+     "notes": [
+      {
+       "pitch": 40,
+       "start": 0,
+       "length": 0.7,
+       "velocity": 0.56
+      },
+      {
+       "pitch": 40,
+       "start": 1,
+       "length": 0.7,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 40,
+       "start": 2,
+       "length": 0.7,
+       "velocity": 0.56
+      },
+      {
+       "pitch": 40,
+       "start": 3,
+       "length": 0.7,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 40,
+       "start": 4,
+       "length": 0.7,
+       "velocity": 0.56
+      },
+      {
+       "pitch": 40,
+       "start": 5,
+       "length": 0.7,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 40,
+       "start": 6,
+       "length": 0.7,
+       "velocity": 0.56
+      },
+      {
+       "pitch": 40,
+       "start": 7,
+       "length": 0.7,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 40,
+       "start": 8,
+       "length": 0.7,
+       "velocity": 0.56
+      },
+      {
+       "pitch": 40,
+       "start": 9,
+       "length": 0.7,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 40,
+       "start": 10,
+       "length": 0.7,
+       "velocity": 0.56
+      },
+      {
+       "pitch": 40,
+       "start": 11,
+       "length": 0.7,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 40,
+       "start": 12,
+       "length": 0.7,
+       "velocity": 0.56
+      },
+      {
+       "pitch": 40,
+       "start": 13,
+       "length": 0.7,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 40,
+       "start": 14,
+       "length": 0.7,
+       "velocity": 0.56
+      },
+      {
+       "pitch": 40,
+       "start": 15,
+       "length": 0.7,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 40,
+       "start": 16,
+       "length": 0.7,
+       "velocity": 0.56
+      },
+      {
+       "pitch": 40,
+       "start": 17,
+       "length": 0.7,
+       "velocity": 0.5
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "technique": "open"
+   }
+  }
+ ]
+}

@@ -1,0 +1,423 @@
+{
+ "name": "刀压在弦上",
+ "description": "muser 原创示意：一把钢弦吉他，像用刀压在弦上那样，长音都从下面滑上去；同一句弹三遍，拇指在低音 E 上一拍一下。不是火车站那首歌（它没有留下录音和谱）。",
+ "tempo": 76,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": 6.9,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.16,
+   "decay_seconds": 1.4
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -7.9
+  }
+ ],
+ "tracks": [
+  {
+   "name": "吉他（旋律）",
+   "instrument": "yinse:pluck/meta/steel-guitar",
+   "gain_db": -2,
+   "pan": 0.1,
+   "humanize": {
+    "timing_ms": 8,
+    "velocity": 0.06
+   },
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 22.8,
+     "notes": [
+      {
+       "pitch": 59,
+       "start": 0,
+       "length": 0.9,
+       "velocity": 0.78,
+       "bend": [
+        [
+         0,
+         -4
+        ],
+        [
+         0.35,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 64,
+       "start": 1,
+       "length": 1.4,
+       "velocity": 0.83,
+       "bend": [
+        [
+         0,
+         -3
+        ],
+        [
+         0.35,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 62,
+       "start": 2.5,
+       "length": 0.5,
+       "velocity": 0.68
+      },
+      {
+       "pitch": 64,
+       "start": 3,
+       "length": 0.9,
+       "velocity": 0.78,
+       "bend": [
+        [
+         0,
+         -2
+        ],
+        [
+         0.25,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 67,
+       "start": 4,
+       "length": 1.8,
+       "velocity": 0.83,
+       "bend": [
+        [
+         0,
+         -3
+        ],
+        [
+         0.5,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 59,
+       "start": 8,
+       "length": 0.9,
+       "velocity": 0.81,
+       "bend": [
+        [
+         0,
+         -4
+        ],
+        [
+         0.35,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 64,
+       "start": 9,
+       "length": 1.4,
+       "velocity": 0.86,
+       "bend": [
+        [
+         0,
+         -3
+        ],
+        [
+         0.35,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 62,
+       "start": 10.5,
+       "length": 0.5,
+       "velocity": 0.71
+      },
+      {
+       "pitch": 64,
+       "start": 11,
+       "length": 0.9,
+       "velocity": 0.81,
+       "bend": [
+        [
+         0,
+         -2
+        ],
+        [
+         0.25,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 67,
+       "start": 12,
+       "length": 1.8,
+       "velocity": 0.86,
+       "bend": [
+        [
+         0,
+         -3
+        ],
+        [
+         0.5,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 59,
+       "start": 16,
+       "length": 0.9,
+       "velocity": 0.84,
+       "bend": [
+        [
+         0,
+         -4
+        ],
+        [
+         0.35,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 64,
+       "start": 17,
+       "length": 1.4,
+       "velocity": 0.89,
+       "bend": [
+        [
+         0,
+         -3
+        ],
+        [
+         0.35,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 62,
+       "start": 18.5,
+       "length": 0.5,
+       "velocity": 0.74
+      },
+      {
+       "pitch": 64,
+       "start": 19,
+       "length": 0.9,
+       "velocity": 0.84,
+       "bend": [
+        [
+         0,
+         -2
+        ],
+        [
+         0.25,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 67,
+       "start": 20,
+       "length": 1.8,
+       "velocity": 0.89,
+       "bend": [
+        [
+         0,
+         -3
+        ],
+        [
+         0.5,
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "technique": "pressed",
+    "slide_noise": 0.5,
+    "vibrato": 18
+   }
+  },
+  {
+   "name": "吉他（低音）",
+   "instrument": "yinse:pluck/meta/steel-guitar",
+   "gain_db": -8,
+   "pan": -0.1,
+   "humanize": {
+    "timing_ms": 8,
+    "velocity": 0.06
+   },
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 24.7,
+     "notes": [
+      {
+       "pitch": 40,
+       "start": 0,
+       "length": 0.7,
+       "velocity": 0.61
+      },
+      {
+       "pitch": 40,
+       "start": 1,
+       "length": 0.7,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 40,
+       "start": 2,
+       "length": 0.7,
+       "velocity": 0.61
+      },
+      {
+       "pitch": 40,
+       "start": 3,
+       "length": 0.7,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 40,
+       "start": 4,
+       "length": 0.7,
+       "velocity": 0.61
+      },
+      {
+       "pitch": 40,
+       "start": 5,
+       "length": 0.7,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 40,
+       "start": 6,
+       "length": 0.7,
+       "velocity": 0.61
+      },
+      {
+       "pitch": 40,
+       "start": 7,
+       "length": 0.7,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 40,
+       "start": 8,
+       "length": 0.7,
+       "velocity": 0.61
+      },
+      {
+       "pitch": 40,
+       "start": 9,
+       "length": 0.7,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 40,
+       "start": 10,
+       "length": 0.7,
+       "velocity": 0.61
+      },
+      {
+       "pitch": 40,
+       "start": 11,
+       "length": 0.7,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 40,
+       "start": 12,
+       "length": 0.7,
+       "velocity": 0.61
+      },
+      {
+       "pitch": 40,
+       "start": 13,
+       "length": 0.7,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 40,
+       "start": 14,
+       "length": 0.7,
+       "velocity": 0.61
+      },
+      {
+       "pitch": 40,
+       "start": 15,
+       "length": 0.7,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 40,
+       "start": 16,
+       "length": 0.7,
+       "velocity": 0.61
+      },
+      {
+       "pitch": 40,
+       "start": 17,
+       "length": 0.7,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 40,
+       "start": 18,
+       "length": 0.7,
+       "velocity": 0.61
+      },
+      {
+       "pitch": 40,
+       "start": 19,
+       "length": 0.7,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 40,
+       "start": 20,
+       "length": 0.7,
+       "velocity": 0.61
+      },
+      {
+       "pitch": 40,
+       "start": 21,
+       "length": 0.7,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 40,
+       "start": 22,
+       "length": 0.7,
+       "velocity": 0.61
+      },
+      {
+       "pitch": 40,
+       "start": 23,
+       "length": 0.7,
+       "velocity": 0.55
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "technique": "open"
+   }
+  }
+ ]
+}
