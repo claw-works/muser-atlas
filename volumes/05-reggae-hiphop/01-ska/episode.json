@@ -1,0 +1,74 @@
+{
+  "volume": "卷五 · 雷鬼与嘻哈",
+  "number": 1,
+  "code": "05-01",
+  "genre": "斯卡",
+  "title": "刮掉标签的唱片",
+  "subtitle": "斯卡 Ska · 反拍",
+  "date": "2026-12-08",
+  "intro": "1950 年代的金斯敦，很多人买不起收音机，周末去院子里的露天舞会。办舞会的「音响系统」放美国的节奏蓝调唱片，靠独家唱片抢人，放唱片的人把标签刮掉，不让对手认出是哪一张。美国的好唱片断了货，他们只好自己录；录着录着，牙买加的乐手把和弦挪到了拍子后面：斯卡。",
+  "illustration": {
+    "src": "yard.webp",
+    "alt": "墨线手绘：1950 年代末金斯敦一个夜里的大院子，墙边一摞衣柜那么大的木头音箱，头顶拉着一串光秃秃的灯泡，中间是踩实的泥土地，一棵面包树、一道木栅栏和几条长凳。本站用 AI 生成的示意插画。"
+  },
+  "video_note": "从虾小弟手里一张标签被刮掉的唱片讲起：1950 年代金斯敦院子里的音响系统，「欢乐屋」大音箱，抢唱片的 Coxsone Dodd 和 Duke Reid；美国唱片断了货，只好自己录。用 muser 把同样的和弦先放在拍子上、再挪到拍子后面，听反拍；最后一支原创的斯卡小乐队，蟹老师和虾小弟在舞池中间跳。示例全部原创，不放当年的唱片。视频按故事讲，出处在下面的文章里。6 分 39 秒。",
+  "listen_title": "演示：和弦在拍子上，和弦在拍子后面",
+  "listen_note": "同样的 8 小节，F 大调，4/4 拍，每分钟 132 拍，和弦 F Bb C7 F 两遍；低音提琴一拍一个音地走，踩镲打在拍子上。两版只差一件事：吉他短短切一下的和弦，第一版打在每一拍上，第二版挪到每一拍的后半拍。muser 原创示意。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "和弦在拍子上",
+      "note": "吉他（pluck/karoryfer/emily-guitar-di，接 amp/freepats/clean，每个和弦 mute 短切）打在 1、2、3、4 拍上。",
+      "audio": "sketches/on-beat.mp3",
+      "project": "sketches/on-beat.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "和弦在拍子后面",
+      "note": "一模一样，只把吉他挪到每一拍的后半拍（「嗯—锵」）。单独渲染吉他量过：A 版的声音全在拍点上，B 版全在后半拍。",
+      "audio": "sketches/off-beat.mp3",
+      "project": "sketches/off-beat.muser.json"
+    }
+  ],
+  "extras_title": "更多演示",
+  "extras_note": "乐器都来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>（CC0）：平卷弦电吉他 <code>pluck/karoryfer/emily-guitar-di</code>、立式钢琴 <code>strike/meta/upright-piano</code>、低音提琴拨弦 <code>pluck/karoryfer/meatbass-pizz</code>、套鼓 <code>kit/virtuosity/drums</code>、中音萨克斯 <code>blow/karoryfer/weresax</code>、小号 <code>blow/vsco/trumpet</code>、长号 <code>blow/vsco/trombone</code>。旋律和段落都是原创的，不是哪一首当年的歌。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "美国节奏蓝调 shuffle",
+      "note": "音响系统早年放的那种美国节奏蓝调：八分音符一长一短地摇（<code>humanize</code> 里 <code>swing: 62</code>），钢琴左手上下走、右手和弦压在拍子上，萨克斯一句旋律，低音提琴拨弦，每分钟 120 拍。",
+      "audio": "sketches/shuffle.mp3",
+      "project": "sketches/shuffle.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "斯卡的反拍",
+      "note": "吉他和钢琴都打在每一拍的后半拍，低音提琴一步一步走，鼓的边击（rimshot）在第二、四拍，底鼓在一、三拍。",
+      "audio": "sketches/skank.mp3",
+      "project": "sketches/skank.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "从「欢乐屋」里放出来",
+      "note": "同一段，像从院子里衣柜那么大的音箱放出来：主输出上低频推高 9 dB、6.5 kHz 以上滤掉、一点 overdrive、2.4 秒的露天混响。",
+      "audio": "sketches/sound-sys.mp3",
+      "project": "sketches/sound-sys.muser.json"
+    },
+    {
+      "label": "4",
+      "title": "一支斯卡小乐队",
+      "note": "两小节节奏起头，小号和长号隔八度齐奏一段 16 小节的原创旋律，后 8 小节萨克斯在下面跟一条和声；吉他、钢琴打反拍，低音提琴走低音，鼓的边击在二、四拍，最后一下长音收住。",
+      "audio": "sketches/band.mp3",
+      "project": "sketches/band.muser.json"
+    }
+  ],
+  "muser_prompt": "请用 muser 写两段一模一样的 8 小节，F 大调，4/4 拍，每分钟 132 拍，和弦 F Bb C7 F 两遍。\n\n吉他用 yinse:pluck/karoryfer/emily-guitar-di，后面接 amp（model 用 yinse:amp/freepats/clean），每个和弦短短地切一下（音符加 mute）；低音用 yinse:pluck/karoryfer/meatbass-pizz，一拍一个音地走。\n\n第一段把吉他放在每一拍上，第二段只把吉他挪到每一拍的后半拍，别的都不变。导出两个 WAV，告诉我哪一段更想跳。",
+  "credits": [
+    "音响系统、Coxsone 和 Duke Reid、刮掉标签、美国转向摇滚以后自己录：<a href=\"https://jahtari.org/archive/magazine/reggae-history/ska.htm\">JAHTARI「Soundsystems, Ska and Rocksteady」</a>，<a href=\"https://www.allmusic.com/artist/sound-system-mn0000714795\">AllMusic「Sound System」</a>，<a href=\"https://en.wikipedia.org/wiki/Sound_system_(Jamaican)\">英文维基「Sound system (Jamaican)」</a>；买不起收音机：<a href=\"https://www.econlib.org/e-ska-nomics-101/\">econlib「E-ska-nomics 101」</a>。均为本站转述。",
+    "「House of Joy」大音箱：<a href=\"https://jamaicansmusic.com/learn/origins/sound_systems/\">jamaicansmusic.com「Origins of Sound Systems」</a>。一次性的醋酸盘：<a href=\"https://en.wikipedia.org/wiki/Acetate_disc\">英文维基「Acetate disc」</a>。Prince Buster：<a href=\"https://www.allmusic.com/artist/prince-buster-mn0000359494/biography\">AllMusic</a>，<a href=\"https://www.theguardian.com/music/2016/sep/08/prince-buster-obituary-ska-musica-jamiaca\">The Guardian 讣告（2016）</a>。",
+    "斯卡的特点、吉他的反拍、「ska」这个词的几种说法：<a href=\"https://en.wikipedia.org/wiki/Ska\">英文维基「Ska」</a>，<a href=\"https://en.wikipedia.org/wiki/Ska_stroke\">「Ska stroke」</a>。Millie Small：<a href=\"https://en.wikipedia.org/wiki/Millie_Small\">英文维基「Millie Small」</a>，<a href=\"https://nlj.gov.jm/project/millicent-small-1946/\">牙买加国家图书馆</a>。",
+    "1950、60 年代的牙买加和美国唱片都还在版权期内：本站不放当年的录音，演示全部是 muser 写的原创示意。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（院子、卡车、唱机、唱片店、录音棚、港口、舞池），不是照片，也不是按史料复原的当年样子。视频里的场景插画同此；角色的 1960 年代金斯敦装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
+    "乐器：muser-yinse 的 Karoryfer 平卷弦电吉他、低音提琴、中音萨克斯，Meta 立式钢琴，Virtuosity 套鼓，VSCO 小号、长号（都是 CC0）。"
+  ]
+}
