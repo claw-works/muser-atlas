@@ -14,6 +14,7 @@
 .chapter-meta {margin:0 0 15px;color:var(--red);font-size:14px}
 .chapter-art {width:100%;display:block;border-bottom:2px solid var(--red)}
 .recordings {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:20px}
+@media(min-width:720px){.recordings {grid-template-columns:repeat(2,minmax(0,1fr))}.recordings>.recording:last-child:nth-child(odd) {grid-column:1/-1}}  /* an odd last card takes the whole row */
 .recording {background:#f2eee3;padding:20px 24px;border-top:1px solid var(--rule)}
 .recording h3 i {font:italic 30px Georgia,serif;color:var(--red);margin-right:8px}
 .recording p,.chapter-foot p {color:#52544b;line-height:1.6}
@@ -64,6 +65,7 @@
 .latin-quote {margin:18px 0;padding:14px 20px;border-left:3px solid var(--red);background:#f2eee3;font:italic 17px/1.75 Georgia,"EB Garamond",serif;color:#3c3f37}
 .latin-quote span {display:block;margin-top:8px;font:15px/1.8 system-ui,"PingFang SC",sans-serif;font-style:normal;color:#52544b}
 .manuscript-story.ladder {grid-template-columns:1fr}
+.manuscript-story:not(:has(> figure)) {grid-template-columns:1fr}  /* text only: the whole row, no empty column */
 .manuscript-story figure.wide {max-width:none}
 .listen-figure {display:block;margin:6px 0 22px;min-height:0;max-width:760px}
 .listen-figure img {display:block;width:100%;height:auto}
