@@ -1,0 +1,393 @@
+{
+ "name": "三声动物叫",
+ "description": "muser 原创示意：乐队在第一拍齐奏一下就停住（stop-time），空出来的地方，单簧管学公鸡（一口气往上挑七个半音）、短号学马（一边抖一边往下掉）、长号学牛（从下面慢慢滑上去再滑下来）。不是照唱片抄的。",
+ "tempo": 164,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": 7.4,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 1.1
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -8.4
+  }
+ ],
+ "tracks": [
+  {
+   "name": "单簧管 clarinet",
+   "instrument": "yinse:blow/vsco/clarinet",
+   "gain_db": -5,
+   "pan": -0.35,
+   "humanize": {
+    "timing_ms": 8,
+    "velocity": 0.06,
+    "swing": 55
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 4.7,
+     "notes": [
+      {
+       "pitch": 75,
+       "start": 1,
+       "length": 0.2,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 75,
+       "start": 1.25,
+       "length": 0.2,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 82,
+       "start": 1.5,
+       "length": 2.2,
+       "velocity": 0.85,
+       "bend": [
+        [
+         0,
+         -2
+        ],
+        [
+         0.15,
+         0
+        ],
+        [
+         0.5,
+         5
+        ],
+        [
+         1.4,
+         5
+        ],
+        [
+         2.0,
+         2
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "短号 cornet",
+   "instrument": "yinse:blow/vsco/trumpet-vib",
+   "gain_db": -3,
+   "pan": 0.05,
+   "humanize": {
+    "timing_ms": 8,
+    "velocity": 0.06,
+    "swing": 55
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 12.0,
+     "notes": [
+      {
+       "pitch": 82,
+       "start": 9,
+       "length": 2.0,
+       "velocity": 0.85,
+       "bend": [
+        [
+         0,
+         0
+        ],
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.08,
+         0.6499999999999999
+        ],
+        [
+         0.16,
+         -1.1
+        ],
+        [
+         0.24,
+         -0.4500000000000002
+        ],
+        [
+         0.32,
+         -2.2
+        ],
+        [
+         0.4,
+         -1.55
+        ],
+        [
+         0.48,
+         -3.3000000000000003
+        ],
+        [
+         0.56,
+         -2.6500000000000004
+        ],
+        [
+         0.64,
+         -4.4
+        ],
+        [
+         0.72,
+         -3.75
+        ],
+        [
+         0.8,
+         -5.5
+        ],
+        [
+         0.88,
+         -4.8500000000000005
+        ],
+        [
+         0.96,
+         -6.6000000000000005
+        ],
+        [
+         1.04,
+         -5.95
+        ],
+        [
+         1.12,
+         -7.700000000000001
+        ],
+        [
+         1.2,
+         -7.05
+        ],
+        [
+         1.28,
+         -8.8
+        ],
+        [
+         1.36,
+         -8.150000000000002
+        ],
+        [
+         1.44,
+         -9.9
+        ],
+        [
+         1.52,
+         -9.250000000000002
+        ],
+        [
+         1.6,
+         -11.0
+        ],
+        [
+         1.68,
+         -10.350000000000001
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "vibrato_depth": 0
+   }
+  },
+  {
+   "name": "长号 trombone",
+   "instrument": "yinse:blow/vsco/trombone",
+   "gain_db": -1,
+   "pan": 0.35,
+   "humanize": {
+    "timing_ms": 8,
+    "velocity": 0.06,
+    "swing": 55
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 20.6,
+     "notes": [
+      {
+       "pitch": 44,
+       "start": 17,
+       "length": 2.6,
+       "velocity": 0.8,
+       "bend": [
+        [
+         0,
+         -3
+        ],
+        [
+         0.6,
+         0
+        ],
+        [
+         1.6,
+         0
+        ],
+        [
+         2.5,
+         -5
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "钢琴 piano",
+   "instrument": "yinse:strike/meta/upright-piano",
+   "gain_db": -12,
+   "pan": -0.1,
+   "humanize": {
+    "timing_ms": 8,
+    "velocity": 0.06,
+    "swing": 55
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 17.4,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 0,
+       "length": 0.4,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 58,
+       "start": 0,
+       "length": 0.4,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 63,
+       "start": 0,
+       "length": 0.4,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 39,
+       "start": 0,
+       "length": 0.4,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 55,
+       "start": 8,
+       "length": 0.4,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 58,
+       "start": 8,
+       "length": 0.4,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 63,
+       "start": 8,
+       "length": 0.4,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 39,
+       "start": 8,
+       "length": 0.4,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 55,
+       "start": 16,
+       "length": 0.4,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 58,
+       "start": 16,
+       "length": 0.4,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 63,
+       "start": 16,
+       "length": 0.4,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 39,
+       "start": 16,
+       "length": 0.4,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "鼓 drums",
+   "instrument": "yinse:kit/vsco/percussion",
+   "gain_db": -11,
+   "pan": 0.15,
+   "humanize": {
+    "timing_ms": 8,
+    "velocity": 0.06,
+    "swing": 55
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 17.3,
+     "notes": [
+      {
+       "pitch": 36,
+       "start": 0,
+       "length": 0.3,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 38,
+       "start": 0,
+       "length": 0.2,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 36,
+       "start": 8,
+       "length": 0.3,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 38,
+       "start": 8,
+       "length": 0.2,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 36,
+       "start": 16,
+       "length": 0.3,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 38,
+       "start": 16,
+       "length": 0.2,
+       "velocity": 0.7
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

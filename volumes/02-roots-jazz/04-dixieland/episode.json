@@ -1,0 +1,84 @@
+{
+  "volume": "卷二 · 根源与爵士",
+  "number": 4,
+  "code": "02-04",
+  "genre": "新奥尔良爵士",
+  "title": "法官说它谁的都不是",
+  "subtitle": "新奥尔良爵士 New Orleans Jazz · 集体即兴",
+  "date": "2026-12-09",
+  "intro": "1917 年 2 月，五个从新奥尔良来的乐手在纽约录了《Livery Stable Blues》，短号学马叫、单簧管学公鸡、长号学牛。它常被叫作第一张爵士唱片。几个月后它上了法庭，芝加哥的法官判：这首曲谁的都不是。",
+  "illustration": {
+    "src": "studio.webp",
+    "alt": "墨线手绘：1917 年纽约的一间空录音室，墙上伸出一个大锥形录音喇叭，一架立式钢琴，一套小鼓，几把椅子摆在离喇叭远近不同的地方。本站用 AI 生成的示意插画。"
+  },
+  "video_note": "从一张 1917 年的唱片讲起：Original Dixieland Jass Band 在纽约对着录音喇叭吹的《Livery Stable Blues》，放原唱片里学动物叫的一段；jass 的拼法、「一百万张」和记录卡上的 25 万张；版权官司和法官的判决；1917 年芝加哥印的谱；汉迪的乐队录的同一首。用 muser 照谱上的旋律写一条线和三条线，听什么是集体即兴，再学三声动物叫；最后讲第一张唱片不等于第一支乐队，蟹老师和虾小弟在舞池中央奏一遍。视频按故事讲，出处在下面的文章里。7 分 27 秒。",
+  "listen_title": "演示：一条线，三条线",
+  "listen_note": "同样的 12 小节（旋律照 1917 年谱的副歌，降 E 大调），同样的钢琴和鼓。第一版短号、单簧管、长号三件乐器吹同一条旋律；第二版短号吹旋律，单簧管在上面用八分音符绕着跑，长号在下面滑。速度和律动按 1917 年的两张唱片测的：每分钟约 164 拍，反拍几乎是直的（swing 55）。muser 示意，不是唱片的转写。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "三件乐器齐奏",
+      "note": "单簧管高八度、长号低八度，和短号吹同一条旋律。",
+      "audio": "sketches/unison.mp3",
+      "project": "sketches/unison.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "集体即兴",
+      "note": "短号的旋律一个音没改；单簧管在每小节的和弦里上下跑，短号拉长音的地方（第 4、9、11–12 小节）跑十六分音符；长号在每小节的根音上停住，第三拍滑到三音（slide），第 4、9、11 小节从低五度一路滑上来。",
+      "audio": "sketches/three.mp3",
+      "project": "sketches/three.muser.json"
+    }
+  ],
+  "extras_title": "原唱片和更多演示",
+  "extras_note": "前三段是 1917 年的原唱片片段，来自美国国会图书馆 <a href=\"https://www.loc.gov/collections/national-jukebox/\">National Jukebox</a>（按《音乐现代化法》1923 年以前出版的录音已进入公有领域）。后两段是 muser 示意，乐器都来自 <a href=\"https://github.com/claw-works/muser-yinse\">muser-yinse</a>（CC0）：单簧管 <code>blow/vsco/clarinet</code>、长号 <code>blow/vsco/trombone</code>、立式钢琴 <code>strike/meta/upright-piano</code>、打击乐 <code>kit/vsco/percussion</code>（大鼓、小军鼓、木鱼、牛铃）；短号暂时用带揉音的小号 <code>blow/vsco/trumpet-vib</code> 代替，muser 作者做的短号进库后换上。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "原唱片：学动物叫的那一段",
+      "note": "Original Dixieland Jass Band，1917 年 2 月 26 日，Victor 18255（母版 B-19331/1），77–87 秒：乐队一句，接两个停顿，一个高音一路往下滑，一个低音从 F 慢慢升到 A♭。本站只做了测量，没有人工核对是哪件乐器。",
+      "audio": "records/odjb-calls.mp3"
+    },
+    {
+      "label": "2",
+      "title": "原唱片：ODJB 的开头",
+      "note": "同一张唱片，前奏后的第一段。",
+      "audio": "records/odjb-open.mp3"
+    },
+    {
+      "label": "3",
+      "title": "原唱片：汉迪的乐队",
+      "note": "Handy's Orchestra，1917 年 9 月，Columbia（母版 77377/1），同一首的开头。人更多，比 ODJB 那张规矩。",
+      "audio": "records/handy-open.mp3"
+    },
+    {
+      "label": "4",
+      "title": "三声动物叫",
+      "note": "乐队在第一拍齐奏一下就停（stop-time），单簧管学公鸡（bend 一口气往上挑七个半音，yinse 的单簧管推得到）、短号学马（一边抖一边往下掉一个八度）、长号学牛（从 F 滑到 A♭ 再滑下来）。原创，不是照唱片抄的。",
+      "audio": "sketches/barnyard.mp3",
+      "project": "sketches/barnyard.muser.json"
+    },
+    {
+      "label": "5",
+      "title": "一支五人乐队",
+      "note": "短号、单簧管、长号、钢琴、鼓。第一遍集体即兴；第二遍在第 1、5、9 小节停住，依次学公鸡、马、牛；最后一个降 E 和弦。用 mix-report 量过：单簧管比短号低 2.9 LU，长号低 5.3 LU。",
+      "audio": "sketches/band.mp3",
+      "project": "sketches/band.muser.json"
+    }
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "照 1917 年副歌的和声写的慢蓝调，降 E 大调：立式钢琴轻轻弹谱上那种「低音—和弦」的左手，单簧管在中音区吹几个长音，带一点摇摆。约 7 分钟，视频里一直垫在底下。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install strike/meta/upright-piano blow/vsco/clarinet"
+  },
+  "muser_prompt": "请用 muser 写一段 12 小节的新奥尔良爵士，降 E 大调，4/4 拍，每分钟 164 拍，humanize 的 swing 设 55。\n\n前排三件乐器：yinse:blow/cloudbeer/cornet 吹旋律，yinse:blow/vsco/clarinet 在上面用八分音符绕着和弦跑，yinse:blow/vsco/trombone 在下面从一个和弦音滑到另一个（后一个音标 slide: true）；后面 yinse:strike/meta/upright-piano 一、三拍低音，二、四拍和弦。\n\n先写一版三件乐器齐奏同一条旋律，再写一版各走各的，导出两个 WAV，告诉我哪一版更像 1917 年的唱片。",
+  "credits": [
+    "唱片：Original Dixieland Jass Band《Livery Stable Blues》，Victor 18255，1917-02-26 录；Handy's Orchestra《Livery Stable Blues》，Columbia，1917-09 录。均为美国国会图书馆 <a href=\"https://www.loc.gov/item/jukebox-186254/\">National Jukebox</a> 的数字化，经 archive.org（公有领域）。",
+    "谱：Ray Lopez & Alcide Nuñez《Livery Stable Blues》，Roger Graham，Chicago，1917；Duke 大学 David M. Rubenstein 珍本与手稿图书馆藏，经 <a href=\"https://imslp.org/wiki/Special:ReverseLookup/758934\">IMSLP</a>（#758934，公有领域）。封面和主歌歌词丑化黑人，本站只放副歌。",
+    "官司：<a href=\"https://www.robertloerzel.com/2023/09/22/a-jazzy-trial-in-1917-chicago-who-wrote-those-blues/\">Robert Loerzel「A Jazzy Trial in 1917 Chicago: Who Wrote Those Blues?」</a>（2023，引 1917 年《Chicago Daily Tribune》《Chicago Daily News》等的庭审报道和国家档案馆的庭审文件）；<a href=\"https://kb.osu.edu/handle/1811/51781\">Katherine M. Maskell, Who Wrote Those \"Livery Stable Blues\"?</a>（俄亥俄州立大学，2012）；<a href=\"https://blogs.law.gwu.edu/mcir/case/hart-v-graham/\">GWU Music Copyright Infringement Resource「Hart v. Graham」</a>。均为本站转述。",
+    "乐队和唱片：<a href=\"https://en.wikipedia.org/wiki/Livery_Stable_Blues\">英文维基「Livery Stable Blues」</a>（动物叫的分配引 Yurochko 2001；销量引 Victor 生产记录卡）、<a href=\"https://en.wikipedia.org/wiki/Original_Dixieland_Jass_Band\">「Original Dixieland Jass Band」</a>；美国国会图书馆民俗中心 <a href=\"https://blogs.loc.gov/folklife/2017/02/birth-of-blues-and-jazz/\">「The Painful Birth of Blues and Jazz」</a>（2017）。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（录音室、饭店舞厅、法庭、新奥尔良的街、舞池）。视频里的场景插画同此；角色的 1917 年爵士乐队装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
+    "乐器：muser-yinse 的 VSCO 单簧管、长号、小号（揉音）和打击乐，Meta 立式钢琴（都是 CC0）。"
+  ]
+}

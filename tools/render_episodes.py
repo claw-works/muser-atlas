@@ -70,11 +70,13 @@ def render(record, volumes):
     def card(take, note_html=False):
         label, title = escape(take['label']), escape(take['title'])
         note = take['note'] if note_html else escape(take['note'])
-        audio, project = asset(take['audio']), asset(take['project'])
+        audio = asset(take['audio'])
+        # a card without a project is a clip of an original recording (02-04): only its MP3
+        links = (f'<a download href="{asset(take["project"])}">下载工程 ↓</a>' if take.get('project') else '') + f'<a download href="{audio}">MP3 ↓</a>'
         return f'''<article class="recording">
       <h3><i>{label}</i> {title}</h3><p>{note}</p>
       <audio controls preload="none" aria-label="试听 {label} · {title}" src="{audio}"></audio>
-      <div><a download href="{project}">下载工程 ↓</a><a download href="{audio}">MP3 ↓</a></div>
+      <div>{links}</div>
     </article>'''
 
     fields = {k: escape(str(v)) for k, v in data.items() if isinstance(v, (str, int, float))}
