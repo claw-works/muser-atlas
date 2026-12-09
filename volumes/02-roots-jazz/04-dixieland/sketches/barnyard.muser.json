@@ -6,7 +6,7 @@
   "numerator": 4,
   "denominator": 4
  },
- "master_gain_db": 7.4,
+ "master_gain_db": 7.5,
  "master_effects": [
   {
    "type": "reverb",
@@ -15,7 +15,7 @@
   },
   {
    "type": "limiter",
-   "ceiling_db": -8.4
+   "ceiling_db": -8.5
   }
  ],
  "tracks": [
@@ -80,8 +80,8 @@
   },
   {
    "name": "短号 cornet",
-   "instrument": "yinse:blow/vsco/trumpet-vib",
-   "gain_db": -3,
+   "instrument": "yinse:blow/cloudbeer/cornet",
+   "gain_db": -1,
    "pan": 0.05,
    "humanize": {
     "timing_ms": 8,
