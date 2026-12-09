@@ -5,7 +5,7 @@
   "genre": "探戈",
   "title": "漂洋过海的风箱",
   "subtitle": "探戈 Tango · 班多钮",
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "intro": "1840 年代，德国小城 Krefeld 的一家乐器店改出了一件带风箱的乐器，用老板的名字命名：班多钮。几十年后，它跟着移民和水手过了大西洋，在布宜诺斯艾利斯港口边的酒馆和舞厅里，成了探戈的声音。",
   "illustration": {
     "src": "milonga.webp",
@@ -70,5 +70,63 @@
     "插画：本站用 Qwen Image 2.1 生成的墨线示意图（乐器店、小教堂、远洋轮、La Boca、酒馆、工厂、舞厅），不是照片，也不是按史料复原的当年样子。视频里的场景插画同此；角色的探戈装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
     "乐器：muser-yinse 的 Meta 立式钢琴（CC0）、VSCO 长笛、小提琴、小提琴组、低音提琴拨弦（CC0）；muser 自带的班多钮。"
   ],
-  "video_note": "从德国小城 Krefeld 的乐器店讲起：Heinrich Band 改出的班多钮，同一个按钮拉开和压回去是两个音。它跟着移民和水手过了大西洋，到布宜诺斯艾利斯；1913 年印本上《El Choclo》的左手是哈巴涅拉节奏，卖报的孩子 Vicente Greco 组了「典型乐队」。用 muser 听同一段旋律配上两拍的哈巴涅拉和四拍的 marcato，最后一支典型乐队，蟹老师和虾小弟在舞池中间跳。视频按故事讲，出处在下面的文章里。6 分 22 秒。"
+  "video_note": "从德国小城 Krefeld 的乐器店讲起：Heinrich Band 改出的班多钮，同一个按钮拉开和压回去是两个音。它跟着移民和水手过了大西洋，到布宜诺斯艾利斯；1913 年印本上《El Choclo》的左手是哈巴涅拉节奏，卖报的孩子 Vicente Greco 组了「典型乐队」。用 muser 听同一段旋律配上两拍的哈巴涅拉和四拍的 marcato，最后一支典型乐队，蟹老师和虾小弟在舞池中间跳。视频按故事讲，出处在下面的文章里。6 分 22 秒。",
+  "duration": "6:22",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "探戈和一件带风箱的乐器"
+    ],
+    [
+      37,
+      "Krefeld 的乐器店"
+    ],
+    [
+      67,
+      "一个按钮，两个音"
+    ],
+    [
+      101,
+      "过大西洋"
+    ],
+    [
+      122,
+      "1913 年的谱"
+    ],
+    [
+      160,
+      "卖报的孩子"
+    ],
+    [
+      216,
+      "德国做，阿根廷用"
+    ],
+    [
+      242,
+      "节奏变了"
+    ],
+    [
+      298,
+      "典型乐队"
+    ],
+    [
+      370,
+      "片尾"
+    ]
+  ],
+  "bilibili_url": "https://www.bilibili.com/video/BV1dxCYz1Ejs",
+  "bgm": {
+    "title": "本集配乐",
+    "note": "A 小调的慢探戈，每分钟 96 拍，8 小节一轮：钢琴轻轻的 marcato、低音提琴拨弦、小提琴组的长音，隔一轮班多钮奏一句原创的慢句子。原创。约 6 分钟。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。",
+    "install": "muser yinse install bow/vsco/violins pluck/vsco/contrabass-pizz strike/meta/upright-piano",
+    "project": "music/bgm.muser.json"
+  }
 }
