@@ -1,0 +1,85 @@
+{
+  "volume": "卷一 · 世界古典与传统源流",
+  "number": 6,
+  "code": "01-06",
+  "genre": "京剧",
+  "title": "电影里听不见的锣鼓",
+  "subtitle": "京剧 Peking Opera · 锣鼓经",
+  "date": "2026-12-10",
+  "intro": "1905 年，北京一家照相馆的院子里，谭鑫培扮成老将军黄忠，在一块白布前面舞刀亮相。打锣鼓的师傅都来了，可那是无声电影，锣鼓一声也没录下来。我们从这部只剩一张剧照的电影讲起，讲京剧的锣鼓怎么用嘴念、怎么用 muser 按字敲出来。",
+  "illustration": {
+    "src": "stage.webp",
+    "alt": "墨线手绘：一座传统戏台，前面两根朱红柱子，雕花的屋檐，台后挂着绣花的幕，左右两个门，台上一张桌子两把椅子，中间空着一大片。本站用 AI 生成的示意插画。"
+  },
+  "video_note": "从 1905 年北京丰泰照相馆的前院讲起：照相馆学徒回忆，「一通锣鼓过后」谭鑫培扮的黄忠闪出来亮相，可电影没有声音。只剩一张剧照的《定军山》有三种说法；同一年孙菊仙的唱片有声音、没画面。再讲京剧乐队的文场和武场，锣鼓经里仓、才、台、答各是哪件乐器，用 muser 按字敲四击头和急急风，最后给这部无声电影配一遍锣鼓。视频按故事讲，出处在下面的文章里。6 分 16 秒。",
+  "listen_title": "演示：同一个动作，换一套锣鼓",
+  "listen_note": "两段都是 muser 0.9 内置的传统锣鼓点，直接写成锣鼓经（写在 clip 的 luogu 里），用 muser-yinse 的京剧锣鼓 kit/cloudbeer/jingju-luogu 敲出来。速度是本站定的，不是从唱片量的。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "四击头：亮相",
+      "note": "「0 答台 仓 - 仓 切台 仓 切 仓 0」：板鼓起，四下大锣，最后一下落在亮相上。每分钟 100 拍。",
+      "audio": "sketches/sijitou.mp3",
+      "project": "sketches/sijitou.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "急急风：急跑、开打",
+      "note": "「八 八嘟 仓切 仓切 ……」，一拍两下，大锣和铙钹一来一回。用项目的 rubato 越打越快：大锣的间隔从 0.28 秒缩到 0.17 秒，最后一下放慢、停住。",
+      "audio": "sketches/jijifeng.mp3",
+      "project": "sketches/jijifeng.muser.json"
+    }
+  ],
+  "extras_title": "更多演示与老唱片",
+  "extras_note": "1、2 两段原唱片来自 archive.org（CC0），开头是什么乐器只做了测量，没人逐声核对。3 到 5 是 muser 示例，锣鼓点是传统的，速度和怎么排是本站定的。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "原唱片：孙菊仙《忠臣不怕死》开头，1905 年",
+      "note": "Victor 再版片 C54719-B，开头 12 秒。先是一串很快的短击（每秒约 11.5 下，集中在 2 kHz 左右，像板鼓的滚奏），然后一声念白「昏王啊」，京胡拉起西皮散板。",
+      "audio": "records/sun1905-open.mp3"
+    },
+    {
+      "label": "2",
+      "title": "原唱片：孙菊仙《三娘教子》开头，1908 年",
+      "note": "Victor 48088-B，王云亭操琴，开头 6 秒。开唱二黄散板以前有六七下宽频的击打，每下拖半秒左右，是哪几件乐器没测出来。",
+      "audio": "records/sun1908-open.mp3"
+    },
+    {
+      "label": "3",
+      "title": "仓、才、台、答",
+      "note": "一字一声，每声后空一拍：大锣（带铙钹、小锣）、铙钹、小锣、板鼓。",
+      "audio": "sketches/zi.mp3",
+      "project": "sketches/zi.muser.json"
+    },
+    {
+      "label": "4",
+      "title": "一句锣鼓：大 台 | 仓 才 | 仓 才台 | 仓",
+      "note": "「才台」两个字分一拍。",
+      "audio": "sketches/ju.mp3",
+      "project": "sketches/ju.muser.json"
+    },
+    {
+      "label": "5",
+      "title": "给《定军山》配一遍锣鼓",
+      "note": "请缨用冲头，舞刀用急急风，交锋用乱锤，最后四击头亮相，约 22 秒。本站排的，不是 1905 年那天打的。",
+      "audio": "sketches/finale.mp3",
+      "project": "sketches/finale.muser.json"
+    }
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "两拍子（京剧唱腔的板式多是一板一眼），D 宫五声音阶：二胡唱一条带滑音的慢旋律（muser 还没有京胡，先用二胡代），琵琶在下面轻轻拨根音（代月琴）。本站写的，不是传统的过门。没有锣鼓，免得和示例抢。约 6 分钟，视频里一直垫在底下。这里只放工程：运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐，两件乐器都是 muser 自带的。",
+    "project": "music/bgm.muser.json"
+  },
+  "muser_prompt": "请用 muser 0.9 写一段京剧锣鼓。\n\n乐器用 yinse:kit/cloudbeer/jingju-luogu，轨道 gain_db 设 -8，instrument_params 里把大锣调低一点、拖长一点：{\"daluo\": {\"tune\": -3, \"decay\": 1.5}}。\n\nclip 里直接写锣鼓经：先一个上场 @冲头，接 @急急风*8（unit 0.5），最后 @四击头 亮相。先用 muser luogu 看每一段占几拍，再排 clip 的 start 和 length。用项目的 rubato 让急急风越打越快，最后一下慢下来。导出 WAV，告诉我急急风开头和结尾每两下大锣隔多少秒。",
+  "credits": [
+    "剧照：《定军山》，1905，谭鑫培饰黄忠；<a href=\"https://commons.wikimedia.org/wiki/File:Tan_Xinpei_Dingjunshan_1905.jpg\">Wikimedia Commons</a>（公有领域）。",
+    "唱片：孙菊仙《忠臣不怕死》，1905，<a href=\"https://archive.org/details/SunJuxianzhongchenbupasis1905VictorRecordC54719B10inch\">archive.org</a>（CC0）；孙菊仙《三娘教子》，1908，<a href=\"https://archive.org/details/SUNJUXIANSANNIANGJIAOZIZ1908Victor48088BG\">archive.org</a>（CC0）。唱片开头的乐器是本站从频谱测量推测的。",
+    "拍摄经过、学徒刘仲明的回忆、黄德泉的质疑：<a href=\"https://zh.wikipedia.org/wiki/定军山_(1905年电影)\">中文维基「定军山 (1905年电影)」</a>（引程季华主编《中国电影发展史》第 13–15 页，王越《中国电影的摇篮——北京丰泰照相馆拍摄电影访问追记》，黄德泉《南方周末》2005-05-12）；Education About Asia「Have You Seen This Man?」。均为本站转述。",
+    "京剧乐队、鼓师、上场的锣鼓点：<a href=\"https://en.wikipedia.org/wiki/Peking_opera\">英文维基「Peking opera」</a>（引 Hsu 1964、Guy 1990）；锣鼓经的字：<a href=\"https://zh.wikipedia.org/wiki/鑼鼓經\">中文维基「锣鼓经」</a>。本站转述。",
+    "锣鼓点：muser 0.9 内置的 42 个锣鼓点，照刘月的教学片《京剧打击乐·锣鼓经》（1988）；音色 muser-yinse 的京剧锣鼓 jingju-luogu（muser 自建，按振动模态建模，铙钹按一段录音重做）。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（照相馆的院子、戏园子、留声机、武场、戏台）。视频里的场景插画同此；角色的京剧武场装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
+    "声音：配乐的二胡、琵琶是 muser 自带的音色。"
+  ]
+}

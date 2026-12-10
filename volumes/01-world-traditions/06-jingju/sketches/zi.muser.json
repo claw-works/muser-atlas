@@ -1,0 +1,41 @@
+{
+ "name": "zi",
+ "description": "仓 才 台 答, one by one",
+ "tempo": 60,
+ "time_signature": {
+  "numerator": 2,
+  "denominator": 4
+ },
+ "master_gain_db": 9.0,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.1,
+   "decay_seconds": 1.2
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ],
+ "tracks": [
+  {
+   "name": "luogu",
+   "instrument": "yinse:kit/cloudbeer/jingju-luogu",
+   "gain_db": -8,
+   "instrument_params": {
+    "daluo": {
+     "tune": -3,
+     "decay": 1.5
+    }
+   },
+   "clips": [
+    {
+     "start": 0.0,
+     "length": 8.0,
+     "luogu": "仓 - 才 - 台 - 答 -"
+    }
+   ]
+  }
+ ]
+}

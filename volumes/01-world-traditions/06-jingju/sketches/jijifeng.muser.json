@@ -1,0 +1,62 @@
+{
+ "name": "jijifeng",
+ "description": "@急急风: getting faster, then a pose",
+ "tempo": 132,
+ "time_signature": {
+  "numerator": 2,
+  "denominator": 4
+ },
+ "master_gain_db": 4.3,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.1,
+   "decay_seconds": 1.2
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ],
+ "tracks": [
+  {
+   "name": "luogu",
+   "instrument": "yinse:kit/cloudbeer/jingju-luogu",
+   "gain_db": -8,
+   "instrument_params": {
+    "daluo": {
+     "tune": -3,
+     "decay": 1.5
+    }
+   },
+   "clips": [
+    {
+     "start": 0.0,
+     "length": 17.5,
+     "luogu": {
+      "text": "@急急风*6",
+      "unit": 0.5
+     }
+    }
+   ]
+  }
+ ],
+ "rubato": [
+  [
+   0,
+   0.75
+  ],
+  [
+   13.5,
+   1.35
+  ],
+  [
+   16.0,
+   1.0
+  ],
+  [
+   17.0,
+   0.6
+  ]
+ ]
+}
