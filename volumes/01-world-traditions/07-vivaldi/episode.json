@@ -1,0 +1,80 @@
+{
+  "volume": "卷一 · 世界古典与传统源流",
+  "number": 7,
+  "code": "01-07",
+  "genre": "巴洛克",
+  "title": "牧羊人睡着了，狗还在叫",
+  "subtitle": "巴洛克 Baroque · 标题音乐",
+  "date": "2026-12-10",
+  "intro": "维瓦尔第《四季》里的《春》，慢乐章写的是牧羊人在树下睡着了，忠实的狗在他身边。1725 年阿姆斯特丹印的分谱上，中提琴那一行写着「叫着的狗」，下面还有一句：要一直很响，很用力地拉。",
+  "illustration": {
+    "src": "meadow.webp",
+    "alt": "墨线手绘：春天开满野花的草地，一棵大树，树下放着牧羊人的拐杖和一顶草帽，远处两只山羊。本站用 AI 生成的示意插画。"
+  },
+  "video_note": "从一段狗叫的慢乐章讲起：1725 年阿姆斯特丹 Le Cène 印的《春》，每件乐器一本分谱，十四行诗一句一句印在音乐上面；鸟的歌只剩三把小提琴；慢乐章里独奏是睡着的牧羊人，两把小提琴是树叶的沙沙声，中提琴是一直很响的狗。再看红发神父维瓦尔第生前的两张画像，讲分谱上写着的「管风琴和大提琴」通奏低音，最后按 1725 年的分谱拉一遍《春》的开头。视频按故事讲，出处在下面的文章里。7 分 51 秒。",
+  "listen_title": "演示：去掉狗，加上狗",
+  "listen_note": "《春》第二乐章（Largo）第 1–9 小节，音符照 1725 年的分谱。两版的总增益一样，只差中提琴那一部分。速度（每分钟 50 拍）是本站定的。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "牧羊人和树叶",
+      "note": "独奏小提琴（谱上写着「睡着的牧羊人」）拉长旋律；第一、第二小提琴（「树叶和草木的沙沙声」）一直很弱地拉附点的颤动。",
+      "audio": "sketches/cane_a.mp3",
+      "project": "sketches/cane_a.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "加上狗",
+      "note": "中提琴（「叫着的狗」）每小节两下：第一拍后半拍一下，第二拍一下，「要一直很响，很用力地拉」。这一版里狗比独奏响约 4 LU。",
+      "audio": "sketches/cane_b.mp3",
+      "project": "sketches/cane_b.muser.json"
+    }
+  ],
+  "extras_title": "更多演示",
+  "extras_note": "音符据 Mutopia Project 对 1725 年初版的转录（CC BY-SA 3.0），用到的几段逐段对照了法国国家图书馆藏的扫描；这几个工程也按 CC BY-SA 3.0 发布。谱上的颤音（t.）写成和上方邻音交替。乐器都来自 muser-yinse 的 VSCO 2 CE。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "鸟的歌",
+      "note": "第一乐章开头的合奏之后，中提琴和低音停下来，只剩独奏和第一、第二小提琴，谱上写着「Il Canto de gl' Vcelli」。每分钟 104 拍。",
+      "audio": "sketches/uccelli.mp3",
+      "project": "sketches/uccelli.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "第一乐章开头，没有通奏低音",
+      "note": "第 1–7 小节，只有两把小提琴和中提琴。",
+      "audio": "sketches/cont_a.mp3",
+      "project": "sketches/cont_a.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "第一乐章开头，加上通奏低音",
+      "note": "同样的 7 小节，加上低音分谱写的「管风琴和大提琴」：大提琴拉印出来的低音；管风琴的和弦是本站按上面几个声部的和声配的，没有逐个照谱上的数字。",
+      "audio": "sketches/cont_b.mp3",
+      "project": "sketches/cont_b.muser.json"
+    },
+    {
+      "label": "4",
+      "title": "《春》第一乐章开头",
+      "note": "合奏的开头和第一段鸟的歌，独奏、两把小提琴、中提琴、大提琴、管风琴一起，约 49 秒。",
+      "audio": "sketches/primavera.mp3",
+      "project": "sketches/primavera.muser.json"
+    }
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "E 大调，像一首慢的西西里舞曲：意大利式羽管键琴弹低音和分解和弦，一支带揉音的中音竖笛在上面唱长音。本站写的，不是维瓦尔第的旋律。约 7 分 30 秒，视频里一直垫在底下。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install pluck/vcsl/italian-harpsichord blow/vcsl/alto-recorder-vib"
+  },
+  "muser_prompt": "请用 muser 写一段巴洛克弦乐：3/4 拍，升 c 小调，每分钟 50 拍，9 小节。\n\n三轨：yinse:bow/vsco/violin 拉一条慢的长旋律；yinse:bow/vsco/violins 一直很弱地拉附点三十二分音符的颤动（同一个音和上方邻音来回）；yinse:bow/vsco/violas-spiccato 每小节在第一拍后半拍和第二拍各拉一下，很响。\n\n先导出不带中提琴的一版，再导出带中提琴的一版，两版用同一个 master_gain_db。告诉我哪一版更像一只在叫的狗。",
+  "credits": [
+    "谱：维瓦尔第《Il cimento dell'armonia e dell'inventione》作品 8 第 1 首「La Primavera」，Michel-Charles Le Cène，阿姆斯特丹，[1725]，版号 520；法国国家图书馆藏的五份分谱，经 <a href=\"https://imslp.org/wiki/Violin_Concerto_in_E_major,_RV_269_(Vivaldi,_Antonio)\">IMSLP</a>（#310699–310703，公有领域）。分谱上的字是本站照扫描读的。",
+    "音符：<a href=\"https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=301\">Mutopia Project「La Primavera」</a>（据 1725 年初版的影印，CC BY-SA 3.0），本站逐段对照扫描；本站的示例工程同样按 CC BY-SA 3.0 发布。",
+    "画像：Pier Leone Ghezzi 的漫画，罗马，1723（梵蒂冈图书馆藏）；François Morellon de La Cave 的版画，1725，作品 8 初版的卷首；都经 <a href=\"https://commons.wikimedia.org/wiki/File:Pier_Leone_Ghezzi_-_Caricature_of_Vivaldi_with_text.jpg\">Wikimedia Commons</a>（公有领域）。",
+    "故事：<a href=\"https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)\">英文维基「The Four Seasons (Vivaldi)」</a>（引 Everett 1996），<a href=\"https://en.wikipedia.org/wiki/Antonio_Vivaldi\">「Antonio Vivaldi」</a>（引 Pincherle 1957、Talbot），<a href=\"https://en.wikipedia.org/wiki/Ospedale_della_Piet%C3%A0\">「Ospedale della Pietà」</a>（引 Heller 1997）。均为本站转述。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（草地、印刷坊、孤女院的音乐厅、威尼斯的运河、音乐室）。视频里的场景插画同此；角色的 1720 年代威尼斯装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
+    "声音：弦乐和管风琴来自 muser-yinse 的 VSCO 2 CE，配乐的羽管键琴和竖笛来自 VCSL（都是 CC0）。"
+  ]
+}
