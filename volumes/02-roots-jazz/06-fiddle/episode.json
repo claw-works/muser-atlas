@@ -1,0 +1,86 @@
+{
+  "volume": "卷二 · 根源与爵士",
+  "number": 6,
+  "code": "02-06",
+  "genre": "老时代乡村音乐",
+  "title": "你会拉第二段吗",
+  "subtitle": "老时代乡村音乐 Old-Time · 小提琴曲",
+  "date": "2026-12-12",
+  "intro": "1863 年的一本小歌本里，阿肯色山里的老人只会拉一首小提琴舞曲的第一段，一遍又一遍。1922 年，两个小提琴手穿着牛仔装去敲纽约 Victor 公司的门，录下了这首《Arkansaw Traveler》。",
+  "illustration": {
+    "src": "cabin.webp",
+    "alt": "墨线手绘：雨夜里一间漏雨的小木屋，门口一条红色长凳，一盏亮着的马灯，前面一道木栅栏。本站用 AI 生成的示意插画。"
+  },
+  "video_note": "从 1863 年歌本里的《阿肯色旅人》讲起：老人只会拉第一段，过路人拉出第二段，就被请进了屋。用 muser 照 1851 年的谱拉第一段、第二段；看老式小提琴舞曲的 AABB；听 1922 年 Gilliland 和 Robertson 在 Victor 录的这首，和 Robertson 一个人拉的《Sallie Gooden》；试同一句的四种拉法和空弦；最后两把小提琴把两段都拉完。视频按故事讲，出处在下面的文章里。7 分 25 秒。",
+  "listen_title": "演示：只会第一段，接上第二段",
+  "listen_note": "音照 W. Iucho 1851 年的《Arkansas traveller》钢琴谱（D 大调，2/4 拍，每段 8 小节）；速度每分钟 115 拍（四分音符），十六分音符几乎平均（反拍落在 0.54），按 1922 年 Victor 那张录音量的。谱上把十六分音符印成附点的一长一短，录音里拉得差不多平均，本站按录音。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "老人：第一段，一遍又一遍",
+      "note": "第一段拉两遍，一把小提琴。故事里老人就这样一直拉下去。",
+      "audio": "sketches/a-only.mp3",
+      "project": "sketches/a-only.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "过路人：接上第二段",
+      "note": "第一段之后接第二段。第二段从高处的 A 开始往下走，一下子亮起来。",
+      "audio": "sketches/ab.mp3",
+      "project": "sketches/ab.muser.json"
+    }
+  ],
+  "extras_title": "更多演示与老录音",
+  "extras_note": "1–2 是 1922 年的原录音（Victor 18956，archive.org，美国公有领域）；3–5 是 muser 示例，旋律照 1851 年的谱，变奏、空弦和班卓琴是本站写的。小提琴是 muser-yinse 的 VSCO 2 CE 独奏小提琴（去掉了揉弦、加重了弓噪），班卓琴是 itsclipping 的 guitar banjo，都是 CC0。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "原录音：《Arkansaw Traveler》，1922 年 6 月 30 日",
+      "note": "Henry C. Gilliland 与 Eck Robertson 两把小提琴，从 11 秒起的 14.5 秒。第二段从这一段的 6.8 秒（原录音 17.8 秒）开始：本站按每小节的音高中位数量的，整首按 第一段、第一段、第二段、第二段 一轮 33.4 秒。",
+      "audio": "records/rec-at.mp3"
+    },
+    {
+      "label": "2",
+      "title": "原录音：《Sallie Gooden》，1922 年 7 月 1 日",
+      "note": "Eck Robertson 独奏，开头 15 秒。据 The Traditional Tune Archive，这一版至少有十三段各不相同的拉法，用的是 A E A E 的交叉定弦。",
+      "audio": "records/rec-sg.mp3"
+    },
+    {
+      "label": "3",
+      "title": "同一句，四种拉法",
+      "note": "第一段的前 4 小节拉四遍：照谱；加滑音和小花样；带上旁边的空弦（双音）；长音改成一拍拉三下的弓法。本站写的示意，不是 Robertson 的变奏。",
+      "audio": "sketches/variations.mp3",
+      "project": "sketches/variations.muser.json"
+    },
+    {
+      "label": "4",
+      "title": "只有旋律，带上空弦",
+      "note": "第一段 8 小节拉两遍：第一遍只有旋律；第二遍旋律高于 A4 时，A 弦一起响，低的时候 D 弦一起响。空弦那一轨比旋律轻约 3 LU。",
+      "audio": "sketches/drone.mp3",
+      "project": "sketches/drone.muser.json"
+    },
+    {
+      "label": "5",
+      "title": "两把小提琴，把两段都拉完",
+      "note": "第一段两遍、第二段两遍（AABB），两把小提琴一起拉旋律，第二把轻约 3 LU；班卓琴拉「低音—和弦」，和弦按 1851 年谱的左手简化，比旋律轻约 5.6 LU。约 34 秒。",
+      "audio": "sketches/porch.mp3",
+      "project": "sketches/porch.muser.json"
+    }
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "一首慢的老式乡村华尔兹，C 大调，3/4 拍：钢弦吉他轻轻弹「低音—和弦—和弦」，一支 C 调口琴隔一遍吹几个长音。本站写的。约 7 分钟，视频里一直垫在底下。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install pluck/meta/steel-guitar blow/vcsl/harmonica"
+  },
+  "muser_prompt": "请用 muser 写一首两段的老式小提琴舞曲，D 大调，2/4 拍，每段 8 小节，按 第一段、第一段、第二段、第二段 排，每分钟 115 拍（四分音符）。十六分音符几乎平均：可以把 tempo 设成 230、按八分音符记拍，humanize 的 swing 设 54。\n\n乐器用 yinse:bow/vsco/violin，instrument_params 里 vibrato_depth 设 2、breath 设 2、attack 设 0.55。\n\n再加一轨同样的小提琴：旋律高于 A4 的地方一直拉着 A4 空弦，低的地方拉 D4 空弦，比旋律轻 4 个响度单位。用 muser mix-report 量一下两轨的平衡。",
+  "credits": [
+    "录音：Henry C. Gilliland 与 A. C. (Eck) Robertson《Arkansaw Traveler》（纽约，1922-06-30）、Robertson《Sallie Gooden》（1922-07-01），Victor 18956，经 <a href=\"https://archive.org/details/ACEckRobertsonSallieGoodenVictor18956\">archive.org</a>。1922 年的录音在美国已进入公有领域。",
+    "歌本：《The Arkansas Traveller's Song-Book》，Dick & Fitzgerald，纽约，1863，开头是 Mose Case 的《The Arkansas Traveller》，经 <a href=\"https://archive.org/details/arkansastravelle00newy\">archive.org</a>（公有领域）。页面上的对话是本站翻译的。",
+    "谱：W. Iucho《Arkansas traveller》，钢琴，1851，美国国会图书馆音乐部，经 <a href=\"https://archive.org/details/loc-american-sheet-mus-2023803842-arkansas-traveller\">archive.org</a>（公有领域）。示例的旋律从这份谱上读出（第 2、3 页的 Allegretto 两段，不含后面的变奏）。",
+    "图：Currier & Ives 石版画《Arkansas Traveller: scene in the back woods of Arkansas》《The Turn of the Tune: Traveller playing the “Arkansas Traveller”》（纽约，1870，美国国会图书馆）；Eck Robertson 照片（约 1922）；Victor 1923 年 4 月的新片广告。均经 <a href=\"https://commons.wikimedia.org/wiki/File:EckRobertson.jpg\">Wikimedia Commons</a>（公有领域）。",
+    "故事：Wayne Erbsen 为美国国会图书馆国家录音名录写的介绍 <a href=\"https://www.loc.gov/static/programs/national-recording-preservation-board/documents/ArkansawTraveler.pdf\">“Arkansaw Traveler” and “Sallie Gooden”——Eck Robertson (1922)</a>；<a href=\"https://tunearch.org/wiki/Annotation:Sally_Goodin\">The Traditional Tune Archive「Sally Goodin」</a>；<a href=\"https://en.wikipedia.org/wiki/Eck_Robertson\">英文维基「Eck Robertson」</a>「The Arkansas Traveler (song)」。均为本站转述。速度、反拍和第二段的位置是本站量的。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（小木屋、旧歌本、录音室、小镇比赛台、门廊）。视频里的场景插画同此；角色的 1922 年小提琴手装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
+    "声音：独奏小提琴来自 muser-yinse 的 VSCO 2 CE，六弦班卓琴（guitar banjo）来自 itsclipping，钢弦吉他来自 Meta Open Sound，口琴来自 VCSL（都是 CC0）。"
+  ]
+}

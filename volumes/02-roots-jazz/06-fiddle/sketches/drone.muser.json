@@ -1,0 +1,813 @@
+{
+ "name": "drone",
+ "description": "Bars 1-8 of the A part alone, then with the open D and A strings under it",
+ "tempo": 230,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": 3.7,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 1.0
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -4.7
+  }
+ ],
+ "tracks": [
+  {
+   "name": "小提琴 fiddle",
+   "instrument": "yinse:bow/vsco/violin",
+   "gain_db": 0.0,
+   "pan": 0.0,
+   "humanize": {
+    "timing_ms": 7,
+    "velocity": 0.05,
+    "swing": 54
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 67.92,
+     "notes": [
+      {
+       "pitch": 74,
+       "start": 0,
+       "length": 0.46,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 76,
+       "start": 0.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 78,
+       "start": 1,
+       "length": 0.46,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 1.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 71,
+       "start": 2,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 3,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 4,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 5,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 71,
+       "start": 6,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 7,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 8,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 9,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 76,
+       "start": 10,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 76,
+       "start": 11,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 78,
+       "start": 12,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 78,
+       "start": 13,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 76,
+       "start": 14,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 16,
+       "length": 0.46,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 76,
+       "start": 16.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 78,
+       "start": 17,
+       "length": 0.46,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 17.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 71,
+       "start": 18,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 19,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 20,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 21,
+       "length": 0.46,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 21.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 71,
+       "start": 22,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 23,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 86,
+       "start": 24,
+       "length": 0.46,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 85,
+       "start": 24.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 86,
+       "start": 25,
+       "length": 0.46,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 81,
+       "start": 25.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 83,
+       "start": 26,
+       "length": 0.46,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 86,
+       "start": 26.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 83,
+       "start": 27,
+       "length": 0.46,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 79,
+       "start": 27.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 78,
+       "start": 28,
+       "length": 0.46,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 28.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 76,
+       "start": 29,
+       "length": 0.46,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 73,
+       "start": 29.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 74,
+       "start": 30,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 36,
+       "length": 0.46,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 76,
+       "start": 36.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 78,
+       "start": 37,
+       "length": 0.46,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 37.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 71,
+       "start": 38,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 39,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 40,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 41,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 71,
+       "start": 42,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 43,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 44,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 45,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 76,
+       "start": 46,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 76,
+       "start": 47,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 78,
+       "start": 48,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 78,
+       "start": 49,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 76,
+       "start": 50,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 52,
+       "length": 0.46,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 76,
+       "start": 52.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 78,
+       "start": 53,
+       "length": 0.46,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 53.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 71,
+       "start": 54,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 55,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 56,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 57,
+       "length": 0.46,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 57.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 71,
+       "start": 58,
+       "length": 0.92,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 59,
+       "length": 0.92,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 86,
+       "start": 60,
+       "length": 0.46,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 85,
+       "start": 60.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 86,
+       "start": 61,
+       "length": 0.46,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 81,
+       "start": 61.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 83,
+       "start": 62,
+       "length": 0.46,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 86,
+       "start": 62.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 83,
+       "start": 63,
+       "length": 0.46,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 79,
+       "start": 63.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 78,
+       "start": 64,
+       "length": 0.46,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 64.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 76,
+       "start": 65,
+       "length": 0.46,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 73,
+       "start": 65.5,
+       "length": 0.46,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 74,
+       "start": 66,
+       "length": 0.92,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "vibrato_depth": 2.0,
+    "attack": 0.55,
+    "breath": 2.2,
+    "release": 0.6,
+    "solo": 1.0
+   }
+  },
+  {
+   "name": "空弦 open string",
+   "instrument": "yinse:bow/vsco/violin",
+   "gain_db": 1.5,
+   "pan": 0.05,
+   "humanize": {
+    "timing_ms": 7,
+    "velocity": 0.05,
+    "swing": 54
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 67.948,
+     "notes": [
+      {
+       "pitch": 69,
+       "start": 36,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 36.5,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 37,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 37.5,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 38,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 39,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 62,
+       "start": 40,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 62,
+       "start": 41,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 42,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 43,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 44,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 45,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 46,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 47,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 48,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 49,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 50,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 52,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 52.5,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 53,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 53.5,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 54,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 55,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 62,
+       "start": 56,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 62,
+       "start": 57,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 62,
+       "start": 57.5,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 58,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 59,
+       "length": 0.9476,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 60,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 60.5,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 61,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 61.5,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 62,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 62.5,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 63,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 63.5,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 64,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 64.5,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 65,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 65.5,
+       "length": 0.4738,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 66,
+       "length": 0.9476,
+       "velocity": 0.5
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "vibrato_depth": 2.0,
+    "attack": 0.55,
+    "breath": 2.2,
+    "release": 0.6,
+    "solo": 0.0
+   }
+  }
+ ]
+}
