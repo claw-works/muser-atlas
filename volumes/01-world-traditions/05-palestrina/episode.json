@@ -5,7 +5,7 @@
   "genre": "文艺复兴复调",
   "title": "听不清词的弥撒",
   "subtitle": "文艺复兴复调 Renaissance Polyphony · 模仿与和声",
-  "date": "2026-12-08",
+  "date": "2026-12-11",
   "intro": "十六世纪的教堂里，几个声部错开着唱同一句拉丁文，词全叠在一起。后来流传一个故事：一首《教皇马切鲁斯弥撒》救下了复调。我们翻开 1567 年罗马印的原书，看看这个故事有几分是真的。",
   "illustration": {
     "src": "book.webp",
@@ -69,5 +69,53 @@
     "马切鲁斯二世和受难日的召见：<a href=\"https://en.wikipedia.org/wiki/Pope_Marcellus_II\">英文维基「Pope Marcellus II」</a>，<a href=\"https://blog.carus-verlag.com/en/music-stories/the-missa-papae-marcelli-and-its-context/\">Carus-Verlag「The Missa Papae Marcelli and its context」</a>，《Historical Dictionary of Sacred Music》「Missa Papae Marcelli」条。帕莱斯特里纳的生平：<a href=\"https://en.wikipedia.org/wiki/Giovanni_Pierluigi_da_Palestrina\">英文维基</a>。均为本站转述。",
     "插画：本站用 Qwen Image 2.1 生成的墨线示意图（礼拜堂的唱诗班席、特伦托大教堂、1555 年的罗马街景、教堂中殿）。视频里的场景插画同此；角色的唱诗班装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
     "声音：人声是 muser 自带的 yinse.voice；配乐的管风琴、脚键盘和长笛来自 muser-yinse 的 VSCO 2 CE（CC0）。"
-  ]
+  ],
+  "duration": "8:06",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "六个声部，一个字也听不清"
+    ],
+    [
+      75,
+      "1567 年印的书"
+    ],
+    [
+      114,
+      "特伦托会议"
+    ],
+    [
+      150,
+      "当了三个星期的教皇"
+    ],
+    [
+      189,
+      "两种写法：模仿与和声式"
+    ],
+    [
+      261,
+      "照谱唱《教皇马切鲁斯弥撒》"
+    ],
+    [
+      368,
+      "「救了复调」的传说"
+    ],
+    [
+      410,
+      "一段阿们"
+    ],
+    [
+      474,
+      "片尾"
+    ]
+  ],
+  "bilibili_url": "https://www.bilibili.com/video/BV1ppCtzVEhr"
 }
