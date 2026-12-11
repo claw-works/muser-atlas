@@ -6,7 +6,7 @@
   "numerator": 3,
   "denominator": 4
  },
- "master_gain_db": 5.0,
+ "master_gain_db": 5.7,
  "master_effects": [
   {
    "type": "reverb",
@@ -15,7 +15,7 @@
   },
   {
    "type": "limiter",
-   "ceiling_db": -6.0
+   "ceiling_db": -6.7
   }
  ],
  "tracks": [
@@ -1507,7 +1507,7 @@
   {
    "name": "violas-dog",
    "instrument": "yinse:bow/vsco/violas-spiccato",
-   "gain_db": -3,
+   "gain_db": -6,
    "pan": 0.35,
    "humanize": {
     "timing_ms": 6,
