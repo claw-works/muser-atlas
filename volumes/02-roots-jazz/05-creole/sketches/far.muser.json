@@ -1315,7 +1315,7 @@
   },
   {
    "name": "班卓琴 banjo",
-   "instrument": "yinse:pluck/meta/steel-guitar",
+   "instrument": "yinse:pluck/itsclipping/guitar-banjo",
    "gain_db": -14,
    "pan": 0.25,
    "humanize": {

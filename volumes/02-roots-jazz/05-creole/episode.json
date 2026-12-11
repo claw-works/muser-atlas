@@ -13,7 +13,7 @@
   },
   "video_note": "从 1923 年 King Oliver's Creole Jazz Band 的一张唱片讲起：声学录音没有麦克风，离喇叭的远近就是音量，吹得太响的阿姆斯特朗被安排到墙角。用 muser 试两把号站在一起、站到墙角；看 Oliver 和年轻的阿姆斯特朗的照片；听小号开放、塞上弱音器、一捂一开；对照两张 1923 年的唱片上 Oliver 吹了两遍的同一段独奏；最后一支七人乐队按唱片的速度和摇摆奏一遍。视频按故事讲，出处在下面的文章里。7 分 02 秒。",
   "listen_title": "演示：两把号站在一起，第二把号站到墙角",
-  "listen_note": "旋律照 1926 年谱的 12 小节（降 B 大调），第二把号的和声是本站配的；速度每分钟 186 拍、摇摆 58，按 1923 年 Okeh 那张唱片量的。两版用同一个总增益，只差第二把号。音色用的是小号（当年是短号），班卓琴暂用钢弦吉他代替。",
+  "listen_note": "旋律照 1926 年谱的 12 小节（降 B 大调），第二把号的和声是本站配的；速度每分钟 186 拍、摇摆 58，按 1923 年 Okeh 那张唱片量的。两版用同一个总增益，只差第二把号。音色用的是小号（当年是短号）。",
   "takes": [
     {
       "label": "A",
@@ -31,7 +31,7 @@
     }
   ],
   "extras_title": "更多演示与老唱片",
-  "extras_note": "1–3 是 1923 年的原唱片（archive.org，CC0）；4–7 是 muser 示例，旋律照 1926 年的谱，编配是本站写的。乐器都来自 muser-yinse（VSCO 2 CE、Meta Open Sound，CC0）。",
+  "extras_note": "1–3 是 1923 年的原唱片（archive.org，CC0）；4–7 是 muser 示例，旋律照 1926 年的谱，编配是本站写的。乐器都来自 muser-yinse（VSCO 2 CE、Meta Open Sound，班卓琴是 itsclipping 的 guitar banjo，都是 CC0）。",
   "extras": [
     {
       "label": "1",
@@ -75,7 +75,7 @@
     {
       "label": "7",
       "title": "一支七人乐队",
-      "note": "两把小号、单簧管、长号、钢琴、班卓琴（暂用钢弦吉他）、鼓。第一遍合奏，第二把号比第一把轻约 5.8 LU；第二遍第一把号换上弱音器；最后照谱上的前奏收尾。约 34 秒。",
+      "note": "两把小号、单簧管、长号、钢琴、班卓琴（muser-yinse 的六弦班卓琴）、鼓。第一遍合奏，第二把号比第一把轻约 5.8 LU；第二遍第一把号换上弱音器；最后照谱上的前奏收尾。约 34 秒。",
       "audio": "sketches/band.mp3",
       "project": "sketches/band.muser.json"
     }
@@ -93,6 +93,6 @@
     "照片：King Oliver 约 1915 年的肖像、Fate Marable 的乐队在 S.S. Sidney 号上（1918–1919），经 <a href=\"https://commons.wikimedia.org/wiki/File:King_Oliver_(1915_portrait).jpg\">Wikimedia Commons</a>（公有领域）；乐队合影是 1926 年谱的封面（Daguerre，芝加哥）。",
     "故事：<a href=\"https://en.wikipedia.org/wiki/Louis_Armstrong\">英文维基「Louis Armstrong」</a>（引 Laurence Bergreen, Louis Armstrong: An Extravagant Life, 1997, pp. 213–218），<a href=\"https://en.wikipedia.org/wiki/King_Oliver\">「King Oliver」</a>，<a href=\"https://en.wikipedia.org/wiki/Dippermouth_Blues\">「Dippermouth Blues」</a>（引 Thomas Brothers 2014），「Lil Hardin Armstrong」。均为本站转述。速度、摇摆和两段独奏的比对是本站量的。",
     "插画：本站用 Qwen Image 2.1 生成的墨线示意图（火车车厢、录音室、弱音器、两张唱片、舞厅）。视频里的场景插画同此；角色的 1923 年乐队装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
-    "声音：小号（开放、直筒弱音器、harmon 弱音器）、单簧管、长号、打击乐来自 muser-yinse 的 VSCO 2 CE，立式钢琴和钢弦吉他来自 Meta Open Sound（都是 CC0）。"
+    "声音：小号（开放、直筒弱音器、harmon 弱音器）、单簧管、长号、打击乐来自 muser-yinse 的 VSCO 2 CE，立式钢琴来自 Meta Open Sound，六弦班卓琴（guitar banjo）来自 itsclipping 的 ganjo（都是 CC0）。"
   ]
 }
