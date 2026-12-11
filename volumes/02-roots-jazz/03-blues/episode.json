@@ -5,7 +5,7 @@
   "genre": "蓝调",
   "title": "火车站里那把压在弦上的刀",
   "subtitle": "蓝调 Blues · 蓝调音",
-  "date": "2026-12-08",
+  "date": "2026-12-11",
   "intro": "1903 年前后，乐队领班 W. C. Handy 在密西西比的一个小火车站等车，被身边的吉他声弄醒：一个衣衫褴褛的人用一把刀压在弦上滑着弹，一句歌词唱三遍。九年后，他把三角洲听来的这种音乐印成了谱：《The Memphis Blues》。",
   "illustration": {
     "src": "station.webp",
@@ -64,5 +64,71 @@
     "速度参考：Victor Military Band《The Memphis Blues》，Victor，1914；美国国会图书馆 <a href=\"https://www.loc.gov/item/jukebox-275361/\">National Jukebox</a>（公有领域）。不是 Handy 自己的乐队：他的乐队 1917 年录音时没有录这首。",
     "插画：本站用 Qwen Image 2.1 生成的墨线示意图（火车站、铁路交叉口、小镇、舞会、出版社、音乐亭）。视频里的场景插画同此；角色的 1903 年装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
     "乐器：muser-yinse 的 Meta 钢弦吉他和立式钢琴，VSCO 小号（揉音）、单簧管、长号、大号，VSCO 交响打击乐，Karoryfer 低音提琴（都是 CC0）。"
-  ]
+  ],
+  "duration": "6:60",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "火车站里那把刀"
+    ],
+    [
+      37,
+      "用 muser 学刀滑弦"
+    ],
+    [
+      70,
+      "他唱的那一句"
+    ],
+    [
+      81,
+      "想当第二个 Sousa 的领班"
+    ],
+    [
+      111,
+      "克利夫兰的舞会"
+    ],
+    [
+      157,
+      "蓝调音"
+    ],
+    [
+      212,
+      "1912 年的谱"
+    ],
+    [
+      229,
+      "照谱弹四小节"
+    ],
+    [
+      260,
+      "不是发明的人"
+    ],
+    [
+      283,
+      "12 小节"
+    ],
+    [
+      342,
+      "一支铜管乐队奏《The Memphis Blues》"
+    ],
+    [
+      408,
+      "片尾"
+    ]
+  ],
+  "bilibili_url": "https://www.bilibili.com/video/BV1uqCHzzERy",
+  "bgm": {
+    "title": "本集配乐",
+    "note": "A 调的慢乡村蓝调，每分钟 66 拍，12 小节一轮：钢弦吉他拇指一拍一个低音、二四拍轻轻的和弦，隔一轮弹一句原创的滑音慢句子，第三轮起低音提琴拨弦。原创。约 7 分钟。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。",
+    "install": "muser yinse install pluck/karoryfer/meatbass-pizz pluck/meta/steel-guitar",
+    "project": "music/bgm.muser.json"
+  }
 }
