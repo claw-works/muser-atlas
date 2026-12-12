@@ -6,7 +6,7 @@
   "numerator": 4,
   "denominator": 4
  },
- "master_gain_db": 1.2,
+ "master_gain_db": 1.4,
  "master_effects": [
   {
    "type": "reverb",
@@ -15,7 +15,7 @@
   },
   {
    "type": "limiter",
-   "ceiling_db": -2.2
+   "ceiling_db": -2.4
   }
  ],
  "tracks": [
@@ -1235,8 +1235,7 @@
     "vibrato_depth": 2.0,
     "attack": 0.55,
     "breath": 2.2,
-    "release": 0.6,
-    "solo": 1.0
+    "release": 0.6
    }
   },
   {
@@ -2455,8 +2454,7 @@
     "vibrato_depth": 2.0,
     "attack": 0.55,
     "breath": 2.2,
-    "release": 0.6,
-    "solo": 1.0
+    "release": 0.6
    }
   },
   {
