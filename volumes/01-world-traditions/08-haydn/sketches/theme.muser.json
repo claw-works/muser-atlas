@@ -1,0 +1,1283 @@
+{
+ "name": "theme",
+ "description": "Bars 1-16 of the Andante as written: piano, pianissimo, then the fortissimo chord",
+ "tempo": 120,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": 3.0,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.2,
+   "decay_seconds": 1.6
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -4.0
+  }
+ ],
+ "tracks": [
+  {
+   "name": "小提琴 violins",
+   "instrument": "yinse:bow/vsco/violins",
+   "gain_db": 0.0,
+   "pan": -0.3,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.6,
+     "notes": [
+      {
+       "pitch": 72,
+       "start": 0,
+       "length": 0.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 72,
+       "start": 1,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 76,
+       "start": 2,
+       "length": 0.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 76,
+       "start": 3,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 79,
+       "start": 4,
+       "length": 0.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 79,
+       "start": 5,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 76,
+       "start": 6,
+       "length": 1.7,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 77,
+       "start": 8,
+       "length": 0.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 77,
+       "start": 9,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 74,
+       "start": 10,
+       "length": 0.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 74,
+       "start": 11,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 71,
+       "start": 12,
+       "length": 0.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 71,
+       "start": 13,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 67,
+       "start": 14,
+       "length": 1.7,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 72,
+       "start": 16,
+       "length": 0.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 72,
+       "start": 17,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 76,
+       "start": 18,
+       "length": 0.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 76,
+       "start": 19,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 79,
+       "start": 20,
+       "length": 0.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 79,
+       "start": 21,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 76,
+       "start": 22,
+       "length": 1.7,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 84,
+       "start": 24,
+       "length": 0.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 84,
+       "start": 25,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 78,
+       "start": 26,
+       "length": 0.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 78,
+       "start": 27,
+       "length": 0.5,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 79,
+       "start": 28,
+       "length": 1.7,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 67,
+       "start": 30,
+       "length": 0.5,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 72,
+       "start": 0,
+       "length": 0.5,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 72,
+       "start": 1,
+       "length": 0.5,
+       "velocity": 0.41000000000000003
+      },
+      {
+       "pitch": 76,
+       "start": 2,
+       "length": 0.5,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 76,
+       "start": 3,
+       "length": 0.5,
+       "velocity": 0.41000000000000003
+      },
+      {
+       "pitch": 79,
+       "start": 4,
+       "length": 0.5,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 79,
+       "start": 5,
+       "length": 0.5,
+       "velocity": 0.41000000000000003
+      },
+      {
+       "pitch": 76,
+       "start": 6,
+       "length": 1.7,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 77,
+       "start": 8,
+       "length": 0.5,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 77,
+       "start": 9,
+       "length": 0.5,
+       "velocity": 0.41000000000000003
+      },
+      {
+       "pitch": 74,
+       "start": 10,
+       "length": 0.5,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 74,
+       "start": 11,
+       "length": 0.5,
+       "velocity": 0.41000000000000003
+      },
+      {
+       "pitch": 71,
+       "start": 12,
+       "length": 0.5,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 71,
+       "start": 13,
+       "length": 0.5,
+       "velocity": 0.41000000000000003
+      },
+      {
+       "pitch": 67,
+       "start": 14,
+       "length": 1.7,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 72,
+       "start": 16,
+       "length": 0.5,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 72,
+       "start": 17,
+       "length": 0.5,
+       "velocity": 0.41000000000000003
+      },
+      {
+       "pitch": 76,
+       "start": 18,
+       "length": 0.5,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 76,
+       "start": 19,
+       "length": 0.5,
+       "velocity": 0.41000000000000003
+      },
+      {
+       "pitch": 79,
+       "start": 20,
+       "length": 0.5,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 79,
+       "start": 21,
+       "length": 0.5,
+       "velocity": 0.41000000000000003
+      },
+      {
+       "pitch": 76,
+       "start": 22,
+       "length": 1.7,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 84,
+       "start": 24,
+       "length": 0.5,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 84,
+       "start": 25,
+       "length": 0.5,
+       "velocity": 0.41000000000000003
+      },
+      {
+       "pitch": 78,
+       "start": 26,
+       "length": 0.5,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 78,
+       "start": 27,
+       "length": 0.5,
+       "velocity": 0.41000000000000003
+      },
+      {
+       "pitch": 79,
+       "start": 28,
+       "length": 1.7,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 67,
+       "start": 30,
+       "length": 0.5,
+       "velocity": 0.46
+      },
+      {
+       "pitch": 72,
+       "start": 32,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 72,
+       "start": 33,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 76,
+       "start": 34,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 76,
+       "start": 35,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 79,
+       "start": 36,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 79,
+       "start": 37,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 76,
+       "start": 38,
+       "length": 1.7,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 77,
+       "start": 40,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 77,
+       "start": 41,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 74,
+       "start": 42,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 74,
+       "start": 43,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 71,
+       "start": 44,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 71,
+       "start": 45,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 67,
+       "start": 46,
+       "length": 1.7,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 72,
+       "start": 48,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 72,
+       "start": 49,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 76,
+       "start": 50,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 76,
+       "start": 51,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 79,
+       "start": 52,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 79,
+       "start": 53,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 76,
+       "start": 54,
+       "length": 1.7,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 84,
+       "start": 56,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 84,
+       "start": 57,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 78,
+       "start": 58,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 78,
+       "start": 59,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 79,
+       "start": 60,
+       "length": 1.7,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 62,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 71,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 79,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "中提琴 violas",
+   "instrument": "yinse:bow/vsco/violas",
+   "gain_db": 0.0,
+   "pan": 0.15,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.6,
+     "notes": [
+      {
+       "pitch": 60,
+       "start": 0,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 60,
+       "start": 4,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 59,
+       "start": 8,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 55,
+       "start": 12,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 48,
+       "start": 16,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 60,
+       "start": 20,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 60,
+       "start": 24,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 57,
+       "start": 26,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 62,
+       "start": 28,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 62,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "大提琴 cellos",
+   "instrument": "yinse:bow/vsco/cellos",
+   "gain_db": 0.0,
+   "pan": 0.3,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.6,
+     "notes": [
+      {
+       "pitch": 48,
+       "start": 0,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 48,
+       "start": 4,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 41,
+       "start": 8,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 43,
+       "start": 12,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 36,
+       "start": 16,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 48,
+       "start": 20,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 45,
+       "start": 24,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 50,
+       "start": 26,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 43,
+       "start": 28,
+       "length": 0.9,
+       "velocity": 0.45
+      },
+      {
+       "pitch": 43,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 55,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "低音提琴 basses",
+   "instrument": "yinse:bow/vsco/contrabass",
+   "gain_db": 0.0,
+   "pan": 0.35,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.6,
+     "notes": [
+      {
+       "pitch": 48,
+       "start": 0,
+       "length": 0.9,
+       "velocity": 0.41
+      },
+      {
+       "pitch": 48,
+       "start": 4,
+       "length": 0.9,
+       "velocity": 0.41
+      },
+      {
+       "pitch": 41,
+       "start": 8,
+       "length": 0.9,
+       "velocity": 0.41
+      },
+      {
+       "pitch": 43,
+       "start": 12,
+       "length": 0.9,
+       "velocity": 0.41
+      },
+      {
+       "pitch": 36,
+       "start": 16,
+       "length": 0.9,
+       "velocity": 0.41
+      },
+      {
+       "pitch": 48,
+       "start": 20,
+       "length": 0.9,
+       "velocity": 0.41
+      },
+      {
+       "pitch": 45,
+       "start": 24,
+       "length": 0.9,
+       "velocity": 0.41
+      },
+      {
+       "pitch": 50,
+       "start": 26,
+       "length": 0.9,
+       "velocity": 0.41
+      },
+      {
+       "pitch": 43,
+       "start": 28,
+       "length": 0.9,
+       "velocity": 0.41
+      },
+      {
+       "pitch": 43,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "第二小提琴拨弦 violins II pizz.",
+   "instrument": "yinse:pluck/vsco/violins-pizz",
+   "gain_db": 0.0,
+   "pan": 0.2,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 61.5,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 32,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 64,
+       "start": 32,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 55,
+       "start": 36,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 64,
+       "start": 36,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 59,
+       "start": 40,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 62,
+       "start": 40,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 55,
+       "start": 44,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 59,
+       "start": 44,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 55,
+       "start": 48,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 64,
+       "start": 48,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 55,
+       "start": 52,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 64,
+       "start": 52,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 57,
+       "start": 56,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 60,
+       "start": 56,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 55,
+       "start": 60,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 59,
+       "start": 60,
+       "length": 0.5,
+       "velocity": 0.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "中提琴拨弦 violas pizz.",
+   "instrument": "yinse:pluck/vsco/violas-pizz",
+   "gain_db": 0.0,
+   "pan": 0.15,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 61.5,
+     "notes": [
+      {
+       "pitch": 60,
+       "start": 32,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 60,
+       "start": 36,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 59,
+       "start": 40,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 55,
+       "start": 44,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 48,
+       "start": 48,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 60,
+       "start": 52,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 60,
+       "start": 56,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 57,
+       "start": 56,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 62,
+       "start": 60,
+       "length": 0.5,
+       "velocity": 0.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "大提琴拨弦 cellos pizz.",
+   "instrument": "yinse:pluck/vsco/cellos-pizz",
+   "gain_db": 0.0,
+   "pan": 0.3,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 61.5,
+     "notes": [
+      {
+       "pitch": 48,
+       "start": 32,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 48,
+       "start": 36,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 41,
+       "start": 40,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 43,
+       "start": 44,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 36,
+       "start": 48,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 48,
+       "start": 52,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 45,
+       "start": 56,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 50,
+       "start": 56,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 43,
+       "start": 60,
+       "length": 0.5,
+       "velocity": 0.36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "低音提琴拨弦 basses pizz.",
+   "instrument": "yinse:pluck/vsco/contrabass-pizz",
+   "gain_db": 0.0,
+   "pan": 0.35,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 61.5,
+     "notes": [
+      {
+       "pitch": 48,
+       "start": 32,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 48,
+       "start": 36,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 41,
+       "start": 40,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 43,
+       "start": 44,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 36,
+       "start": 48,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 48,
+       "start": 52,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 45,
+       "start": 56,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 50,
+       "start": 56,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 43,
+       "start": 60,
+       "length": 0.5,
+       "velocity": 0.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "长笛 flutes",
+   "instrument": "yinse:blow/vsco/flute",
+   "gain_db": 0.0,
+   "pan": -0.15,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.6,
+     "notes": [
+      {
+       "pitch": 86,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 91,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "双簧管 oboes",
+   "instrument": "yinse:blow/vsco/oboe",
+   "gain_db": 0.0,
+   "pan": 0.1,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.6,
+     "notes": [
+      {
+       "pitch": 71,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 79,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "大管 bassoons",
+   "instrument": "yinse:blow/vsco/bassoon",
+   "gain_db": 0.0,
+   "pan": 0.2,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.6,
+     "notes": [
+      {
+       "pitch": 43,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 55,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "圆号 horns",
+   "instrument": "yinse:blow/vsco/horn",
+   "gain_db": 0.0,
+   "pan": -0.25,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.6,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 67,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "小号 trumpets",
+   "instrument": "yinse:blow/vsco/trumpet",
+   "gain_db": 0.0,
+   "pan": 0.25,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.6,
+     "notes": [
+      {
+       "pitch": 67,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 79,
+       "start": 62,
+       "length": 1.6,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "定音鼓 timpani",
+   "instrument": "yinse:strike/vcsl/timpani-2",
+   "gain_db": 0.0,
+   "pan": 0.0,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 64.0,
+     "notes": [
+      {
+       "pitch": 43,
+       "start": 62,
+       "length": 1.0,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "volume": "卷一 · 世界古典与传统源流",
+  "number": 8,
+  "code": "01-08",
+  "genre": "古典主义",
+  "title": "是为了叫醒睡着的人吗",
+  "subtitle": "古典主义 Classical · 强弱",
+  "date": "2026-12-13",
+  "intro": "1792 年伦敦，海顿的新交响曲演到第二乐章：一个很简单的调子轻轻拉了两遍，到第 16 小节，全乐队突然一个最强的和弦，定音鼓一击。人们说这是为了叫醒睡着的听众。海顿自己说：不是。",
+  "illustration": {
+    "src": "hall.webp",
+    "alt": "墨线手绘：18 世纪的音乐厅，高窗、点着蜡烛的水晶吊灯、一排排空椅子，前面的小台子上有一架钢琴和一对定音鼓。本站用 AI 生成的示意插画。"
+  },
+  "video_note": "从 1792 年 3 月 23 日伦敦的首演讲起：第二乐章的前 16 小节，弱、很弱，然后最强的一下。看 1810 年 Griesinger 书里海顿自己的回答，和他那个在对面开音乐会的学生 Pleyel；照 1873 年的总谱看谱上的强弱，用 muser 听没有这一下和有这一下；翻海顿划掉的第一稿；量一张 1925 年的录音；最后听《四季》里农夫吹的口哨，再把 16 小节完整奏一遍。视频按故事讲，出处在下面的文章里。6 分 41 秒。",
+  "listen_title": "演示：没有这一下，有这一下",
+  "listen_note": "第 9–16 小节（很弱，下面的弦乐拨弦），音照 1873 年 Peters 版总谱；两版用同一个总增益，只差第 16 小节的那个和弦。本站量的（50 毫秒窗口）：第二版里那一下比前面的几小节响约 23 dB，第一版只响 1.4 dB。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "没有这一下",
+      "note": "第 16 小节照样很弱，调子就这么轻轻结束了。划掉的第一稿那一页上，第 8 小节以后也是轻轻接下去的（木管 p 进来，小号、定音鼓是空的）。",
+      "audio": "sketches/quiet.mp3",
+      "project": "sketches/quiet.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "第 16 小节，全乐队最强",
+      "note": "第二拍上，长笛、双簧管、大管、圆号、小号、定音鼓和全部弦乐一起，一个 G 大调和弦（谱上写 ff）。和弦的配器按谱简化。",
+      "audio": "sketches/loud.mp3",
+      "project": "sketches/loud.muser.json"
+    }
+  ],
+  "extras_title": "更多演示与老录音",
+  "extras_note": "1 是 muser 示例（前 16 小节，照 1873 年的总谱，内声部简化）；2 是 1925 年的原录音（archive.org，美国公有领域）；3 是本站写的示意。乐器都来自 muser-yinse（VSCO 2 CE 的弦乐和木管铜管，VCSL 的定音鼓，都是 CC0）。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "第二乐章，前 16 小节",
+      "note": "第 1–8 小节弱（p），第 9–16 小节很弱（pp），第 16 小节第二拍全乐队最强（ff）。每分钟 60 拍（四分音符）。视频的开头和结尾都用了它。",
+      "audio": "sketches/theme.mp3",
+      "project": "sketches/theme.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "原录音：Sir Henry Wood 指挥，1925",
+      "note": "New Queen's Hall Orchestra，Columbia L 1668–70，伦敦，声学录音。第二乐章开头 25.5 秒（原录音 393 秒起）；那一下在这一段的 22.2 秒。本站量的：很弱的几小节约 −38 dB，那一下最响的 50 毫秒约 −14 dB，跳了约 21 dB。",
+      "audio": "records/rec-1925.mp3"
+    },
+    {
+      "label": "3",
+      "title": "一支长笛吹前 8 小节",
+      "note": "像 1801 年清唱剧《四季》里一边犁地一边吹口哨的农夫（据英文维基）。不揉音的长笛，不是《四季》的谱。",
+      "audio": "sketches/whistle.mp3",
+      "project": "sketches/whistle.muser.json"
+    }
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "一首慢的小步舞曲，F 大调，3/4 拍：大提琴拨弦弹第一拍，中提琴拨弦弹第二、三拍，小提琴隔一遍拉几个长音。没有定音鼓，也没有突然的强音，这一下留给示例。本站写的。约 6 分 25 秒，视频里一直垫在底下。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install pluck/vsco/cellos-pizz pluck/vsco/violas-pizz bow/vsco/violins"
+  },
+  "muser_prompt": "请用 muser 写海顿《惊愕》交响曲第二乐章那种玩法：C 大调，2/4 拍，tempo 120（按八分音符记拍），八小节的简单旋律，用 yinse:bow/vsco/violins 拉断奏的八分音符，velocity 0.3（很弱）；低声部用 yinse:pluck/vsco/cellos-pizz 和 contrabass-pizz 每小节拨一下。\n\n第八小节第二拍，加长笛、双簧管、大管、圆号、小号（yinse:blow/vsco/*）和 yinse:strike/vcsl/timpani-2，一起奏一个 velocity 0.85 的 G 大调和弦。master 最后放一个 limiter。\n\n再做一版没有那个和弦的。渲染两版，告诉我那一下比前面响了多少分贝。",
+  "credits": [
+    "书：Georg August Griesinger《Biographische Notizen über Joseph Haydn》，Breitkopf & Härtel，莱比锡，1810，第 55–56 页，经 <a href=\"https://archive.org/details/bub_gb_sGhDAAAAcAAJ\">archive.org</a>（公有领域）。引文是本站翻译的。",
+    "谱：Haydn《Sinfonien》第 2 卷，Edition Peters，莱比锡，1873；Julius Rietz 编，Breitkopf & Härtel，1855；海顿亲笔手稿（第二乐章），美国国会图书馆藏。均经 <a href=\"https://imslp.org/wiki/Symphony_No.94_in_G_major,_Hob.I:94_(Haydn,_Joseph)\">IMSLP</a>（公有领域）。",
+    "录音：New Queen's Hall Orchestra，Sir Henry J. Wood 指挥，Columbia L 1668–70，伦敦，1925，经 <a href=\"https://archive.org/details/l-1668-70-haydn-surprise-symphony\">archive.org</a>。1925 年的录音 2026 年起在美国是公有领域。",
+    "图：海顿画像（Thomas Hardy，1791）、Ignaz Pleyel 画像（1780 年代），伦敦皇家音乐学院藏；Hanover Square 的 Professional Concert 门票（1790）；Hanover Square Rooms 的音乐会版画（《The Illustrated London News》，1843）。均经 <a href=\"https://commons.wikimedia.org/wiki/File:Thomas_Hardy_(1757-1804)_-_Joseph_Haydn_(1732%E2%80%931809)_-_PPHC000001_-_Royal_College_of_Music.jpg\">Wikimedia Commons</a>（公有领域）。",
+    "故事：Griesinger 1810；<a href=\"https://en.wikipedia.org/wiki/Symphony_No._94_(Haydn)\">英文维基「Symphony No. 94 (Haydn)」</a>「Ignaz Pleyel」「Hanover Square Rooms」。均为本站转述。手稿第一稿那一页上空着的声部、两次的响度跳是本站看的、量的。",
+    "插画：本站用 Qwen Image 2.1 生成的墨线示意图（音乐厅、空椅子、书桌、乐台）。视频里的场景插画同此；角色的 1792 年音乐会装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画，用 BiRefNet v2 抠像。",
+    "声音：弦乐、长笛、双簧管、大管、圆号、小号来自 muser-yinse 的 VSCO 2 CE，定音鼓来自 VCSL（都是 CC0）。"
+  ]
+}

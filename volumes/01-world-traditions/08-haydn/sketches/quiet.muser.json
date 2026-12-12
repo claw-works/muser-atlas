@@ -1,0 +1,533 @@
+{
+ "name": "quiet",
+ "description": "Bars 9-16 without the chord",
+ "tempo": 120,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": 3.0,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.2,
+   "decay_seconds": 1.6
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -4.0
+  }
+ ],
+ "tracks": [
+  {
+   "name": "小提琴 violins",
+   "instrument": "yinse:bow/vsco/violins",
+   "gain_db": 0.0,
+   "pan": -0.3,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 31.5,
+     "notes": [
+      {
+       "pitch": 72,
+       "start": 0,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 72,
+       "start": 1,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 76,
+       "start": 2,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 76,
+       "start": 3,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 79,
+       "start": 4,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 79,
+       "start": 5,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 76,
+       "start": 6,
+       "length": 1.7,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 77,
+       "start": 8,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 77,
+       "start": 9,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 74,
+       "start": 10,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 74,
+       "start": 11,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 71,
+       "start": 12,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 71,
+       "start": 13,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 67,
+       "start": 14,
+       "length": 1.7,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 72,
+       "start": 16,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 72,
+       "start": 17,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 76,
+       "start": 18,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 76,
+       "start": 19,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 79,
+       "start": 20,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 79,
+       "start": 21,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 76,
+       "start": 22,
+       "length": 1.7,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 84,
+       "start": 24,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 84,
+       "start": 25,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 78,
+       "start": 26,
+       "length": 0.5,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 78,
+       "start": 27,
+       "length": 0.5,
+       "velocity": 0.3
+      },
+      {
+       "pitch": 79,
+       "start": 28,
+       "length": 1.7,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 67,
+       "start": 30,
+       "length": 0.5,
+       "velocity": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "第二小提琴拨弦 violins II pizz.",
+   "instrument": "yinse:pluck/vsco/violins-pizz",
+   "gain_db": 0.0,
+   "pan": 0.2,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 29.5,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 0,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 64,
+       "start": 0,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 55,
+       "start": 4,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 64,
+       "start": 4,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 59,
+       "start": 8,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 62,
+       "start": 8,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 55,
+       "start": 12,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 59,
+       "start": 12,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 55,
+       "start": 16,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 64,
+       "start": 16,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 55,
+       "start": 20,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 64,
+       "start": 20,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 57,
+       "start": 24,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 60,
+       "start": 24,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 55,
+       "start": 28,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 59,
+       "start": 28,
+       "length": 0.5,
+       "velocity": 0.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "中提琴拨弦 violas pizz.",
+   "instrument": "yinse:pluck/vsco/violas-pizz",
+   "gain_db": 0.0,
+   "pan": 0.15,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 29.5,
+     "notes": [
+      {
+       "pitch": 60,
+       "start": 0,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 60,
+       "start": 4,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 59,
+       "start": 8,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 55,
+       "start": 12,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 48,
+       "start": 16,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 60,
+       "start": 20,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 60,
+       "start": 24,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 57,
+       "start": 24,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 62,
+       "start": 28,
+       "length": 0.5,
+       "velocity": 0.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "大提琴拨弦 cellos pizz.",
+   "instrument": "yinse:pluck/vsco/cellos-pizz",
+   "gain_db": 0.0,
+   "pan": 0.3,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 29.5,
+     "notes": [
+      {
+       "pitch": 48,
+       "start": 0,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 48,
+       "start": 4,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 41,
+       "start": 8,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 43,
+       "start": 12,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 36,
+       "start": 16,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 48,
+       "start": 20,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 45,
+       "start": 24,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 50,
+       "start": 24,
+       "length": 0.5,
+       "velocity": 0.36
+      },
+      {
+       "pitch": 43,
+       "start": 28,
+       "length": 0.5,
+       "velocity": 0.36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "低音提琴拨弦 basses pizz.",
+   "instrument": "yinse:pluck/vsco/contrabass-pizz",
+   "gain_db": 0.0,
+   "pan": 0.35,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 29.5,
+     "notes": [
+      {
+       "pitch": 48,
+       "start": 0,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 48,
+       "start": 4,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 41,
+       "start": 8,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 43,
+       "start": 12,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 36,
+       "start": 16,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 48,
+       "start": 20,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 45,
+       "start": 24,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 50,
+       "start": 24,
+       "length": 0.5,
+       "velocity": 0.34
+      },
+      {
+       "pitch": 43,
+       "start": 28,
+       "length": 0.5,
+       "velocity": 0.34
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
