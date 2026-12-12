@@ -5,7 +5,7 @@
   "genre": "新奥尔良爵士",
   "title": "法官说它谁的都不是",
   "subtitle": "新奥尔良爵士 New Orleans Jazz · 集体即兴",
-  "date": "2026-12-09",
+  "date": "2026-12-12",
   "intro": "1917 年 2 月，五个从新奥尔良来的乐手在纽约录了《Livery Stable Blues》，短号学马叫、单簧管学公鸡、长号学牛。它常被叫作第一张爵士唱片。几个月后它上了法庭，芝加哥的法官判：这首曲谁的都不是。",
   "illustration": {
     "src": "studio.webp",
@@ -80,5 +80,61 @@
     "乐队和唱片：<a href=\"https://en.wikipedia.org/wiki/Livery_Stable_Blues\">英文维基「Livery Stable Blues」</a>（动物叫的分配引 Yurochko 2001；销量引 Victor 生产记录卡）、<a href=\"https://en.wikipedia.org/wiki/Original_Dixieland_Jass_Band\">「Original Dixieland Jass Band」</a>；美国国会图书馆民俗中心 <a href=\"https://blogs.loc.gov/folklife/2017/02/birth-of-blues-and-jazz/\">「The Painful Birth of Blues and Jazz」</a>（2017）。",
     "插画：本站用 Qwen Image 2.1 生成的墨线示意图（录音室、饭店舞厅、法庭、新奥尔良的街、舞池）。视频里的场景插画同此；角色的 1917 年爵士乐队装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
     "乐器：muser-yinse 的 cloudbeer 短号（CC0，泛音和揉音量自一段录音，起音取自库里的小号），VSCO 单簧管、长号和打击乐，Meta 立式钢琴（都是 CC0）。"
-  ]
+  ],
+  "duration": "7:27",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      15,
+      "1917 年的一张唱片"
+    ],
+    [
+      50,
+      "jass 和一百万张"
+    ],
+    [
+      83,
+      "为什么上了法庭"
+    ],
+    [
+      109,
+      "1917 年的谱"
+    ],
+    [
+      126,
+      "法官的判决"
+    ],
+    [
+      153,
+      "汉迪的乐队也录了"
+    ],
+    [
+      205,
+      "一条线和三条线：集体即兴"
+    ],
+    [
+      284,
+      "三声动物叫"
+    ],
+    [
+      322,
+      "第一张唱片，不是第一支乐队"
+    ],
+    [
+      356,
+      "一支五人乐队"
+    ],
+    [
+      435,
+      "片尾"
+    ]
+  ],
+  "bilibili_url": "https://www.bilibili.com/video/BV1iRCfzQEAP"
 }
