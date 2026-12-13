@@ -98,7 +98,7 @@
  "muser_prompt": "请用 muser 写一段 8 小节的雷鬼伴奏，D 大调，每分钟 76 拍，one drop 鼓（第三拍底鼓加边击），贝斯一条低音旋律，吉他在第二、四拍短切，风琴在反拍上。\n\n存两个工程：一个所有轨都在；一个只留鼓和贝斯，第 3–4、7–8 小节把吉他和风琴推回来，第 2、4 小节第三拍的边击单独一轨，进 delay（time_beats 0.75，feedback 0.6，tone_hz 2500）。\n\n两个都校验、导出 WAV，告诉我第二个听起来哪里不一样。",
  "video_note": "从一张只刻一份的盘讲起：1967 年前后，金斯敦的录音棚里人声的推子没推上去，舞会上全场对着伴奏一起唱，从此单曲的 B 面都是伴奏版。再到 King Tubby 的小屋，用一台我们在 Blender 里做的 3D 调音台，一样一样加上推子、回声、弹簧混响和大旋钮，推子跟着 muser 的声音动；最后同一份「磁带」混两遍。视频按故事讲，出处在下面的文章里。8 分 10 秒。",
  "credits": [
-  "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Dub_music\">Dub music</a>」「<a href=\"https://en.wikipedia.org/wiki/King_Tubby\">King Tubby</a>」；Claude Chastagner 等编 Volume ! 7:1（2010）里 Dumont 的「<a href=\"https://journals.openedition.org/volume/1048\">Des Versions au riddim</a>」；Barrow & Dalton《The Rough Guide to Reggae》（2004），经 Dumont 引。本站转述。",
+  "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Dub_music\">Dub music</a>」「<a href=\"https://en.wikipedia.org/wiki/King_Tubby\">King Tubby</a>」；Dumont 的「<a href=\"https://journals.openedition.org/volume/1048\">Des Versions au riddim</a>」（Volume ! 7:1，2010）；Barrow & Dalton《The Rough Guide to Reggae》（2004），经 Dumont 引。本站转述。",
   "3D：调音台、刻片机、磁带回声、弹簧混响是本站用 Blender 做的示意模型。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
   "示例与配乐：本站写的，muser 渲染；乐器 muser-yinse（原声套鼓 Apache-2.0，Karoryfer 贝斯和吉他、VSCO 2 CE 小号 CC0），风琴和人声是 muser 内置的。"
  ]
