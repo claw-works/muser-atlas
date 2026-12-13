@@ -1,0 +1,149 @@
+{
+ "volume": "卷六 · 电子音乐全家族",
+ "number": 3,
+ "code": "06-03",
+ "genre": "早期电子乐器",
+ "title": "它能不能叫风琴",
+ "subtitle": "早期电子乐器 Early Electronic · 音轮与音栓",
+ "date": "2026-12-13",
+ "intro": "1937 年 3 月 10 日晚上，芝加哥大学礼拜堂里，一台大管风琴和一台插电的 Hammond 风琴轮流弹同一批曲子，九位音乐家坐在中殿中间盲听，写下每段是哪一台。这是美国联邦贸易委员会告 Hammond 广告不实的官司里的一场听辨：一位评委承认 30 段里猜错了 7 段。插电的琴没有管子，声音来自转动的铁轮子和线圈。",
+ "illustration": {
+  "src": "tonewheels.webp",
+  "alt": "3D 模型：红色支架里一根轴上串着七片边上起伏不同的铁轮子，每片上面有一块绕着铜线圈的磁铁。本站用 Blender 做的示意模型。"
+ },
+ "listen_title": "听辨：同一段，两台琴",
+ "listen_note": "巴赫《耶稣，世人仰望的喜乐》（BWV 147 第 10 首）开头 4 小节，按巴赫协会版（1884）的谱自己编：第一小提琴的三连音、第二小提琴的附点音型、通奏低音放在脚键盘。一版用管风琴采样（VSCO 2 CE，CC0），一版用 muser 内置的电风琴 organ.ballad（拉杆 006640000 一类的轻音色，percussion 关掉：1937 年的琴没有这个），都加同样的礼拜堂混响。不是 1937 年那晚的录音。",
+ "takes": [
+  {
+   "label": "A",
+   "title": "管风琴",
+   "note": "yinse:blow/vsco/organ-quiet、organ-loud 和脚键盘 organ-quiet-pedal。",
+   "audio": "sketches/pair-pipe.mp3",
+   "project": "sketches/pair-pipe.muser.json"
+  },
+  {
+   "label": "B",
+   "title": "电风琴（拉杆）",
+   "note": "同样的音，organ.ballad，每个声部一组拉杆，click 留一点。",
+   "audio": "sketches/pair-hammond.mp3",
+   "project": "sketches/pair-hammond.muser.json"
+  }
+ ],
+ "extras_title": "视频里的其他示例",
+ "extras_note": "都由 muser 渲染，乐谱都是公有领域（巴赫协会版 BWV 147；维多尔第五交响曲托卡塔，Hamelle 版）。",
+ "extras": [
+  {
+   "label": "1",
+   "title": "一个纯音，再高八度",
+   "note": "只拉出 8′ 那一根：先每秒 220 下（A3），再 440 下（A4）。",
+   "audio": "sketches/wheel.mp3",
+   "project": "sketches/wheel.muser.json"
+  },
+  {
+   "label": "2",
+   "title": "九根拉杆一根根拉出来",
+   "note": "G 大三和弦，2 秒一步：008000000 → 808000000 → 888000000 → … → 888888888。后面几步音量略压低，让变的主要是音色。",
+   "audio": "sketches/drawbars.mp3",
+   "project": "sketches/drawbars.muser.json"
+  },
+  {
+   "label": "3",
+   "title": "管风琴换一排管子",
+   "note": "众赞歌的第一句：8′ 音栓、4′ 音栓、两排一起（VCSL 文艺复兴管风琴，CC0）。",
+   "audio": "sketches/stops.mp3",
+   "project": "sketches/stops.muser.json"
+  },
+  {
+   "label": "盲听 1",
+   "title": "第 1 段",
+   "note": "BWV 147 第 1–2 小节。",
+   "audio": "sketches/blind-1.mp3",
+   "project": "sketches/blind-1.muser.json"
+  },
+  {
+   "label": "盲听 2",
+   "title": "第 2 段",
+   "note": "BWV 147 第 3–4 小节。",
+   "audio": "sketches/blind-2.mp3",
+   "project": "sketches/blind-2.muser.json"
+  },
+  {
+   "label": "盲听 3",
+   "title": "第 3 段",
+   "note": "BWV 147 第 5–6 小节。",
+   "audio": "sketches/blind-3.mp3",
+   "project": "sketches/blind-3.muser.json"
+  },
+  {
+   "label": "盲听 4",
+   "title": "第 4 段",
+   "note": "BWV 147 第 7–8 小节。",
+   "audio": "sketches/blind-4.mp3",
+   "project": "sketches/blind-4.muser.json"
+  },
+  {
+   "label": "盲听 5",
+   "title": "第 5 段",
+   "note": "BWV 147 第 9–10 小节。",
+   "audio": "sketches/blind-5.mp3",
+   "project": "sketches/blind-5.muser.json"
+  },
+  {
+   "label": "盲听 6",
+   "title": "第 6 段",
+   "note": "BWV 147 第 11–12 小节。 六段的答案：1 电风琴、2 管风琴、3 管风琴、4 电风琴、5 电风琴、6 管风琴。",
+   "audio": "sketches/blind-6.mp3",
+   "project": "sketches/blind-6.muser.json"
+  },
+  {
+   "label": "近 1",
+   "title": "琴边 · 管风琴",
+   "note": "第 1–2 小节，混响少。",
+   "audio": "sketches/near-pipe.mp3",
+   "project": "sketches/near-pipe.muser.json"
+  },
+  {
+   "label": "近 2",
+   "title": "琴边 · 电风琴",
+   "note": "同上。",
+   "audio": "sketches/near-hammond.mp3",
+   "project": "sketches/near-hammond.muser.json"
+  },
+  {
+   "label": "远 1",
+   "title": "中殿一半远 · 管风琴",
+   "note": "同样的音，混响多、高音少一点。",
+   "audio": "sketches/far-pipe.mp3",
+   "project": "sketches/far-pipe.muser.json"
+  },
+  {
+   "label": "远 2",
+   "title": "中殿一半远 · 电风琴",
+   "note": "同上。",
+   "audio": "sketches/far-hammond.mp3",
+   "project": "sketches/far-hammond.muser.json"
+  },
+  {
+   "label": "收尾",
+   "title": "维多尔托卡塔开头 3 小节，拉杆全开",
+   "note": "<code>organ.full</code>，拉杆 888888888，每分钟 118 拍（照谱上的速度）。",
+   "audio": "sketches/toccata.mp3",
+   "project": "sketches/toccata.muser.json"
+  }
+ ],
+ "bgm": {
+  "title": "本集配乐",
+  "note": "G 大调的四声部众赞歌，一个和弦一个二分音符，两句轮流（第二句转到 E 小调，有一个副属和弦和借来的 F 大调和弦），用柔和的电风琴（拉杆 806400000，脚键盘 807000000）。本站写的，不是巴赫的作品。约 9 分钟，视频里一直垫在底下，示例前后静音。这里只放工程：运行 <code>muser render bgm.muser.json -o bgm.mp3</code> 就能得到完整的配乐，只用 muser 内置音色。",
+  "project": "music/bgm.muser.json"
+ },
+ "muser_prompt": "请用 muser 写一个 20 秒的工程，速度每分钟 60 拍。一个 G 大三和弦（G3、B3、D4），乐器 organ.ballad，percussion 设成 off、click 设成 0。分九段，每段 2 拍：drawbars 依次是 008000000、808000000、888000000、888800000、888880000、888888000、888888800、888888880、888888888（每段一条音轨，后面的音量稍微压低一点，让响度差不多）。\n\n再写一个对照：同样的和弦，用 muser-yinse 的管风琴 yinse:blow/vcsl/renaissance-organ-8、renaissance-organ-4、renaissance-organ-full 各奏一遍。\n\n都校验、导出 WAV，告诉我每多拉一根拉杆，声音有什么变化，和管风琴换音栓有什么不同。",
+ "credits": [
+  "专利：Laurens Hammond，「Electrical Musical Instrument」，美国专利 1,956,350，1934，经 <a href=\"https://patents.google.com/patent/US1956350A/en\">Google Patents</a>（公有领域）。",
+  "期刊：《The Diapason》1937 年 4 月 1 日号、1938 年 8 月 1 日号，经 <a href=\"https://www.thediapason.com/\">The Diapason</a> 数字典藏；没有续展记录（<a href=\"https://onlinebooks.library.upenn.edu/webbin/cinfo/diapason\">The Online Books Page</a>），美国公有领域。引文是本站翻译的。",
+  "图：Laurens Hammond 照片，《Honolulu Star-Bulletin》1940-05-08，经 Wikimedia Commons（公有领域）；芝加哥大学礼拜堂明信片，约 1930，Newberry Library Curt Teich 明信片，经 Wikimedia Commons（公有领域）。",
+  "Model A 的拉杆：Wikipedia「<a href=\"https://en.wikipedia.org/wiki/List_of_Hammond_organs\">List of Hammond organs</a>」。",
+  "谱：巴赫 BWV 147，Bach-Gesellschaft Ausgabe 第 30 卷（1884）；维多尔《第五管风琴交响曲》，Hamelle 版。均经 IMSLP（公有领域）。",
+  "3D：音轮、拉杆、礼拜堂沙盘是本站用 Blender 做的示意模型。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
+  "乐器：muser 内置电风琴；管风琴采样 VSCO 2 Community Edition、VCSL（均 CC0），经 muser-yinse。"
+ ]
+}

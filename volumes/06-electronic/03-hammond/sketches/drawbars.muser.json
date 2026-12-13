@@ -1,0 +1,389 @@
+{
+ "name": "drawbars",
+ "description": "一个 G 大三和弦，九根拉杆一根根拉出来：008000000 → 888888888。",
+ "tempo": 60,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -2,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.15,
+   "decay_seconds": 2.0,
+   "size": 0.6
+  }
+ ],
+ "tracks": [
+  {
+   "name": "008000000",
+   "instrument": "organ.ballad",
+   "gain_db": 2.5,
+   "pan": 0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 19.0,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 0.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 59,
+       "start": 0.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 62,
+       "start": 0.0,
+       "length": 2.06,
+       "velocity": 0.55
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "008000000",
+    "percussion": "off",
+    "click": 0.0
+   }
+  },
+  {
+   "name": "808000000",
+   "instrument": "organ.ballad",
+   "gain_db": -1.6,
+   "pan": 0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 19.0,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 2.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 59,
+       "start": 2.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 62,
+       "start": 2.0,
+       "length": 2.06,
+       "velocity": 0.55
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "808000000",
+    "percussion": "off",
+    "click": 0.0
+   }
+  },
+  {
+   "name": "888000000",
+   "instrument": "organ.ballad",
+   "gain_db": -2.9,
+   "pan": 0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 19.0,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 4.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 59,
+       "start": 4.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 62,
+       "start": 4.0,
+       "length": 2.06,
+       "velocity": 0.55
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "888000000",
+    "percussion": "off",
+    "click": 0.0
+   }
+  },
+  {
+   "name": "888800000",
+   "instrument": "organ.ballad",
+   "gain_db": -4.1,
+   "pan": 0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 19.0,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 6.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 59,
+       "start": 6.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 62,
+       "start": 6.0,
+       "length": 2.06,
+       "velocity": 0.55
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "888800000",
+    "percussion": "off",
+    "click": 0.0
+   }
+  },
+  {
+   "name": "888880000",
+   "instrument": "organ.ballad",
+   "gain_db": -5.2,
+   "pan": 0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 19.0,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 8.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 59,
+       "start": 8.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 62,
+       "start": 8.0,
+       "length": 2.06,
+       "velocity": 0.55
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "888880000",
+    "percussion": "off",
+    "click": 0.0
+   }
+  },
+  {
+   "name": "888888000",
+   "instrument": "organ.ballad",
+   "gain_db": -6.3,
+   "pan": 0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 19.0,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 10.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 59,
+       "start": 10.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 62,
+       "start": 10.0,
+       "length": 2.06,
+       "velocity": 0.55
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "888888000",
+    "percussion": "off",
+    "click": 0.0
+   }
+  },
+  {
+   "name": "888888800",
+   "instrument": "organ.ballad",
+   "gain_db": -7.3,
+   "pan": 0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 19.0,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 12.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 59,
+       "start": 12.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 62,
+       "start": 12.0,
+       "length": 2.06,
+       "velocity": 0.55
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "888888800",
+    "percussion": "off",
+    "click": 0.0
+   }
+  },
+  {
+   "name": "888888880",
+   "instrument": "organ.ballad",
+   "gain_db": -8.4,
+   "pan": 0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 19.0,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 14.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 59,
+       "start": 14.0,
+       "length": 2.06,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 62,
+       "start": 14.0,
+       "length": 2.06,
+       "velocity": 0.55
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "888888880",
+    "percussion": "off",
+    "click": 0.0
+   }
+  },
+  {
+   "name": "888888888",
+   "instrument": "organ.ballad",
+   "gain_db": -9.4,
+   "pan": 0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 19.0,
+     "notes": [
+      {
+       "pitch": 55,
+       "start": 16.0,
+       "length": 3.0,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 59,
+       "start": 16.0,
+       "length": 3.0,
+       "velocity": 0.55
+      },
+      {
+       "pitch": 62,
+       "start": 16.0,
+       "length": 3.0,
+       "velocity": 0.55
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "888888888",
+    "percussion": "off",
+    "click": 0.0
+   }
+  }
+ ]
+}

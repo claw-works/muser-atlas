@@ -1,0 +1,147 @@
+{
+ "name": "stops",
+ "description": "管风琴换音色是换一排管子：同一句旋律，先用 8 尺音栓，再用 4 尺音栓，再两排一起。",
+ "tempo": 66,
+ "time_signature": {
+  "numerator": 3,
+  "denominator": 4
+ },
+ "master_gain_db": -1,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18,
+   "decay_seconds": 4.5,
+   "size": 0.9,
+   "damping": 0.45
+  }
+ ],
+ "tracks": [
+  {
+   "name": "8' stop",
+   "instrument": "yinse:blow/vcsl/renaissance-organ-8",
+   "gain_db": 0,
+   "pan": 0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 23,
+     "notes": [
+      {
+       "pitch": 71,
+       "start": 0.0,
+       "length": 1.9,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 72,
+       "start": 2.0,
+       "length": 0.95,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 74,
+       "start": 3.0,
+       "length": 1.9,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 74,
+       "start": 5.0,
+       "length": 1.52,
+       "velocity": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4' stop",
+   "instrument": "yinse:blow/vcsl/renaissance-organ-4",
+   "gain_db": 0,
+   "pan": 0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 23,
+     "notes": [
+      {
+       "pitch": 71,
+       "start": 7.5,
+       "length": 1.9,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 72,
+       "start": 9.5,
+       "length": 0.95,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 74,
+       "start": 10.5,
+       "length": 1.9,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 74,
+       "start": 12.5,
+       "length": 1.52,
+       "velocity": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8' + 4'",
+   "instrument": "yinse:blow/vcsl/renaissance-organ-full",
+   "gain_db": -2,
+   "pan": 0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 23,
+     "notes": [
+      {
+       "pitch": 71,
+       "start": 15.0,
+       "length": 1.9,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 72,
+       "start": 17.0,
+       "length": 0.95,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 74,
+       "start": 18.0,
+       "length": 1.9,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 74,
+       "start": 20.0,
+       "length": 1.52,
+       "velocity": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

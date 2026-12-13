@@ -1,0 +1,262 @@
+{
+ "name": "blind-5",
+ "description": "巴赫《耶稣，世人仰望的喜乐》（BWV 147 第 10 曲，巴赫协会版 1884 年谱，公有领域）第 9–10 小节。",
+ "tempo": 66,
+ "time_signature": {
+  "numerator": 3,
+  "denominator": 4
+ },
+ "master_gain_db": -1,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.36,
+   "decay_seconds": 4.5,
+   "size": 0.9,
+   "damping": 0.5
+  }
+ ],
+ "tracks": [
+  {
+   "name": "triplets",
+   "instrument": "organ.ballad",
+   "gain_db": 0,
+   "pan": 0.15,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 6,
+     "notes": [
+      {
+       "pitch": 79,
+       "start": 0,
+       "length": 0.92,
+       "velocity": 0.6
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "006640000",
+    "percussion": "off",
+    "click": 0.12
+   }
+  },
+  {
+   "name": "inner",
+   "instrument": "organ.ballad",
+   "gain_db": -5,
+   "pan": -0.15,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 6,
+     "notes": [
+      {
+       "pitch": 71,
+       "start": 0,
+       "length": 0.92,
+       "velocity": 0.5
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "005500000",
+    "percussion": "off",
+    "click": 0.1
+   }
+  },
+  {
+   "name": "chorale",
+   "instrument": "organ.ballad",
+   "gain_db": 0,
+   "pan": -0.05,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 6,
+     "notes": [
+      {
+       "pitch": 71,
+       "start": 0,
+       "length": 1.9,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 72,
+       "start": 2,
+       "length": 0.95,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 74,
+       "start": 3,
+       "length": 1.9,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 74,
+       "start": 5,
+       "length": 0.95,
+       "velocity": 0.62
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "008866400",
+    "percussion": "off",
+    "click": 0.12
+   }
+  },
+  {
+   "name": "chorale-inner",
+   "instrument": "organ.ballad",
+   "gain_db": -4,
+   "pan": -0.1,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 6,
+     "notes": [
+      {
+       "pitch": 67,
+       "start": 0,
+       "length": 1.9,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 67,
+       "start": 2,
+       "length": 0.95,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 62,
+       "start": 0,
+       "length": 1.9,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 64,
+       "start": 2,
+       "length": 0.95,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 69,
+       "start": 3,
+       "length": 0.95,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 67,
+       "start": 4,
+       "length": 0.95,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 66,
+       "start": 5,
+       "length": 0.95,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 57,
+       "start": 3,
+       "length": 1.9,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 59,
+       "start": 5,
+       "length": 0.95,
+       "velocity": 0.5
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "006600000",
+    "percussion": "off",
+    "click": 0.1
+   }
+  },
+  {
+   "name": "pedal",
+   "instrument": "organ.ballad",
+   "gain_db": 1,
+   "pan": 0.0,
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.03
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 6,
+     "notes": [
+      {
+       "pitch": 43,
+       "start": 0,
+       "length": 0.9,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 54,
+       "start": 1,
+       "length": 0.9,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 52,
+       "start": 2,
+       "length": 0.9,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 54,
+       "start": 3,
+       "length": 0.9,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 52,
+       "start": 4,
+       "length": 0.9,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 50,
+       "start": 5,
+       "length": 0.9,
+       "velocity": 0.6
+      }
+     ]
+    }
+   ],
+   "instrument_params": {
+    "drawbars": "807000000",
+    "percussion": "off",
+    "click": 0.08
+   }
+  }
+ ]
+}
