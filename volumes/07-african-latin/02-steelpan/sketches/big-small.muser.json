@@ -1,0 +1,55 @@
+{
+ "name": "big-small",
+ "description": "同一只高音钢鼓：最外圈的一块大的（C4），再一块最里面的小的（C6）。",
+ "tempo": 60,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -3,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 1.0,
+   "size": 0.3
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "pan",
+   "instrument": "yinse:strike/jlearman/steel-drum",
+   "gain_db": 0,
+   "pan": 0.0,
+   "effects": [],
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.05
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 7,
+     "notes": [
+      {
+       "pitch": 60,
+       "start": 0.5,
+       "length": 2.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 84,
+       "start": 3.5,
+       "length": 2.6,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

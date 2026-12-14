@@ -1,0 +1,80 @@
+{
+ "name": "tuned",
+ "description": "一个音（C5）：先是泛音调准的；再把它整个移动 23 赫兹，泛音不再是整数倍（示意「没调准」）。",
+ "tempo": 60,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -3,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 1.0,
+   "size": 0.3
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "in tune",
+   "instrument": "yinse:strike/jlearman/steel-drum",
+   "gain_db": 0,
+   "pan": 0.0,
+   "effects": [],
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.05
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 7,
+     "notes": [
+      {
+       "pitch": 72,
+       "start": 0.5,
+       "length": 2.5,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "out of tune (frequency shifter)",
+   "instrument": "yinse:strike/jlearman/steel-drum",
+   "gain_db": 0,
+   "pan": 0.0,
+   "effects": [
+    {
+     "type": "frequency_shifter",
+     "shift_hz": 23,
+     "mix": 0.55
+    }
+   ],
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.05
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 7,
+     "notes": [
+      {
+       "pitch": 72,
+       "start": 3.5,
+       "length": 2.5,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

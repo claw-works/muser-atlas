@@ -1,0 +1,133 @@
+{
+ "name": "fifths",
+ "description": "按四度五度圈走一圈：C G D A E B F# C# G# D# A# F，再敲一个 C 大三和弦。",
+ "tempo": 120,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -3,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 1.0,
+   "size": 0.3
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "pan",
+   "instrument": "yinse:strike/jlearman/steel-drum",
+   "gain_db": 0,
+   "pan": 0.0,
+   "effects": [],
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.05
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 17,
+     "notes": [
+      {
+       "pitch": 60,
+       "start": 0,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 67,
+       "start": 1,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 62,
+       "start": 2,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 69,
+       "start": 3,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 64,
+       "start": 4,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 71,
+       "start": 5,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 66,
+       "start": 6,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 61,
+       "start": 7,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 68,
+       "start": 8,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 63,
+       "start": 9,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 70,
+       "start": 10,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 65,
+       "start": 11,
+       "length": 0.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 60,
+       "start": 12.5,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 64,
+       "start": 12.56,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 67,
+       "start": 12.62,
+       "length": 3.0,
+       "velocity": 0.7
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
