@@ -1,0 +1,84 @@
+{
+ "volume": "卷四 · 流行、灵魂与放克",
+ "number": 2,
+ "code": "04-02",
+ "genre": "灵魂乐",
+ "title": "本来是 B 面的那首",
+ "subtitle": "灵魂乐 Soul · 风琴和十二小节",
+ "date": "2026-12-15",
+ "intro": "一张单曲有两面，主打的歌放 A 面，B 面放一首凑数的。1962 年夏天，孟菲斯一座旧电影院改成的录音室里，一场约好的录音没录成，四个乐手随手玩出了两首曲子。凑数放在 B 面的那首，就是 Booker T. & the M.G.'s 的《Green Onions》。",
+ "illustration": {
+  "src": "organ.webp",
+  "alt": "3D 模型：一台两层键盘的家用小风琴，木头琴身，键盘上方一排黑白的拉杆，顶上一块谱架。本站用 Blender 做的示意模型，仿 Hammond M-3。"
+ },
+ "listen_title": "演示：十二小节蓝调",
+ "listen_note": "本站写的 G 调十二小节蓝调，每分钟 116 拍，摇摆的八分音符。不是《Green Onions》：调、低音和旋律都不一样。风琴是 muser 内置的拉杆风琴 organ.jazz，贝斯、吉他、鼓来自 muser-yinse。",
+ "takes": [
+  {
+   "label": "A",
+   "title": "十二个小节，三个和弦",
+   "note": "只有风琴，一小节一个和弦：G G G G | C C G G | D C G G。第九小节换到 D，就快转回来了。",
+   "audio": "sketches/bars12.mp3",
+   "project": "sketches/bars12.muser.json"
+  },
+  {
+   "label": "B",
+   "title": "一个人一个人加进来",
+   "note": "还是这十二小节：先是鼓，第 3 小节贝斯，第 5 小节风琴，第 9 小节吉他只在第二、四拍刷一下。",
+   "audio": "sketches/layers.mp3",
+   "project": "sketches/layers.muser.json"
+  }
+ ],
+ "extras_title": "视频里的其他演示",
+ "extras_note": "都是本站写的原创示意。吉他是 muser-yinse 里的平卷弦电吉他直录（karoryfer/emily-guitar-di），代替 Steve Cropper 的 Telecaster；收音机的声音是用均衡器切掉高低频、再加一点失真做的。",
+ "extras": [
+  {
+   "label": "1",
+   "title": "贝斯的低音 riff",
+   "note": "我们写的一小节低音：根音、五音、六音、降七音，跟着和弦走，四小节。",
+   "audio": "sketches/riff.mp3",
+   "project": "sketches/riff.muser.json"
+  },
+  {
+   "label": "2",
+   "title": "A 面那种：慢的一首",
+   "note": "每分钟 72 拍，风琴奏一段懒洋洋的旋律，四小节。",
+   "audio": "sketches/side-a.mp3",
+   "project": "sketches/side-a.muser.json"
+  },
+  {
+   "label": "3",
+   "title": "B 面那种：低音带着走",
+   "note": "四个人一起，低音 riff 在前面，四小节。",
+   "audio": "sketches/side-b.mp3",
+   "project": "sketches/side-b.muser.json"
+  },
+  {
+   "label": "4",
+   "title": "从一台小收音机里听",
+   "note": "同一段「B 面」，只留中频，加一点失真。",
+   "audio": "sketches/radio.mp3",
+   "project": "sketches/radio.muser.json"
+  },
+  {
+   "label": "5",
+   "title": "四个人一起",
+   "note": "两圈十二小节：第一圈是律动，第二圈风琴在上面奏一段旋律。",
+   "audio": "sketches/full.mp3",
+   "project": "sketches/full.muser.json"
+  }
+ ],
+ "bgm": {
+  "title": "本集配乐",
+  "note": "降 E 大调的慢灵魂乐铺底，约每分钟 68 拍：抒情风琴 organ.ballad 铺和弦，贝斯在第一、三拍，很轻的鼓。本站写的，约 6 分 40 秒。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>。",
+  "project": "music/bgm.muser.json",
+  "install": "muser yinse install pluck/karoryfer/darkblack-bass kit/cloudbeer/acoustic-drums"
+ },
+ "muser_prompt": "请用 muser 写两圈十二小节蓝调，A 大调，每分钟 112 拍，摇摆 60%。\n\n鼓 yinse:kit/cloudbeer/acoustic-drums：踩镲每拍和后半拍，二、四拍军鼓；贝斯 yinse:pluck/karoryfer/darkblack-bass 奏一条自己编的两小节低音 riff，跟着和弦移；风琴 organ.jazz 在弱拍上短促地按和弦；电吉他 yinse:pluck/karoryfer/emily-guitar-di 只在第二、四拍刷一下。第二圈让风琴在上面即兴一段旋律。不要模仿任何现成的曲子。\n\n校验、导出 WAV。",
+ "video_note": "从一张单曲的两面讲起：Stax 录音室所在的旧电影院、1962 年夏天那个没录成的星期天、十二小节蓝调，鼓、贝斯、风琴、吉他一个一个加进来；再讲 A 面和 B 面，电台主持人一连放了四遍，公司把它改成 A 面重发。风琴、唱片和收音机是我们在 Blender 里做的 3D 模型。视频按故事讲，出处在下面的文章里。6 分 54 秒。",
+ "credits": [
+  "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Green_Onions\">Green Onions</a>」「<a href=\"https://en.wikipedia.org/wiki/Booker_T._%26_the_M.G.%27s\">Booker T. &amp; the M.G.'s</a>」「<a href=\"https://en.wikipedia.org/wiki/Stax_Records\">Stax Records</a>」。本站转述。",
+  "3D：风琴、唱片、收音机是本站用 Blender 做的示意模型。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
+  "示例与配乐：本站写的，muser 渲染；风琴 muser 内置 organ.jazz、organ.ballad；贝斯、吉他 muser-yinse Karoryfer（CC0），鼓 muser-yinse kit/cloudbeer/acoustic-drums（Apache-2.0）。"
+ ]
+}
