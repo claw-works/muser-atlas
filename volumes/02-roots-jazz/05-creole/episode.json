@@ -5,7 +5,7 @@
   "genre": "早期爵士",
   "title": "站到墙角去的第二把号",
   "subtitle": "早期爵士 Early Jazz · 弱音器",
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "intro": "1923 年 4 月，King Oliver 的乐队去印第安纳录音，第二把短号是 21 岁的路易斯·阿姆斯特朗。那时没有麦克风，也没有推子：阿姆斯特朗吹得太响，被安排到了十五英尺外的墙角。",
   "illustration": {
     "src": "train.webp",
@@ -94,5 +94,45 @@
     "故事：<a href=\"https://en.wikipedia.org/wiki/Louis_Armstrong\">英文维基「Louis Armstrong」</a>（引 Laurence Bergreen, Louis Armstrong: An Extravagant Life, 1997, pp. 213–218），<a href=\"https://en.wikipedia.org/wiki/King_Oliver\">「King Oliver」</a>，<a href=\"https://en.wikipedia.org/wiki/Dippermouth_Blues\">「Dippermouth Blues」</a>（引 Thomas Brothers 2014），「Lil Hardin Armstrong」。均为本站转述。速度、摇摆和两段独奏的比对是本站量的。",
     "插画：本站用 Qwen Image 2.1 生成的墨线示意图（火车车厢、录音室、弱音器、两张唱片、舞厅）。视频里的场景插画同此；角色的 1923 年乐队装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
     "声音：小号（开放、直筒弱音器、harmon 弱音器）、单簧管、长号、打击乐来自 muser-yinse 的 VSCO 2 CE，立式钢琴来自 Meta Open Sound，六弦班卓琴（guitar banjo）来自 itsclipping 的 ganjo（都是 CC0）。"
-  ]
+  ],
+  "duration": "7:02",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "1923 年的一张唱片"
+    ],
+    [
+      58,
+      "站到墙角去"
+    ],
+    [
+      160,
+      "奥利弗和阿姆斯特朗"
+    ],
+    [
+      193,
+      "弱音器"
+    ],
+    [
+      256,
+      "同一段独奏吹了两遍"
+    ],
+    [
+      337,
+      "一支七人乐队"
+    ],
+    [
+      410,
+      "片尾"
+    ]
+  ],
+  "bilibili_url": "https://www.bilibili.com/video/BV1PHUPzsEuP"
 }
