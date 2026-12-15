@@ -1,0 +1,33 @@
+{
+ "name": "break",
+ "description": "原创示意，不是哪一张老唱片：我们写的一首放克，E 小调，每分钟 108 拍。只要中间那四小节鼓：从 record.wav 里切出来（先渲 record.muser.json）。",
+ "tempo": 108,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -2,
+ "master_effects": [
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "turntable A",
+   "instrument": "audio",
+   "pan": 0,
+   "clips": [
+    {
+     "start": 0,
+     "length": 16,
+     "audio": {
+      "file": "record.wav",
+      "offset": 8.8889
+     }
+    }
+   ]
+  }
+ ]
+}
