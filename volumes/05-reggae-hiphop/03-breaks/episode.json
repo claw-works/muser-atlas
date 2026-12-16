@@ -12,7 +12,7 @@
   "alt": "3D 模型：折叠桌上两台唱机，中间一个小混音盒，两张标签一样的唱片，标签上贴着一条胶布；左边一只高高的音箱，右边一箱唱片。本站用 Blender 做的示意模型。"
  },
  "listen_title": "演示：把 break 接下去",
- "listen_note": "本站写的一张「唱片」：一首 E 小调的放克，每分钟 108 拍，中间四小节只剩鼓和邦戈鼓。后面几段都是 muser 的音频轨：把渲染出来的 record.wav 按秒切开（clip 的 <code>audio.offset</code>），摆在两条「唱机」轨上。先渲 record.muser.json 得到 record.wav，再渲别的工程。",
+ "listen_note": "本站写的一张「唱片」：一首 E 小调的放克，每分钟 108 拍，中间四小节只剩鼓和邦戈鼓。后面几段都是 muser 的音频轨：把渲染出来的 record.wav 按秒切开（clip 的 audio.offset），摆在两条「唱机」轨上。先渲 record.muser.json 得到 record.wav，再渲别的工程。",
  "takes": [
   {
    "label": "A",
