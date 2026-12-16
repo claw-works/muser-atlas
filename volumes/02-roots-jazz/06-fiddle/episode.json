@@ -5,7 +5,7 @@
   "genre": "老时代乡村音乐",
   "title": "你会拉第二段吗",
   "subtitle": "老时代乡村音乐 Old-Time · 小提琴曲",
-  "date": "2026-12-12",
+  "date": "2026-12-16",
   "intro": "1863 年的一本小歌本里，阿肯色山里的老人只会拉一首小提琴舞曲的第一段，一遍又一遍。1922 年，两个小提琴手穿着牛仔装去敲纽约 Victor 公司的门，录下了这首《Arkansaw Traveler》。",
   "illustration": {
     "src": "cabin.webp",
@@ -82,5 +82,49 @@
     "故事：Wayne Erbsen 为美国国会图书馆国家录音名录写的介绍 <a href=\"https://www.loc.gov/static/programs/national-recording-preservation-board/documents/ArkansawTraveler.pdf\">“Arkansaw Traveler” and “Sallie Gooden”——Eck Robertson (1922)</a>；<a href=\"https://tunearch.org/wiki/Annotation:Sally_Goodin\">The Traditional Tune Archive「Sally Goodin」</a>；<a href=\"https://en.wikipedia.org/wiki/Eck_Robertson\">英文维基「Eck Robertson」</a>「The Arkansas Traveler (song)」。均为本站转述。速度、反拍和第二段的位置是本站量的。",
     "插画：本站用 Qwen Image 2.1 生成的墨线示意图（小木屋、旧歌本、录音室、小镇比赛台、门廊）。视频里的场景插画同此；角色的 1922 年小提琴手装由 Qwen 改图生成，动作是 MiniMax H3 生成的视频做成的帧动画。",
     "声音：独奏小提琴来自 muser-yinse 的 VSCO 2 CE，六弦班卓琴（guitar banjo）来自 itsclipping，钢弦吉他来自 Meta Open Sound，口琴来自 VCSL（都是 CC0）。"
-  ]
+  ],
+  "duration": "7:25",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "只会第一段的老人"
+    ],
+    [
+      55,
+      "1863 年的歌本：一问一答"
+    ],
+    [
+      98,
+      "第二段"
+    ],
+    [
+      166,
+      "1922 年，两个小提琴手去敲 Victor 的门"
+    ],
+    [
+      246,
+      "《Sallie Gooden》：十三种拉法"
+    ],
+    [
+      315,
+      "空弦"
+    ],
+    [
+      366,
+      "两段都拉完"
+    ],
+    [
+      433,
+      "片尾"
+    ]
+  ],
+  "bilibili_url": "https://www.bilibili.com/video/BV1HFUGzrEGf"
 }
