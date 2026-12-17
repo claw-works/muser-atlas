@@ -30,7 +30,7 @@
   }
  ],
  "extras_title": "视频里的其他演示",
- "extras_note": "都是本站写的。对比用的真鼓是 muser-yinse 的 <code>kit/cloudbeer/acoustic-drums</code>（Apache-2.0）。",
+ "extras_note": "都是本站写的。对比用的真鼓是 muser-yinse 的 <code>kit/cloudbeer/acoustic-drums</code>（Apache-2.0）。 底鼓单独一条轨，加了磁带饱和和一点过载：808 的底鼓几乎全在 100 Hz 以下，手机和笔记本的喇叭放不出来。",
  "extras": [
   {
    "label": "1",

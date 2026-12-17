@@ -17,9 +17,31 @@
   {
    "name": "long kick, tune +0",
    "instrument": "yinse:drum/cloudbeer/808",
-   "gain_db": 0,
+   "gain_db": 16.0,
    "pan": 0,
-   "effects": [],
+   "effects": [
+    {
+     "type": "tape",
+     "drive_db": 20,
+     "wow_cents": 0,
+     "flutter_cents": 0
+    },
+    {
+     "type": "distortion",
+     "mode": "overdrive",
+     "drive_db": 12,
+     "low_cut_hz": 20,
+     "tone_hz": 3000,
+     "mix": 0.5
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 140,
+     "gain_db": 4,
+     "q": 0.8
+    }
+   ],
    "clips": [
     {
      "start": 0,
@@ -58,9 +80,31 @@
   {
    "name": "long kick, tune +3",
    "instrument": "yinse:drum/cloudbeer/808",
-   "gain_db": 0,
+   "gain_db": 16.0,
    "pan": 0,
-   "effects": [],
+   "effects": [
+    {
+     "type": "tape",
+     "drive_db": 20,
+     "wow_cents": 0,
+     "flutter_cents": 0
+    },
+    {
+     "type": "distortion",
+     "mode": "overdrive",
+     "drive_db": 12,
+     "low_cut_hz": 20,
+     "tone_hz": 3000,
+     "mix": 0.5
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 140,
+     "gain_db": 4,
+     "q": 0.8
+    }
+   ],
    "clips": [
     {
      "start": 0,
@@ -93,9 +137,31 @@
   {
    "name": "long kick, tune +5",
    "instrument": "yinse:drum/cloudbeer/808",
-   "gain_db": 0,
+   "gain_db": 16.0,
    "pan": 0,
-   "effects": [],
+   "effects": [
+    {
+     "type": "tape",
+     "drive_db": 20,
+     "wow_cents": 0,
+     "flutter_cents": 0
+    },
+    {
+     "type": "distortion",
+     "mode": "overdrive",
+     "drive_db": 12,
+     "low_cut_hz": 20,
+     "tone_hz": 3000,
+     "mix": 0.5
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 140,
+     "gain_db": 4,
+     "q": 0.8
+    }
+   ],
    "clips": [
     {
      "start": 0,
@@ -382,7 +448,7 @@
    "name": "808 bass",
    "instrument": "yinse:synth/cloudbeer/808-bass",
    "gain_db": -2,
-   "pan": 0.0,
+   "pan": 0,
    "effects": [],
    "clips": [
     {
@@ -427,7 +493,10 @@
       }
      ]
     }
-   ]
+   ],
+   "instrument_params": {
+    "dirt": 0.6
+   }
   }
  ]
 }

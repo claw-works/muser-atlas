@@ -17,9 +17,31 @@
   {
    "name": "kick, decay x1",
    "instrument": "yinse:drum/cloudbeer/808",
-   "gain_db": 0.0,
-   "pan": 0.0,
-   "effects": [],
+   "gain_db": 16.0,
+   "pan": 0,
+   "effects": [
+    {
+     "type": "tape",
+     "drive_db": 20,
+     "wow_cents": 0,
+     "flutter_cents": 0
+    },
+    {
+     "type": "distortion",
+     "mode": "overdrive",
+     "drive_db": 12,
+     "low_cut_hz": 20,
+     "tone_hz": 3000,
+     "mix": 0.5
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 140,
+     "gain_db": 4,
+     "q": 0.8
+    }
+   ],
    "clips": [
     {
      "start": 0,
@@ -45,9 +67,31 @@
   {
    "name": "kick, decay x3",
    "instrument": "yinse:drum/cloudbeer/808",
-   "gain_db": 0.0,
-   "pan": 0.0,
-   "effects": [],
+   "gain_db": 16.0,
+   "pan": 0,
+   "effects": [
+    {
+     "type": "tape",
+     "drive_db": 20,
+     "wow_cents": 0,
+     "flutter_cents": 0
+    },
+    {
+     "type": "distortion",
+     "mode": "overdrive",
+     "drive_db": 12,
+     "low_cut_hz": 20,
+     "tone_hz": 3000,
+     "mix": 0.5
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 140,
+     "gain_db": 4,
+     "q": 0.8
+    }
+   ],
    "clips": [
     {
      "start": 0,
@@ -73,9 +117,31 @@
   {
    "name": "kick, decay x8",
    "instrument": "yinse:drum/cloudbeer/808",
-   "gain_db": 0.0,
-   "pan": 0.0,
-   "effects": [],
+   "gain_db": 16.0,
+   "pan": 0,
+   "effects": [
+    {
+     "type": "tape",
+     "drive_db": 20,
+     "wow_cents": 0,
+     "flutter_cents": 0
+    },
+    {
+     "type": "distortion",
+     "mode": "overdrive",
+     "drive_db": 12,
+     "low_cut_hz": 20,
+     "tone_hz": 3000,
+     "mix": 0.5
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 140,
+     "gain_db": 4,
+     "q": 0.8
+    }
+   ],
    "clips": [
     {
      "start": 0,
