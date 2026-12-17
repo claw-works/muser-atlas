@@ -1,0 +1,78 @@
+{
+ "volume": "卷一 · 世界古典与传统源流",
+ "number": 9,
+ "code": "01-09",
+ "genre": "甘美兰",
+ "title": "按锣来数",
+ "subtitle": "甘美兰 Gamelan · 一圈一圈的锣",
+ "date": "2026-12-17",
+ "intro": "1889 年巴黎世界博览会，铁塔刚建好，旁边有一座「爪哇村」，一支甘美兰乐队每天给舞蹈伴奏。27 岁的德彪西去听了，二十多年后还写道：爪哇音乐里有一种对位，比起来，帕莱斯特里纳的只是小孩子的游戏。甘美兰的一首音乐有多长，要按锣来数。",
+ "illustration": {
+  "src": "gamelan.webp",
+  "alt": "3D 模型：一套甘美兰，红漆木架上挂着一面大锣和两面吊锣，前面一排铜键的萨隆、一排小铜锅的博南和一只鼓。本站用 Sculta 建模、Blender 渲染的示意模型。"
+ },
+ "listen_title": "演示：按锣来数",
+ "listen_note": "本站写的一首 lancaran 形式的小曲，slendro（五声），每分钟 104 拍，一圈 16 拍。音色是 muser-yinse 里的一套中爪哇甘美兰（葡萄牙波尔图音乐之家的 Virtual Gamelan 采样，Artistic-2.0），每件乐器按它自己量出来的音高发音，不是十二平均律。",
+ "takes": [
+  {
+   "label": "A",
+   "title": "一层一层加上去",
+   "note": "第一圈只有报时小锣（kethuk），第二圈加坐锣（kenong），第三圈加吊锣（kempul），第四圈最后一拍是大锣（gong ageng）。",
+   "audio": "sketches/cycle.mp3",
+   "project": "sketches/cycle.muser.json"
+  },
+  {
+   "label": "B",
+   "title": "全套四圈",
+   "note": "鼓（kendhang）领着，萨隆奏骨架，博南、小萨隆加花，根德尔在下面，最后一下大锣。",
+   "audio": "sketches/full.mp3",
+   "project": "sketches/full.muser.json"
+  }
+ ],
+ "extras_title": "视频里的其他演示",
+ "extras_note": "都是本站写的。加花（博南一拍两下、小萨隆每个音敲两遍）是简化的写法，不是真正的 <i>mipil</i>、<i>imbal</i>。",
+ "extras": [
+  {
+   "label": "1",
+   "title": "大锣敲一下",
+   "note": "gong ageng，一下。",
+   "audio": "sketches/gong.mp3",
+   "project": "sketches/gong.muser.json"
+  },
+  {
+   "label": "2",
+   "title": "五个音，和钢琴对不上",
+   "note": "钢琴 C D F G A C，萨隆 1 2 3 5 6 1，再每对一起。这套萨隆比钢琴：1 −4 音分，2 +48，3 −30，5 +27，6 +49。",
+   "audio": "sketches/tuning.mp3",
+   "project": "sketches/tuning.muser.json"
+  },
+  {
+   "label": "3",
+   "title": "骨干旋律",
+   "note": "萨隆和大萨隆一拍一个音：3 5 3 2 | 5 6 5 3 | 6 1 6 5 | 3 5 3 6，下面是锣。",
+   "audio": "sketches/balungan.mp3",
+   "project": "sketches/balungan.muser.json"
+  },
+  {
+   "label": "4",
+   "title": "加花",
+   "note": "同一条骨架，加上博南和小萨隆。",
+   "audio": "sketches/bonang.mp3",
+   "project": "sketches/bonang.muser.json"
+  }
+ ],
+ "bgm": {
+  "title": "本集配乐",
+  "note": "pélog（七声那一套）的慢铺底，每分钟约 59 拍：根德尔奏一个四音的小句子，偶尔甘邦木琴回应，每四小节一下吊锣，每十六小节一下大锣。调律和速度特意和演示分开。本站写的，约 6 分 40 秒。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>。",
+  "project": "music/bgm.muser.json",
+  "install": "muser yinse install strike/cdm/gender-barung-pelog strike/cdm/gambang-pelog strike/cdm/kempul-pelog kit/cdm/gamelan-percussion"
+ },
+ "muser_prompt": "请用 muser 写一首两圈的 lancaran（一圈 16 拍），slendro，每分钟 96 拍。\n\n先看 muser-yinse 里 strike/cdm/saron-barung-slendro、kenong-slendro、kempul-slendro 的 meta.json，找出 1 2 3 5 6 各在哪个键上。报时小锣用 yinse:kit/cdm/gamelan-percussion 的 50 号键，在每圈的第 1、3、5……15 拍；坐锣在第 4、8、12、16 拍；吊锣在第 6、10、14 拍；大锣（36 号键）在第 16 拍。萨隆一拍一个音，奏一条你自己写的骨干旋律，每四个音一组，落音和坐锣对上。不要照抄现成的曲子。\n\n校验、导出 WAV。",
+ "video_note": "从一下大锣讲起：1889 年巴黎世博会的爪哇村、给舞蹈伴奏的甘美兰乐队、去听的德彪西；再用一套我们用 Sculta 建模、Blender 渲染的 3D 甘美兰，听五个音和钢琴怎么对不上，按锣来数一圈 16 拍，萨隆的骨架和博南的加花；最后是德彪西 1895 年的信和 1913 年的文章。视频按故事讲，出处在下面的文章里。6 分 52 秒。",
+ "credits": [
+  "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Exposition_Universelle_(1889)\">Exposition Universelle (1889)</a>」「<a href=\"https://en.wikipedia.org/wiki/Gamelan\">Gamelan</a>」「<a href=\"https://en.wikipedia.org/wiki/Colotomy\">Colotomy</a>」「<a href=\"https://en.wikipedia.org/wiki/Slendro\">Slendro</a>」；<a href=\"http://gamelan.free.fr/1889_mus.htm\">gamelan.free.fr</a>（Tiersot 1889 的记述，德彪西的信和文章）。本站转述。",
+  "原件：1889 年爪哇村的照片，<a href=\"https://lccn.loc.gov/94500850\">美国国会图书馆</a>（公有领域）；巴黎卡纳瓦莱博物馆（CC0）。",
+  "3D：甘美兰是本站用 Sculta 建模、Blender 渲染的示意模型。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
+  "示例与配乐：本站写的，muser 渲染；甘美兰音色 muser-yinse strike/cdm、kit/cdm，来自 Digitopia - Casa da Música (Porto) 的 Virtual Gamelan（Artistic-2.0）；钢琴 VCSL（CC0）。"
+ ]
+}

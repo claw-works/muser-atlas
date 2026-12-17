@@ -1,0 +1,204 @@
+{
+ "name": "tuning",
+ "description": "原创示意，不是哪一首甘美兰曲子：我们写的一首 lancaran 形式的小曲，slendro（五声），每分钟 72 拍。钢琴的 C D F G A C，再是萨隆的 1 2 3 5 6 1，再每对一起：差得多的那一对会「打架」。",
+ "tempo": 72,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -2,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18,
+   "decay_seconds": 2.2,
+   "size": 0.7
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "piano",
+   "instrument": "yinse:strike/vcsl/grand-piano-steinway",
+   "gain_db": -3,
+   "pan": -0.2,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 28,
+     "notes": [
+      {
+       "pitch": 72,
+       "start": 0,
+       "length": 0.95,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 74,
+       "start": 1,
+       "length": 0.95,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 77,
+       "start": 2,
+       "length": 0.95,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 79,
+       "start": 3,
+       "length": 0.95,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 81,
+       "start": 4,
+       "length": 0.95,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 84,
+       "start": 5,
+       "length": 0.95,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 72,
+       "start": 14,
+       "length": 1.9,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 74,
+       "start": 16,
+       "length": 1.9,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 77,
+       "start": 18,
+       "length": 1.9,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 79,
+       "start": 20,
+       "length": 1.9,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 81,
+       "start": 22,
+       "length": 1.9,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 84,
+       "start": 24,
+       "length": 1.9,
+       "velocity": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "saron barung",
+   "instrument": "yinse:strike/cdm/saron-barung-slendro",
+   "gain_db": 0,
+   "pan": 0.2,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 28,
+     "notes": [
+      {
+       "pitch": 72,
+       "start": 7,
+       "length": 0.95,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 8,
+       "length": 0.95,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 77,
+       "start": 9,
+       "length": 0.95,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 79,
+       "start": 10,
+       "length": 0.95,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 81,
+       "start": 11,
+       "length": 0.95,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 84,
+       "start": 12,
+       "length": 0.95,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 72,
+       "start": 14,
+       "length": 1.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 74,
+       "start": 16,
+       "length": 1.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 77,
+       "start": 18,
+       "length": 1.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 79,
+       "start": 20,
+       "length": 1.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 81,
+       "start": 22,
+       "length": 1.9,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 84,
+       "start": 24,
+       "length": 1.9,
+       "velocity": 0.7
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

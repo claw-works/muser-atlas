@@ -1,0 +1,384 @@
+{
+ "name": "cycle",
+ "description": "原创示意，不是哪一首甘美兰曲子：我们写的一首 lancaran 形式的小曲，slendro（五声），每分钟 104 拍。一圈 16 拍，一层一层加：报时小锣（kethuk），再加坐锣（kenong），再加吊锣（kempul），最后大锣。",
+ "tempo": 104,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -2,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18,
+   "decay_seconds": 2.2,
+   "size": 0.7
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "kethuk / gong",
+   "instrument": "yinse:kit/cdm/gamelan-percussion",
+   "gain_db": 4,
+   "pan": 0.0,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 72,
+     "notes": [
+      {
+       "pitch": 50,
+       "start": 0,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 2,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 4,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 6,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 8,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 10,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 12,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 14,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 16,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 18,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 20,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 22,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 24,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 26,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 28,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 30,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 32,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 34,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 36,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 38,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 40,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 42,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 44,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 46,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 48,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 50,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 52,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 54,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 56,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 58,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 60,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 62,
+       "length": 0.4,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 36,
+       "start": 63,
+       "length": 8.0,
+       "velocity": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "kenong",
+   "instrument": "yinse:strike/cdm/kenong-slendro",
+   "gain_db": -1,
+   "pan": 0.15,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 72,
+     "notes": [
+      {
+       "pitch": 62,
+       "start": 19,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 65,
+       "start": 23,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 67,
+       "start": 27,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 69,
+       "start": 31,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 62,
+       "start": 35,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 65,
+       "start": 39,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 67,
+       "start": 43,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 69,
+       "start": 47,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 62,
+       "start": 51,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 65,
+       "start": 55,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 67,
+       "start": 59,
+       "length": 3.0,
+       "velocity": 0.7
+      },
+      {
+       "pitch": 69,
+       "start": 63,
+       "length": 3.0,
+       "velocity": 0.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "kempul",
+   "instrument": "yinse:strike/cdm/kempul-slendro",
+   "gain_db": 0,
+   "pan": -0.15,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 72,
+     "notes": [
+      {
+       "pitch": 57,
+       "start": 37,
+       "length": 2.0,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 48,
+       "start": 41,
+       "length": 2.0,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 55,
+       "start": 45,
+       "length": 2.0,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 57,
+       "start": 53,
+       "length": 2.0,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 48,
+       "start": 57,
+       "length": 2.0,
+       "velocity": 0.72
+      },
+      {
+       "pitch": 55,
+       "start": 61,
+       "length": 2.0,
+       "velocity": 0.72
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

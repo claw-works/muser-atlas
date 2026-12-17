@@ -1,0 +1,48 @@
+{
+ "name": "gong",
+ "description": "原创示意，不是哪一首甘美兰曲子：我们写的一首 lancaran 形式的小曲，slendro（五声），每分钟 104 拍。大锣敲一下。",
+ "tempo": 104,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -2,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18,
+   "decay_seconds": 2.2,
+   "size": 0.7
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "gong ageng",
+   "instrument": "yinse:kit/cdm/gamelan-percussion",
+   "gain_db": 0.0,
+   "pan": 0.0,
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   },
+   "clips": [
+    {
+     "start": 0,
+     "length": 12,
+     "notes": [
+      {
+       "pitch": 36,
+       "start": 0,
+       "length": 10,
+       "velocity": 0.9
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
