@@ -1,0 +1,102 @@
+{
+ "name": "kick",
+ "description": "原创示意，不是哪一首歌：我们写的节奏，G 小调，每分钟 120 拍；鼓声是 muser-yinse 的 808 鼓机（合成配方）。底鼓敲三下：原样，衰减拉到 3 倍，拉到 8 倍。",
+ "tempo": 120,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -2,
+ "master_effects": [
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "kick, decay x1",
+   "instrument": "yinse:drum/cloudbeer/808",
+   "gain_db": 0.0,
+   "pan": 0.0,
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 16,
+     "notes": [
+      {
+       "pitch": 36,
+       "start": 0,
+       "length": 1,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 2,
+    "velocity": 0.03
+   },
+   "instrument_params": {
+    "kick.decay": 1
+   }
+  },
+  {
+   "name": "kick, decay x3",
+   "instrument": "yinse:drum/cloudbeer/808",
+   "gain_db": 0.0,
+   "pan": 0.0,
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 16,
+     "notes": [
+      {
+       "pitch": 36,
+       "start": 4,
+       "length": 1,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 2,
+    "velocity": 0.03
+   },
+   "instrument_params": {
+    "kick.decay": 3
+   }
+  },
+  {
+   "name": "kick, decay x8",
+   "instrument": "yinse:drum/cloudbeer/808",
+   "gain_db": 0.0,
+   "pan": 0.0,
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 16,
+     "notes": [
+      {
+       "pitch": 36,
+       "start": 8,
+       "length": 1,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 2,
+    "velocity": 0.03
+   },
+   "instrument_params": {
+    "kick.decay": 8
+   }
+  }
+ ]
+}

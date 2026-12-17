@@ -1,0 +1,464 @@
+{
+ "name": "real",
+ "description": "原创示意，不是哪一首歌：我们写的节奏，G 小调，每分钟 120 拍；鼓声是 muser-yinse 的 808 鼓机（合成配方）。同一个节奏：前两小节是真鼓的录音（套鼓），后两小节是 808。",
+ "tempo": 120,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -2,
+ "master_effects": [
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "acoustic kit",
+   "instrument": "yinse:kit/cloudbeer/acoustic-drums",
+   "gain_db": -1,
+   "pan": 0.0,
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 16,
+     "notes": [
+      {
+       "pitch": 36,
+       "start": 0.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 36,
+       "start": 1.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 36,
+       "start": 2.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 36,
+       "start": 4.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 36,
+       "start": 5.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 36,
+       "start": 6.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 38,
+       "start": 1.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 38,
+       "start": 3.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 38,
+       "start": 5.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 38,
+       "start": 7.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 0.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 0.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 1.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 1.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 2.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 2.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 3.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 4.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 4.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 5.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 5.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 6.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 6.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 7.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 46,
+       "start": 3.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 46,
+       "start": 7.5,
+       "length": 0.25,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 2,
+    "velocity": 0.03
+   }
+  },
+  {
+   "name": "808",
+   "instrument": "yinse:drum/cloudbeer/808",
+   "gain_db": 0.0,
+   "pan": 0.0,
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 16,
+     "notes": [
+      {
+       "pitch": 36,
+       "start": 8.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 36,
+       "start": 9.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 36,
+       "start": 10.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 36,
+       "start": 12.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 36,
+       "start": 13.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 36,
+       "start": 14.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 38,
+       "start": 9.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 38,
+       "start": 11.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 38,
+       "start": 13.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 38,
+       "start": 15.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 39,
+       "start": 9.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 39,
+       "start": 11.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 39,
+       "start": 11.75,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 39,
+       "start": 13.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 39,
+       "start": 15.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 39,
+       "start": 15.75,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 8.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 8.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 9.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 9.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 10.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 10.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 11.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 12.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 12.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 13.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 13.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 14.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 14.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 42,
+       "start": 15.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 46,
+       "start": 11.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 46,
+       "start": 15.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 56,
+       "start": 8.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 56,
+       "start": 10.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 56,
+       "start": 10.75,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 56,
+       "start": 12.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 56,
+       "start": 14.0,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 56,
+       "start": 14.75,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 63,
+       "start": 9.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 63,
+       "start": 11.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 63,
+       "start": 13.5,
+       "length": 0.25,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 63,
+       "start": 15.5,
+       "length": 0.25,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 2,
+    "velocity": 0.03
+   }
+  }
+ ]
+}
