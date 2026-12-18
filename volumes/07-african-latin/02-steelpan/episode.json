@@ -1,84 +1,128 @@
 {
- "volume": "卷七 · 非洲与拉丁",
- "number": 2,
- "code": "07-02",
- "genre": "钢鼓",
- "title": "一只油桶上的音阶",
- "subtitle": "钢鼓 Steelpan · 敲出来的音",
- "date": "2026-12-14",
- "intro": "钢鼓是 20 世纪才发明的乐器，从「不许敲鼓」一步步变出来：特立尼达的狂欢节上，人们先敲竹筒，再敲刹车鼓、饼干桶，最后把装石油的油桶砸成一只碗，一块块敲出音来。1951 年，全用油桶做的乐队 TASPO 去了伦敦。",
- "illustration": {
-  "src": "pan.webp",
-  "alt": "3D 模型：一只高音钢鼓，碗面上一圈圈鼓起的音区，两根橡胶头的鼓棒，旁边一只红油桶。本站用 Blender 做的示意模型。"
- },
- "listen_title": "演示：越大的一块，音越低",
- "listen_note": "同一只高音钢鼓（muser-yinse 的 strike/jlearman/steel-drum，C 调，Unlicense）。先敲最外圈的一块大的（C4），再敲最里面的一块小的（C6）。视频里的 3D 敲击和这两下同时。",
- "takes": [
-  {
-   "label": "A",
-   "title": "外圈的大块，里圈的小块",
-   "note": "C4，然后 C6，每分钟 60 拍。",
-   "audio": "sketches/big-small.mp3",
-   "project": "sketches/big-small.muser.json"
+  "volume": "卷七 · 非洲与拉丁",
+  "number": 2,
+  "code": "07-02",
+  "genre": "钢鼓",
+  "title": "一只油桶上的音阶",
+  "subtitle": "钢鼓 Steelpan · 敲出来的音",
+  "date": "2026-12-18",
+  "intro": "钢鼓是 20 世纪才发明的乐器，从「不许敲鼓」一步步变出来：特立尼达的狂欢节上，人们先敲竹筒，再敲刹车鼓、饼干桶，最后把装石油的油桶砸成一只碗，一块块敲出音来。1951 年，全用油桶做的乐队 TASPO 去了伦敦。",
+  "illustration": {
+    "src": "pan.webp",
+    "alt": "3D 模型：一只高音钢鼓，碗面上一圈圈鼓起的音区，两根橡胶头的鼓棒，旁边一只红油桶。本站用 Blender 做的示意模型。"
   },
-  {
-   "label": "B",
-   "title": "沿四度五度圈走一圈",
-   "note": "C G D A E B F# C# G# D# A# F，再敲一个 C 大三和弦。",
-   "audio": "sketches/fifths.mp3",
-   "project": "sketches/fifths.muser.json"
-  }
- ],
- "extras_title": "视频里的其他演示",
- "extras_note": "都是本站写的。竹筒乐队、刹车鼓、饼干桶 muser-yinse 里没有，用跺脚、木鼓、捂住的三角铁、沙锤、刹车鼓和大鼓凑的，是示意。中音和低音钢鼓库里也没有，是把高音钢鼓往下奏的（muser 会提示超出音域，音高是对的）。",
- "extras": [
-  {
-   "label": "1",
-   "title": "竹筒乐队（示意）",
-   "note": "八小节，每分钟 112 拍。",
-   "audio": "sketches/bamboo.mp3",
-   "project": "sketches/bamboo.muser.json"
+  "listen_title": "演示：越大的一块，音越低",
+  "listen_note": "同一只高音钢鼓（muser-yinse 的 strike/jlearman/steel-drum，C 调，Unlicense）。先敲最外圈的一块大的（C4），再敲最里面的一块小的（C6）。视频里的 3D 敲击和这两下同时。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "外圈的大块，里圈的小块",
+      "note": "C4，然后 C6，每分钟 60 拍。",
+      "audio": "sketches/big-small.mp3",
+      "project": "sketches/big-small.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "沿四度五度圈走一圈",
+      "note": "C G D A E B F# C# G# D# A# F，再敲一个 C 大三和弦。",
+      "audio": "sketches/fifths.mp3",
+      "project": "sketches/fifths.muser.json"
+    }
+  ],
+  "extras_title": "视频里的其他演示",
+  "extras_note": "都是本站写的。竹筒乐队、刹车鼓、饼干桶 muser-yinse 里没有，用跺脚、木鼓、捂住的三角铁、沙锤、刹车鼓和大鼓凑的，是示意。中音和低音钢鼓库里也没有，是把高音钢鼓往下奏的（muser 会提示超出音域，音高是对的）。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "竹筒乐队（示意）",
+      "note": "八小节，每分钟 112 拍。",
+      "audio": "sketches/bamboo.mp3",
+      "project": "sketches/bamboo.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "加上「铁」和「轰」",
+      "note": "刹车鼓和大鼓。",
+      "audio": "sketches/iron.mp3",
+      "project": "sketches/iron.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "只有三个音的钢鼓",
+      "note": "C、E、G 三个音奏一句。",
+      "audio": "sketches/three.mp3",
+      "project": "sketches/three.muser.json"
+    },
+    {
+      "label": "4",
+      "title": "泛音调准和不准",
+      "note": "先是原音；再整个挪 23 赫兹（frequency_shifter），泛音不再成整数倍。",
+      "audio": "sketches/tuned.mp3",
+      "project": "sketches/tuned.muser.json"
+    },
+    {
+      "label": "5",
+      "title": "一支钢鼓乐队",
+      "note": "十六小节：高音奏旋律、中音扫和弦、低音、节奏组。",
+      "audio": "sketches/band.mp3",
+      "project": "sketches/band.muser.json"
+    }
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "F 大调的慢卡利普索铺底，约每分钟 97 拍：钢鼓在反拍上奏和弦，同一只钢鼓往下奏低音，沙锤和一点刹车鼓。本站写的，约 6 分钟。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install strike/jlearman/steel-drum kit/vcsl/hand-drums kit/vcsl/orchestral-percussion"
   },
-  {
-   "label": "2",
-   "title": "加上「铁」和「轰」",
-   "note": "刹车鼓和大鼓。",
-   "audio": "sketches/iron.mp3",
-   "project": "sketches/iron.muser.json"
-  },
-  {
-   "label": "3",
-   "title": "只有三个音的钢鼓",
-   "note": "C、E、G 三个音奏一句。",
-   "audio": "sketches/three.mp3",
-   "project": "sketches/three.muser.json"
-  },
-  {
-   "label": "4",
-   "title": "泛音调准和不准",
-   "note": "先是原音；再整个挪 23 赫兹（frequency_shifter），泛音不再成整数倍。",
-   "audio": "sketches/tuned.mp3",
-   "project": "sketches/tuned.muser.json"
-  },
-  {
-   "label": "5",
-   "title": "一支钢鼓乐队",
-   "note": "十六小节：高音奏旋律、中音扫和弦、低音、节奏组。",
-   "audio": "sketches/band.mp3",
-   "project": "sketches/band.muser.json"
-  }
- ],
- "bgm": {
-  "title": "本集配乐",
-  "note": "F 大调的慢卡利普索铺底，约每分钟 97 拍：钢鼓在反拍上奏和弦，同一只钢鼓往下奏低音，沙锤和一点刹车鼓。本站写的，约 6 分钟。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>。",
-  "project": "music/bgm.muser.json",
-  "install": "muser yinse install strike/jlearman/steel-drum kit/vcsl/hand-drums kit/vcsl/orchestral-percussion"
- },
- "muser_prompt": "请用 muser 写一段 8 小节的钢鼓乐队，C 大调，每分钟 112 拍。\n\n高音钢鼓 yinse:strike/jlearman/steel-drum 奏一条卡利普索风格的旋律（切分多一点，长音用十六分音符滚奏）；同一个乐器在每拍的后半拍扫和弦（G3 到 E4 之间）；再用它往下两个八度奏低音；节奏组用 yinse:kit/vcsl/orchestral-percussion 的刹车鼓（34 号键）和 yinse:kit/vcsl/hand-drums 的沙锤（70 号键）。\n\n校验、导出 WAV。",
- "video_note": "从 1951 年伦敦的一支油桶乐队讲起，回到特立尼达：不许敲鼓以后的竹筒乐队、刹车鼓和饼干桶，约 1939 年最早的钢鼓；再用一只我们在 Blender 里做的 3D 钢鼓，看油桶怎么截短、砸成碗、敲出一块块音区，听大小两块的高低和四度五度圈；最后组一支钢鼓乐队。视频按故事讲，出处在下面的文章里。6 分 13 秒。",
- "credits": [
-  "故事：特立尼达国家图书馆 NALIS「Steelband」条目；英文维基「<a href=\"https://en.wikipedia.org/wiki/Steelpan\">Steelpan</a>」。本站转述。",
-  "3D：油桶、钢鼓、低音钢鼓是本站用 Blender 做的示意模型。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
-  "示例与配乐：本站写的，muser 渲染；钢鼓 muser-yinse strike/jlearman/steel-drum（Unlicense），打击乐 VCSL、Karoryfer（CC0）。"
- ]
+  "muser_prompt": "请用 muser 写一段 8 小节的钢鼓乐队，C 大调，每分钟 112 拍。\n\n高音钢鼓 yinse:strike/jlearman/steel-drum 奏一条卡利普索风格的旋律（切分多一点，长音用十六分音符滚奏）；同一个乐器在每拍的后半拍扫和弦（G3 到 E4 之间）；再用它往下两个八度奏低音；节奏组用 yinse:kit/vcsl/orchestral-percussion 的刹车鼓（34 号键）和 yinse:kit/vcsl/hand-drums 的沙锤（70 号键）。\n\n校验、导出 WAV。",
+  "video_note": "从 1951 年伦敦的一支油桶乐队讲起，回到特立尼达：不许敲鼓以后的竹筒乐队、刹车鼓和饼干桶，约 1939 年最早的钢鼓；再用一只我们在 Blender 里做的 3D 钢鼓，看油桶怎么截短、砸成碗、敲出一块块音区，听大小两块的高低和四度五度圈；最后组一支钢鼓乐队。视频按故事讲，出处在下面的文章里。6 分 13 秒。",
+  "credits": [
+    "故事：特立尼达国家图书馆 NALIS「Steelband」条目；英文维基「<a href=\"https://en.wikipedia.org/wiki/Steelpan\">Steelpan</a>」。本站转述。",
+    "3D：油桶、钢鼓、低音钢鼓是本站用 Blender 做的示意模型。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
+    "示例与配乐：本站写的，muser 渲染；钢鼓 muser-yinse strike/jlearman/steel-drum（Unlicense），打击乐 VCSL、Karoryfer（CC0）。"
+  ],
+  "duration": "6:13",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "1951 年的伦敦，一只空油桶"
+    ],
+    [
+      43,
+      "不许敲鼓：竹筒和铁"
+    ],
+    [
+      116,
+      "最早的钢鼓"
+    ],
+    [
+      152,
+      "截短、砸碗、敲出音区"
+    ],
+    [
+      205,
+      "四度五度圈和泛音"
+    ],
+    [
+      259,
+      "TASPO 和低音钢鼓"
+    ],
+    [
+      300,
+      "一支钢鼓乐队"
+    ],
+    [
+      361,
+      "片尾"
+    ]
+  ],
+  "bilibili_url": "https://www.bilibili.com/video/BV1g6Uez9EEn"
 }
