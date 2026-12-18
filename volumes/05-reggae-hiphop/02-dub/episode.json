@@ -1,105 +1,149 @@
 {
- "volume": "卷五 · 雷鬼与嘻哈",
- "number": 2,
- "code": "05-02",
- "genre": "达布",
- "title": "忘了推上去的人声",
- "subtitle": "Dub · 调音台当乐器",
- "date": "2026-12-14",
- "intro": "1967 年前后，金斯敦的录音棚里给音响系统刻一张只有一份的盘，人声的推子没推上去。那天晚上，舞池里的人对着没有人声的这一面一起唱。从此牙买加单曲的 B 面都是伴奏版；后来 King Tubby 在自己的小屋里，把调音台当成了乐器。",
- "illustration": {
-  "src": "desk.webp",
-  "alt": "3D 模型：一台四轨调音台，最右边人声那一路的推子拉到底、红灯亮着，旁边是磁带机和弹簧混响箱。本站用 Blender 做的示意模型。"
- },
- "listen_title": "演示：有人声的一面，没人声的一面",
- "listen_note": "一段原创的伴奏：D 大调，每分钟 76 拍，one drop 鼓（第三拍底鼓加边击），指弹贝斯，吉他在第二、四拍短切，风琴在反拍上，一支小号，人声是 muser 的合成男高音，唱我们自己写的两句英文。第二版只把人声的推子拉到底，别的一样。不是《On the Beach》，也不是任何一张唱片。",
- "takes": [
-  {
-   "label": "A",
-   "title": "全部推上去",
-   "note": "八小节，有人声：All through the night, / the night is so long. / Play me the music, / and I sing you the song.",
-   "audio": "sketches/song.mp3",
-   "project": "sketches/song.muser.json"
+  "volume": "卷五 · 雷鬼与嘻哈",
+  "number": 2,
+  "code": "05-02",
+  "genre": "达布",
+  "title": "忘了推上去的人声",
+  "subtitle": "Dub · 调音台当乐器",
+  "date": "2026-12-18",
+  "intro": "1967 年前后，金斯敦的录音棚里给音响系统刻一张只有一份的盘，人声的推子没推上去。那天晚上，舞池里的人对着没有人声的这一面一起唱。从此牙买加单曲的 B 面都是伴奏版；后来 King Tubby 在自己的小屋里，把调音台当成了乐器。",
+  "illustration": {
+    "src": "desk.webp",
+    "alt": "3D 模型：一台四轨调音台，最右边人声那一路的推子拉到底、红灯亮着，旁边是磁带机和弹簧混响箱。本站用 Blender 做的示意模型。"
   },
-  {
-   "label": "B",
-   "title": "人声的推子拉到底",
-   "note": "同样八小节，人声那一轨不出声。",
-   "audio": "sketches/version.mp3",
-   "project": "sketches/version.muser.json"
-  }
- ],
- "extras_title": "视频里的其他演示",
- "extras_note": "都用同一段伴奏。效果都是 muser 自带的：delay（time_beats 0.75、tone_hz 2500，像磁带回声越回越暗）、spring_reverb、eq 的高通（frequency 用自动化一档一档跳）。推子推拉是让音符只出现在推子推上去的那几小节。",
- "extras": [
-  {
-   "label": "1",
-   "title": "舞池跟着唱",
-   "note": "没有人声的一面，再加十二个人一起唱这段旋律（muser 合成人声 singers 12，稍微不齐）。",
-   "audio": "sketches/singalong.mp3",
-   "project": "sketches/singalong.muser.json"
+  "listen_title": "演示：有人声的一面，没人声的一面",
+  "listen_note": "一段原创的伴奏：D 大调，每分钟 76 拍，one drop 鼓（第三拍底鼓加边击），指弹贝斯，吉他在第二、四拍短切，风琴在反拍上，一支小号，人声是 muser 的合成男高音，唱我们自己写的两句英文。第二版只把人声的推子拉到底，别的一样。不是《On the Beach》，也不是任何一张唱片。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "全部推上去",
+      "note": "八小节，有人声：All through the night, / the night is so long. / Play me the music, / and I sing you the song.",
+      "audio": "sketches/song.mp3",
+      "project": "sketches/song.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "人声的推子拉到底",
+      "note": "同样八小节，人声那一轨不出声。",
+      "audio": "sketches/version.mp3",
+      "project": "sketches/version.muser.json"
+    }
+  ],
+  "extras_title": "视频里的其他演示",
+  "extras_note": "都用同一段伴奏。效果都是 muser 自带的：delay（time_beats 0.75、tone_hz 2500，像磁带回声越回越暗）、spring_reverb、eq 的高通（frequency 用自动化一档一档跳）。推子推拉是让音符只出现在推子推上去的那几小节。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "舞池跟着唱",
+      "note": "没有人声的一面，再加十二个人一起唱这段旋律（muser 合成人声 singers 12，稍微不齐）。",
+      "audio": "sketches/singalong.mp3",
+      "project": "sketches/singalong.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "推子：推进来，又拉掉",
+      "note": "只留鼓和贝斯，吉他、风琴在第 3–4、7–8 小节推回来，小号在第 6、8 小节。",
+      "audio": "sketches/drop.mp3",
+      "project": "sketches/drop.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "回声：反馈 0.3 → 0.7",
+      "note": "第 2 小节一下边击进回声（反馈 0.3），第 4、6 小节反馈 0.7，第 5 小节人声的一个字。",
+      "audio": "sketches/echo.mp3",
+      "project": "sketches/echo.muser.json"
+    },
+    {
+      "label": "4",
+      "title": "弹簧混响",
+      "note": "吉他进弹簧混响，第 3 小节一下军鼓直接打进弹簧。",
+      "audio": "sketches/spring.mp3",
+      "project": "sketches/spring.muser.json"
+    },
+    {
+      "label": "5",
+      "title": "大旋钮：高通滤波器",
+      "note": "风琴和小号，80、200、500、1200、3000、6000 赫兹，一档一档往上，最后一下拧回去。",
+      "audio": "sketches/bigknob.mp3",
+      "project": "sketches/bigknob.muser.json"
+    },
+    {
+      "label": "6",
+      "title": "第一遍混法",
+      "note": "同一份「磁带」，八小节。",
+      "audio": "sketches/dub-a.mp3",
+      "project": "sketches/dub-a.muser.json"
+    },
+    {
+      "label": "7",
+      "title": "第二遍混法",
+      "note": "同一份「磁带」，另一种推拉和回声。",
+      "audio": "sketches/dub-b.mp3",
+      "project": "sketches/dub-b.muser.json"
+    },
+    {
+      "label": "8",
+      "title": "一整段达布",
+      "note": "十六小节，视频结尾的那段。",
+      "audio": "sketches/full.mp3",
+      "project": "sketches/full.muser.json"
+    }
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "A 小调的达布铺底，每分钟约 65 拍：轻的 one drop、低音贝斯在 Am、Dm、Am、Em 上走，风琴在反拍上，偶尔一下边击打进回声；每 16 小节鼓抽掉 4 小节、风琴再抽掉 4 小节。调和速度特意和演示分开。本站写的，约 8 分钟，示例前后静音。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code>。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install kit/cloudbeer/acoustic-drums pluck/karoryfer/darkblack-bass"
   },
-  {
-   "label": "2",
-   "title": "推子：推进来，又拉掉",
-   "note": "只留鼓和贝斯，吉他、风琴在第 3–4、7–8 小节推回来，小号在第 6、8 小节。",
-   "audio": "sketches/drop.mp3",
-   "project": "sketches/drop.muser.json"
-  },
-  {
-   "label": "3",
-   "title": "回声：反馈 0.3 → 0.7",
-   "note": "第 2 小节一下边击进回声（反馈 0.3），第 4、6 小节反馈 0.7，第 5 小节人声的一个字。",
-   "audio": "sketches/echo.mp3",
-   "project": "sketches/echo.muser.json"
-  },
-  {
-   "label": "4",
-   "title": "弹簧混响",
-   "note": "吉他进弹簧混响，第 3 小节一下军鼓直接打进弹簧。",
-   "audio": "sketches/spring.mp3",
-   "project": "sketches/spring.muser.json"
-  },
-  {
-   "label": "5",
-   "title": "大旋钮：高通滤波器",
-   "note": "风琴和小号，80、200、500、1200、3000、6000 赫兹，一档一档往上，最后一下拧回去。",
-   "audio": "sketches/bigknob.mp3",
-   "project": "sketches/bigknob.muser.json"
-  },
-  {
-   "label": "6",
-   "title": "第一遍混法",
-   "note": "同一份「磁带」，八小节。",
-   "audio": "sketches/dub-a.mp3",
-   "project": "sketches/dub-a.muser.json"
-  },
-  {
-   "label": "7",
-   "title": "第二遍混法",
-   "note": "同一份「磁带」，另一种推拉和回声。",
-   "audio": "sketches/dub-b.mp3",
-   "project": "sketches/dub-b.muser.json"
-  },
-  {
-   "label": "8",
-   "title": "一整段达布",
-   "note": "十六小节，视频结尾的那段。",
-   "audio": "sketches/full.mp3",
-   "project": "sketches/full.muser.json"
-  }
- ],
- "bgm": {
-  "title": "本集配乐",
-  "note": "A 小调的达布铺底，每分钟约 65 拍：轻的 one drop、低音贝斯在 Am、Dm、Am、Em 上走，风琴在反拍上，偶尔一下边击打进回声；每 16 小节鼓抽掉 4 小节、风琴再抽掉 4 小节。调和速度特意和演示分开。本站写的，约 8 分钟，示例前后静音。这里只放工程：装好右边的乐器后，运行 <code>muser render bgm.muser.json -o bgm.mp3</code>。",
-  "project": "music/bgm.muser.json",
-  "install": "muser yinse install kit/cloudbeer/acoustic-drums pluck/karoryfer/darkblack-bass"
- },
- "muser_prompt": "请用 muser 写一段 8 小节的雷鬼伴奏，D 大调，每分钟 76 拍，one drop 鼓（第三拍底鼓加边击），贝斯一条低音旋律，吉他在第二、四拍短切，风琴在反拍上。\n\n存两个工程：一个所有轨都在；一个只留鼓和贝斯，第 3–4、7–8 小节把吉他和风琴推回来，第 2、4 小节第三拍的边击单独一轨，进 delay（time_beats 0.75，feedback 0.6，tone_hz 2500）。\n\n两个都校验、导出 WAV，告诉我第二个听起来哪里不一样。",
- "video_note": "从一张只刻一份的盘讲起：1967 年前后，金斯敦的录音棚里人声的推子没推上去，舞会上全场对着伴奏一起唱，从此单曲的 B 面都是伴奏版。再到 King Tubby 的小屋，用一台我们在 Blender 里做的 3D 调音台，一样一样加上推子、回声、弹簧混响和大旋钮，推子跟着 muser 的声音动；最后同一份「磁带」混两遍。视频按故事讲，出处在下面的文章里。8 分 10 秒。",
- "credits": [
-  "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Dub_music\">Dub music</a>」「<a href=\"https://en.wikipedia.org/wiki/King_Tubby\">King Tubby</a>」；Dumont 的「<a href=\"https://journals.openedition.org/volume/1048\">Des Versions au riddim</a>」（Volume ! 7:1，2010）；Barrow & Dalton《The Rough Guide to Reggae》（2004），经 Dumont 引。本站转述。",
-  "3D：调音台、刻片机、磁带回声、弹簧混响是本站用 Blender 做的示意模型。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
-  "示例与配乐：本站写的，muser 渲染；乐器 muser-yinse（原声套鼓 Apache-2.0，Karoryfer 贝斯和吉他、VSCO 2 CE 小号 CC0），风琴和人声是 muser 内置的。"
- ]
+  "muser_prompt": "请用 muser 写一段 8 小节的雷鬼伴奏，D 大调，每分钟 76 拍，one drop 鼓（第三拍底鼓加边击），贝斯一条低音旋律，吉他在第二、四拍短切，风琴在反拍上。\n\n存两个工程：一个所有轨都在；一个只留鼓和贝斯，第 3–4、7–8 小节把吉他和风琴推回来，第 2、4 小节第三拍的边击单独一轨，进 delay（time_beats 0.75，feedback 0.6，tone_hz 2500）。\n\n两个都校验、导出 WAV，告诉我第二个听起来哪里不一样。",
+  "video_note": "从一张只刻一份的盘讲起：1967 年前后，金斯敦的录音棚里人声的推子没推上去，舞会上全场对着伴奏一起唱，从此单曲的 B 面都是伴奏版。再到 King Tubby 的小屋，用一台我们在 Blender 里做的 3D 调音台，一样一样加上推子、回声、弹簧混响和大旋钮，推子跟着 muser 的声音动；最后同一份「磁带」混两遍。视频按故事讲，出处在下面的文章里。8 分 10 秒。",
+  "credits": [
+    "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Dub_music\">Dub music</a>」「<a href=\"https://en.wikipedia.org/wiki/King_Tubby\">King Tubby</a>」；Dumont 的「<a href=\"https://journals.openedition.org/volume/1048\">Des Versions au riddim</a>」（Volume ! 7:1，2010）；Barrow & Dalton《The Rough Guide to Reggae》（2004），经 Dumont 引。本站转述。",
+    "3D：调音台、刻片机、磁带回声、弹簧混响是本站用 Blender 做的示意模型。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
+    "示例与配乐：本站写的，muser 渲染；乐器 muser-yinse（原声套鼓 Apache-2.0，Karoryfer 贝斯和吉他、VSCO 2 CE 小号 CC0），风琴和人声是 muser 内置的。"
+  ],
+  "duration": "8:10",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "只刻一份的盘"
+    ],
+    [
+      36,
+      "人声的推子没推上去"
+    ],
+    [
+      136,
+      "一面原来的歌，一面伴奏版"
+    ],
+    [
+      160,
+      "King Tubby 的小屋"
+    ],
+    [
+      198,
+      "推子、回声、弹簧、大旋钮"
+    ],
+    [
+      325,
+      "同一份磁带混两遍"
+    ],
+    [
+      400,
+      "一整段达布"
+    ],
+    [
+      478,
+      "片尾"
+    ]
+  ],
+  "bilibili_url": "https://www.bilibili.com/video/BV1meUtzYE4j"
 }
