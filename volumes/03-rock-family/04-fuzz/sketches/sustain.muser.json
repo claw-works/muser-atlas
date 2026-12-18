@@ -1,0 +1,82 @@
+{
+ "name": "sustain",
+ "description": "原创示意，不是哪一张唱片：我们写的旋律和 riff，muser 的 distortion（fuzz）加在干净的吉他后面。同一个 A 音两下：先是干净的，再是 fuzz（30 dB），听它们各撑多久。",
+ "tempo": 90,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -2,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 1.2,
+   "size": 0.5
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "clean",
+   "instrument": "yinse:pluck/freepats/electric-guitar-di",
+   "gain_db": 0,
+   "pan": 0,
+   "effects": [
+    {
+     "type": "amp",
+     "model": "yinse:amp/freepats/clean",
+     "gain": 3
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 16,
+     "notes": [
+      {
+       "pitch": 45,
+       "start": 0,
+       "length": 7.6,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fuzz",
+   "instrument": "yinse:pluck/freepats/electric-guitar-di",
+   "gain_db": 0,
+   "pan": 0,
+   "effects": [
+    {
+     "type": "distortion",
+     "mode": "distortion",
+     "drive_db": 30,
+     "low_cut_hz": 60,
+     "tone_hz": 4500,
+     "cabinet": "guitar",
+     "mix": 1
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 16,
+     "notes": [
+      {
+       "pitch": 45,
+       "start": 8,
+       "length": 7.6,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

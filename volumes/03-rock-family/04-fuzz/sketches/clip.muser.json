@@ -1,0 +1,99 @@
+{
+ "name": "clip",
+ "description": "原创示意，不是哪一张唱片：我们写的旋律和 riff，muser 的 distortion（fuzz）加在干净的吉他后面。同一个 A 音敲四次，fuzz 一次比一次大：0、12、24、40 dB。",
+ "tempo": 90,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -2,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 1.2,
+   "size": 0.5
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "held A, fuzz up",
+   "instrument": "yinse:pluck/freepats/electric-guitar-di",
+   "gain_db": 0,
+   "pan": 0,
+   "effects": [
+    {
+     "type": "distortion",
+     "mode": "distortion",
+     "drive_db": 0,
+     "low_cut_hz": 60,
+     "tone_hz": 4500,
+     "cabinet": "guitar",
+     "mix": 1
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 16,
+     "notes": [
+      {
+       "pitch": 45,
+       "start": 0,
+       "length": 3.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 45,
+       "start": 4,
+       "length": 3.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 45,
+       "start": 8,
+       "length": 3.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 45,
+       "start": 12,
+       "length": 3.6,
+       "velocity": 0.85
+      }
+     ]
+    }
+   ],
+   "automation": [
+    {
+     "target": "effects[0]",
+     "param": "drive_db",
+     "shape": "points",
+     "curve": "step",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3.9,
+       12
+      ],
+      [
+       7.9,
+       24
+      ],
+      [
+       11.9,
+       40
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
