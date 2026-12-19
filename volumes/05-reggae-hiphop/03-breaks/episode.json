@@ -1,77 +1,121 @@
 {
- "volume": "卷五 · 雷鬼与嘻哈",
- "number": 3,
- "code": "05-03",
- "genre": "嘻哈",
- "title": "两张一样的唱片",
- "subtitle": "嘻哈 Hip-Hop · 把鼓点那一段接长",
- "date": "2026-12-15",
- "intro": "1973 年 8 月，纽约布朗克斯一栋公寓楼的活动室里，Cindy Campbell 办了一场返校舞会，请 18 岁的哥哥 Kool Herc 放唱片。他发现大家最等的，是一首歌里别的都停下、只剩鼓的那一小段，就用两台唱机、两张一样的唱片，把那一段来回接了下去。",
- "illustration": {
-  "src": "decks.webp",
-  "alt": "3D 模型：折叠桌上两台唱机，中间一个小混音盒，两张标签一样的唱片，标签上贴着一条胶布；左边一只高高的音箱，右边一箱唱片。本站用 Blender 做的示意模型。"
- },
- "listen_title": "演示：把 break 接下去",
- "listen_note": "本站写的一张「唱片」：一首 E 小调的放克，每分钟 108 拍，中间四小节只剩鼓和邦戈鼓。后面几段都是 muser 的音频轨：把渲染出来的 record.wav 按秒切开（clip 的 audio.offset），摆在两条「唱机」轨上。先渲 record.muser.json 得到 record.wav，再渲别的工程。",
- "takes": [
-  {
-   "label": "A",
-   "title": "一张「唱片」",
-   "note": "四小节乐队，四小节 break（只剩鼓），再四小节乐队。",
-   "audio": "sketches/record.mp3",
-   "project": "sketches/record.muser.json"
+  "volume": "卷五 · 雷鬼与嘻哈",
+  "number": 3,
+  "code": "05-03",
+  "genre": "嘻哈",
+  "title": "两张一样的唱片",
+  "subtitle": "嘻哈 Hip-Hop · 把鼓点那一段接长",
+  "date": "2026-12-19",
+  "intro": "1973 年 8 月，纽约布朗克斯一栋公寓楼的活动室里，Cindy Campbell 办了一场返校舞会，请 18 岁的哥哥 Kool Herc 放唱片。他发现大家最等的，是一首歌里别的都停下、只剩鼓的那一小段，就用两台唱机、两张一样的唱片，把那一段来回接了下去。",
+  "illustration": {
+    "src": "decks.webp",
+    "alt": "3D 模型：折叠桌上两台唱机，中间一个小混音盒，两张标签一样的唱片，标签上贴着一条胶布；左边一只高高的音箱，右边一箱唱片。本站用 Blender 做的示意模型。"
   },
-  {
-   "label": "B",
-   "title": "旋转木马：同一段鼓接三遍",
-   "note": "唱机 A（左）、唱机 B（右）、再回到 A，接缝在第 17 拍和第 33 拍。",
-   "audio": "sketches/merry.mp3",
-   "project": "sketches/merry.muser.json"
-  }
- ],
- "extras_title": "视频里的其他演示",
- "extras_note": "都是本站写的，切的都是上面那张「唱片」的 record.wav。",
- "extras": [
-  {
-   "label": "1",
-   "title": "只要那一段",
-   "note": "从 record.wav 里切出中间四小节的鼓，九秒。",
-   "audio": "sketches/break.mp3",
-   "project": "sketches/break.muser.json"
+  "listen_title": "演示：把 break 接下去",
+  "listen_note": "本站写的一张「唱片」：一首 E 小调的放克，每分钟 108 拍，中间四小节只剩鼓和邦戈鼓。后面几段都是 muser 的音频轨：把渲染出来的 record.wav 按秒切开（clip 的 audio.offset），摆在两条「唱机」轨上。先渲 record.muser.json 得到 record.wav，再渲别的工程。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "一张「唱片」",
+      "note": "四小节乐队，四小节 break（只剩鼓），再四小节乐队。",
+      "audio": "sketches/record.mp3",
+      "project": "sketches/record.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "旋转木马：同一段鼓接三遍",
+      "note": "唱机 A（左）、唱机 B（右）、再回到 A，接缝在第 17 拍和第 33 拍。",
+      "audio": "sketches/merry.mp3",
+      "project": "sketches/merry.muser.json"
+    }
+  ],
+  "extras_title": "视频里的其他演示",
+  "extras_note": "都是本站写的，切的都是上面那张「唱片」的 record.wav。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "只要那一段",
+      "note": "从 record.wav 里切出中间四小节的鼓，九秒。",
+      "audio": "sketches/break.mp3",
+      "project": "sketches/break.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "接坏了",
+      "note": "唱机 B 晚了半拍（0.28 秒）。",
+      "audio": "sketches/miss.mp3",
+      "project": "sketches/miss.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "采样器",
+      "note": "break 的第一小节接八遍，从第 3 小节起加一条本站写的贝斯。",
+      "audio": "sketches/loop.mp3",
+      "project": "sketches/loop.muser.json"
+    },
+    {
+      "label": "4",
+      "title": "从头来一遍",
+      "note": "唱机 A 从第 3 小节放到 break，接着 B、A、B 轮流接，第二遍起加上贝斯。",
+      "audio": "sketches/full.mp3",
+      "project": "sketches/full.muser.json"
+    }
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "A 小调的慢 boom-bap 铺底，每分钟约 88 拍：Rhodes 电钢琴铺七和弦，贝斯，很轻的鼓；每 16 小节鼓抽掉 4 小节。调和速度特意和演示分开。本站写的，约 6 分 40 秒。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install strike/jlearman/rhodes pluck/karoryfer/darkblack-bass kit/cloudbeer/acoustic-drums"
   },
-  {
-   "label": "2",
-   "title": "接坏了",
-   "note": "唱机 B 晚了半拍（0.28 秒）。",
-   "audio": "sketches/miss.mp3",
-   "project": "sketches/miss.muser.json"
-  },
-  {
-   "label": "3",
-   "title": "采样器",
-   "note": "break 的第一小节接八遍，从第 3 小节起加一条本站写的贝斯。",
-   "audio": "sketches/loop.mp3",
-   "project": "sketches/loop.muser.json"
-  },
-  {
-   "label": "4",
-   "title": "从头来一遍",
-   "note": "唱机 A 从第 3 小节放到 break，接着 B、A、B 轮流接，第二遍起加上贝斯。",
-   "audio": "sketches/full.mp3",
-   "project": "sketches/full.muser.json"
-  }
- ],
- "bgm": {
-  "title": "本集配乐",
-  "note": "A 小调的慢 boom-bap 铺底，每分钟约 88 拍：Rhodes 电钢琴铺七和弦，贝斯，很轻的鼓；每 16 小节鼓抽掉 4 小节。调和速度特意和演示分开。本站写的，约 6 分 40 秒。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>。",
-  "project": "music/bgm.muser.json",
-  "install": "muser yinse install strike/jlearman/rhodes pluck/karoryfer/darkblack-bass kit/cloudbeer/acoustic-drums"
- },
- "muser_prompt": "请用 muser 写一首 12 小节的放克，D 小调，每分钟 104 拍：鼓 yinse:kit/cloudbeer/acoustic-drums 十六分音符踩镲、底鼓和军鼓自己编；贝斯 yinse:pluck/karoryfer/darkblack-bass；电吉他 yinse:pluck/karoryfer/emily-guitar-di 短促地切和弦；第 5 到 8 小节只留鼓（这就是 break）。渲染成 record.wav。\n\n再写一个工程，两条 \"instrument\": \"audio\" 的轨道当两台唱机，用 clip 的 audio.offset 指到 record.wav 里 break 开头的秒数，左右两台轮流把这四小节接四遍。不要模仿任何现成的唱片。\n\n校验、导出 WAV。",
- "video_note": "从一场 1973 年的返校舞会讲起：布朗克斯 1520 Sedgwick Avenue 的活动室，从金斯敦搬来的 DJ Kool Herc，大家最等的 break；再用我们在 Blender 里做的两台唱机，看「旋转木马」怎么把同一段鼓来回接下去，听接晚半拍是什么样；最后是蜡笔记号和采样器。视频按故事讲，出处在下面的文章里。6 分 51 秒。",
- "credits": [
-  "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/DJ_Kool_Herc\">DJ Kool Herc</a>」「<a href=\"https://en.wikipedia.org/wiki/1520_Sedgwick_Avenue\">1520 Sedgwick Avenue</a>」「<a href=\"https://en.wikipedia.org/wiki/Breakbeat\">Breakbeat</a>」「<a href=\"https://en.wikipedia.org/wiki/Break_(music)\">Break (music)</a>」。本站转述。",
-  "3D：唱机、混音盒、采样器是本站用 Blender 做的示意模型。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
-  "示例与配乐：本站写的，muser 渲染；贝斯、吉他 Karoryfer，邦戈 VCSL，小号 VSCO 2 CE（CC0）；鼓 muser-yinse kit/cloudbeer/acoustic-drums（Apache-2.0）；次中音萨克斯 muser-yinse blow/mtg/tenor-sax，来自 Music Technology Group, Universitat Pompeu Fabra 的 MTG Solo Saxophones（CC-BY-4.0）；Rhodes 电钢琴 muser-yinse strike/jlearman/rhodes，来自 Jeff Learman 的 jRhodes3d（<a href=\"https://creativecommons.org/licenses/by/4.0/\">CC-BY-4.0</a>）。"
- ]
+  "muser_prompt": "请用 muser 写一首 12 小节的放克，D 小调，每分钟 104 拍：鼓 yinse:kit/cloudbeer/acoustic-drums 十六分音符踩镲、底鼓和军鼓自己编；贝斯 yinse:pluck/karoryfer/darkblack-bass；电吉他 yinse:pluck/karoryfer/emily-guitar-di 短促地切和弦；第 5 到 8 小节只留鼓（这就是 break）。渲染成 record.wav。\n\n再写一个工程，两条 \"instrument\": \"audio\" 的轨道当两台唱机，用 clip 的 audio.offset 指到 record.wav 里 break 开头的秒数，左右两台轮流把这四小节接四遍。不要模仿任何现成的唱片。\n\n校验、导出 WAV。",
+  "video_note": "从一场 1973 年的返校舞会讲起：布朗克斯 1520 Sedgwick Avenue 的活动室，从金斯敦搬来的 DJ Kool Herc，大家最等的 break；再用我们在 Blender 里做的两台唱机，看「旋转木马」怎么把同一段鼓来回接下去，听接晚半拍是什么样；最后是蜡笔记号和采样器。视频按故事讲，出处在下面的文章里。6 分 51 秒。",
+  "credits": [
+    "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/DJ_Kool_Herc\">DJ Kool Herc</a>」「<a href=\"https://en.wikipedia.org/wiki/1520_Sedgwick_Avenue\">1520 Sedgwick Avenue</a>」「<a href=\"https://en.wikipedia.org/wiki/Breakbeat\">Breakbeat</a>」「<a href=\"https://en.wikipedia.org/wiki/Break_(music)\">Break (music)</a>」。本站转述。",
+    "3D：唱机、混音盒、采样器是本站用 Blender 做的示意模型。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
+    "示例与配乐：本站写的，muser 渲染；贝斯、吉他 Karoryfer，邦戈 VCSL，小号 VSCO 2 CE（CC0）；鼓 muser-yinse kit/cloudbeer/acoustic-drums（Apache-2.0）；次中音萨克斯 muser-yinse blow/mtg/tenor-sax，来自 Music Technology Group, Universitat Pompeu Fabra 的 MTG Solo Saxophones（CC-BY-4.0）；Rhodes 电钢琴 muser-yinse strike/jlearman/rhodes，来自 Jeff Learman 的 jRhodes3d（<a href=\"https://creativecommons.org/licenses/by/4.0/\">CC-BY-4.0</a>）。"
+  ],
+  "duration": "6:51",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "为了九秒，买两张唱片"
+    ],
+    [
+      38,
+      "1973 年 8 月，一场返校舞会"
+    ],
+    [
+      78,
+      "大家只等那一段：break"
+    ],
+    [
+      156,
+      "旋转木马：两台唱机来回接"
+    ],
+    [
+      249,
+      "跳舞的人和喊话的人"
+    ],
+    [
+      274,
+      "后来：蜡笔记号和采样器"
+    ],
+    [
+      321,
+      "从头来一遍"
+    ],
+    [
+      399,
+      "片尾"
+    ]
+  ],
+  "bilibili_url": "https://www.bilibili.com/video/BV115ULzZEdu"
 }
