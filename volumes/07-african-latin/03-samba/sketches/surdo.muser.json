@@ -1,0 +1,267 @@
+{
+ "name": "surdo",
+ "description": "原创示意（07-03）。两只苏尔多：小的（回答）先单独落在第一拍，再大的单独落在第二拍，最后一起。",
+ "tempo": 104,
+ "time_signature": {
+  "numerator": 2,
+  "denominator": 4
+ },
+ "master_gain_db": -3,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 1.1,
+   "size": 0.5
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "surdo 1 (primeira)",
+   "instrument": "yinse:kit/freesound/samba",
+   "gain_db": 10.0,
+   "pan": -0.15,
+   "effects": [
+    {
+     "type": "tape",
+     "drive_db": 18,
+     "wow_cents": 0,
+     "flutter_cents": 0
+    },
+    {
+     "type": "distortion",
+     "mode": "overdrive",
+     "drive_db": 10,
+     "low_cut_hz": 20,
+     "tone_hz": 2500,
+     "mix": 0.45
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 140,
+     "gain_db": 4,
+     "q": 0.8
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 16,
+     "notes": [
+      {
+       "pitch": 35,
+       "start": 4,
+       "length": 0.4,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 36,
+       "start": 5,
+       "length": 0.9,
+       "velocity": 0.95
+      },
+      {
+       "pitch": 35,
+       "start": 6,
+       "length": 0.4,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 36,
+       "start": 7,
+       "length": 0.9,
+       "velocity": 0.95
+      },
+      {
+       "pitch": 35,
+       "start": 8,
+       "length": 0.4,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 36,
+       "start": 9,
+       "length": 0.9,
+       "velocity": 0.95
+      },
+      {
+       "pitch": 35,
+       "start": 10,
+       "length": 0.4,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 36,
+       "start": 11,
+       "length": 0.9,
+       "velocity": 0.95
+      },
+      {
+       "pitch": 35,
+       "start": 12,
+       "length": 0.4,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 36,
+       "start": 13,
+       "length": 0.9,
+       "velocity": 0.95
+      },
+      {
+       "pitch": 35,
+       "start": 14,
+       "length": 0.4,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 36,
+       "start": 15,
+       "length": 0.9,
+       "velocity": 0.95
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.04
+   },
+   "instrument_params": {
+    "surdo_open": {
+     "tune": -3,
+     "decay": 1.2
+    },
+    "surdo_muted": {
+     "tune": -3
+    }
+   }
+  },
+  {
+   "name": "surdo 2 (segunda)",
+   "instrument": "yinse:kit/freesound/samba",
+   "gain_db": 8.0,
+   "pan": 0.15,
+   "effects": [
+    {
+     "type": "tape",
+     "drive_db": 18,
+     "wow_cents": 0,
+     "flutter_cents": 0
+    },
+    {
+     "type": "distortion",
+     "mode": "overdrive",
+     "drive_db": 10,
+     "low_cut_hz": 20,
+     "tone_hz": 2500,
+     "mix": 0.45
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 140,
+     "gain_db": 4,
+     "q": 0.8
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 16,
+     "notes": [
+      {
+       "pitch": 36,
+       "start": 0,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 35,
+       "start": 1,
+       "length": 0.4,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 36,
+       "start": 2,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 35,
+       "start": 3,
+       "length": 0.4,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 36,
+       "start": 8,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 35,
+       "start": 9,
+       "length": 0.4,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 36,
+       "start": 10,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 35,
+       "start": 11,
+       "length": 0.4,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 36,
+       "start": 12,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 35,
+       "start": 13,
+       "length": 0.4,
+       "velocity": 0.35
+      },
+      {
+       "pitch": 36,
+       "start": 14,
+       "length": 0.9,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 35,
+       "start": 15,
+       "length": 0.4,
+       "velocity": 0.35
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 5,
+    "velocity": 0.04
+   },
+   "instrument_params": {
+    "surdo_open": {
+     "tune": 2
+    },
+    "surdo_muted": {
+     "tune": 2
+    }
+   }
+  }
+ ]
+}
