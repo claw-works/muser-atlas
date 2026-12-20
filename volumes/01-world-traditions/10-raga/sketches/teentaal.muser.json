@@ -1,0 +1,395 @@
+{
+ "name": "teentaal",
+ "description": "原创示意（01-10）：雅曼拉格（Yaman）的乐句，Sa = C，纯律。塔布拉的提恩塔尔口诀两圈：dha dhin dhin dha | dha dhin dhin dha | dha tin tin ta | ta dhin dhin dha。",
+ "tempo": 72,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "tuning": {
+  "scale": "just",
+  "key": "C"
+ },
+ "master_gain_db": -3,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.16,
+   "decay_seconds": 1.6,
+   "size": 0.55
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "tabla",
+   "instrument": "yinse:kit/mmiron/tabla",
+   "gain_db": 0,
+   "pan": 0.0,
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 35,
+     "notes": [
+      {
+       "pitch": 36,
+       "start": 0,
+       "length": 0.9,
+       "velocity": 1.0
+      },
+      {
+       "pitch": 48,
+       "start": 0,
+       "length": 0.9,
+       "velocity": 1.0
+      },
+      {
+       "pitch": 36,
+       "start": 1,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 51,
+       "start": 1,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 2,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 51,
+       "start": 2,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 3,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 48,
+       "start": 3,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 4,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 48,
+       "start": 4,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 5,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 51,
+       "start": 5,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 6,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 51,
+       "start": 6,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 7,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 48,
+       "start": 7,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 8,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 48,
+       "start": 8,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 52,
+       "start": 9,
+       "length": 0.9,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 52,
+       "start": 10,
+       "length": 0.9,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 49,
+       "start": 11,
+       "length": 0.9,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 49,
+       "start": 12,
+       "length": 0.9,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 36,
+       "start": 13,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 51,
+       "start": 13,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 14,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 51,
+       "start": 14,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 15,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 48,
+       "start": 15,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 16,
+       "length": 0.9,
+       "velocity": 1.0
+      },
+      {
+       "pitch": 48,
+       "start": 16,
+       "length": 0.9,
+       "velocity": 1.0
+      },
+      {
+       "pitch": 36,
+       "start": 17,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 51,
+       "start": 17,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 18,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 51,
+       "start": 18,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 19,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 48,
+       "start": 19,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 20,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 48,
+       "start": 20,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 21,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 51,
+       "start": 21,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 22,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 51,
+       "start": 22,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 23,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 48,
+       "start": 23,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 24,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 48,
+       "start": 24,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 52,
+       "start": 25,
+       "length": 0.9,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 52,
+       "start": 26,
+       "length": 0.9,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 49,
+       "start": 27,
+       "length": 0.9,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 49,
+       "start": 28,
+       "length": 0.9,
+       "velocity": 0.62
+      },
+      {
+       "pitch": 36,
+       "start": 29,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 51,
+       "start": 29,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 30,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 51,
+       "start": 30,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 36,
+       "start": 31,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 48,
+       "start": 31,
+       "length": 0.9,
+       "velocity": 0.78
+      },
+      {
+       "pitch": 37,
+       "start": 32,
+       "length": 2,
+       "velocity": 1.0
+      },
+      {
+       "pitch": 48,
+       "start": 32,
+       "length": 1,
+       "velocity": 0.95
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   }
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "name": "alap",
+ "description": "原创示意（01-10）：雅曼拉格（Yaman）的乐句，Sa = C，纯律。持续音（印度风琴按住 Sa、Pa），西塔琴慢慢展开拉格，没有拍子，带滑音。",
+ "tempo": 84,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "tuning": {
+  "scale": "just",
+  "key": "C"
+ },
+ "master_gain_db": -3,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.16,
+   "decay_seconds": 1.6,
+   "size": 0.55
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "harmonium (drone)",
+   "instrument": "yinse:blow/cabledmess/harmonium",
+   "gain_db": -3,
+   "pan": 0.0,
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 49,
+     "notes": [
+      {
+       "pitch": 48,
+       "start": 0,
+       "length": 49,
+       "velocity": 0.5
+      },
+      {
+       "pitch": 55,
+       "start": 0,
+       "length": 49,
+       "velocity": 0.425
+      },
+      {
+       "pitch": 60,
+       "start": 0,
+       "length": 49,
+       "velocity": 0.375
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   }
+  },
+  {
+   "name": "sitar",
+   "instrument": "yinse:pluck/raikar/sitar",
+   "gain_db": 2,
+   "pan": 0.1,
+   "effects": [],
+   "clips": [
+    {
+     "start": 0,
+     "length": 49,
+     "notes": [
+      {
+       "pitch": 59,
+       "start": 1,
+       "length": 1.94,
+       "velocity": 0.83
+      },
+      {
+       "pitch": 62,
+       "start": 3,
+       "length": 1.455,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 64,
+       "start": 4.5,
+       "length": 2.91,
+       "velocity": 0.83,
+       "bend": [
+        [
+         0,
+         -2
+        ],
+        [
+         0.6,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 62,
+       "start": 7.5,
+       "length": 1.455,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 60,
+       "start": 9,
+       "length": 3.88,
+       "velocity": 0.83
+      },
+      {
+       "pitch": 59,
+       "start": 13,
+       "length": 0.97,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 62,
+       "start": 14,
+       "length": 0.97,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 64,
+       "start": 15,
+       "length": 1.455,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 66,
+       "start": 16.5,
+       "length": 1.94,
+       "velocity": 0.83,
+       "bend": [
+        [
+         0,
+         -1
+        ],
+        [
+         0.4,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 64,
+       "start": 18.5,
+       "length": 1.455,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 62,
+       "start": 20,
+       "length": 0.97,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 64,
+       "start": 21,
+       "length": 3.88,
+       "velocity": 0.83
+      },
+      {
+       "pitch": 66,
+       "start": 25,
+       "length": 0.97,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 26,
+       "length": 1.455,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 71,
+       "start": 27.5,
+       "length": 1.455,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 72,
+       "start": 29,
+       "length": 3.88,
+       "velocity": 0.83,
+       "bend": [
+        [
+         0,
+         -1
+        ],
+        [
+         0.5,
+         0
+        ]
+       ]
+      },
+      {
+       "pitch": 71,
+       "start": 33,
+       "length": 1.455,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 34.5,
+       "length": 0.97,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 67,
+       "start": 35.5,
+       "length": 1.94,
+       "velocity": 0.83
+      },
+      {
+       "pitch": 66,
+       "start": 37.5,
+       "length": 0.97,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 64,
+       "start": 38.5,
+       "length": 1.455,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 62,
+       "start": 40,
+       "length": 0.97,
+       "velocity": 0.75,
+       "bend": [
+        [
+         0,
+         0
+        ],
+        [
+         0.5,
+         0
+        ],
+        [
+         0.9,
+         -2
+        ]
+       ]
+      },
+      {
+       "pitch": 60,
+       "start": 41,
+       "length": 4.85,
+       "velocity": 0.83
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 6,
+    "velocity": 0.04
+   }
+  }
+ ],
+ "rubato": [
+  [
+   0,
+   0.9
+  ],
+  [
+   20,
+   0.8
+  ],
+  [
+   28,
+   0.95
+  ],
+  [
+   40,
+   0.7
+  ],
+  [
+   45,
+   0.5
+  ]
+ ]
+}

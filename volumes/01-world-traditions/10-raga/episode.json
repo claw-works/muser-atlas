@@ -1,0 +1,70 @@
+{
+ "volume": "卷一 · 世界古典与传统源流",
+ "number": 10,
+ "code": "01-10",
+ "genre": "印度古典",
+ "title": "只有三分钟",
+ "subtitle": "印度古典 · 拉格和塔拉",
+ "date": "2026-12-20",
+ "intro": "1902 年 11 月，加尔各答的一家旅馆里，留声机公司的录音师 Gaisberg 搭了个临时录音棚。歌手 Gauhar Jaan 站到桌子上，对着墙上的喇叭唱，一面蜡盘只有三分钟，唱完报了一句自己的名字。可一段拉格在音乐会上常常要唱一个小时：三分钟里，能留下什么？",
+ "illustration": {
+  "src": "room.webp",
+  "alt": "3D 模型：铺红布的桌子上，一台蜡盘录音机，上面接着一只铜喇叭；前面一台印度风琴，右边一对塔布拉鼓，左边金属的大，右边木头的高。本站做的示意模型，不是实物照片。"
+ },
+ "listen_title": "演示：同一个拉格，两种长度",
+ "listen_note": "本站写的旋律，用雅曼拉格（Yaman）的音：Sa Re Ga Ma# Pa Dha Ni，Sa = C，纯律。持续音用印度风琴代替坦普拉琴。都是示意，不是 Gauhar Jaan 或别人的录音。塔布拉、西塔琴、印度风琴都来自 muser-yinse（CC0）。要 muser 0.10（开发中）才能渲。",
+ "takes": [
+  {
+   "label": "A",
+   "title": "音乐会的开头：慢引子",
+   "note": "没有鼓，也没有拍子（rubato）。印度风琴按住 Sa 和 Pa，西塔琴一个音一个音展开，带滑音；约 45 秒，视频里只放了前 28 秒。真正的音乐会上，这一段可以很长。",
+   "audio": "sketches/alap.mp3",
+   "project": "sketches/alap.muser.json"
+  },
+  {
+   "label": "B",
+   "title": "唱片的办法：三分钟",
+   "note": "每分钟 92 拍。慢引子只留两句，塔布拉马上进来打 teentaal，西塔琴把旋律奏两遍，回到第一拍。",
+   "audio": "sketches/record.mp3",
+   "project": "sketches/record.muser.json"
+  }
+ ],
+ "extras_title": "视频里的其他演示",
+ "extras_note": "都是本站写的。塔布拉的击法：dha = 左鼓 ge + 右鼓 na，dhin = ge + tun，tin、ta 只打右鼓，所以第 10 到 13 拍没有左鼓的低音。",
+ "extras": [
+  {
+   "label": "1",
+   "title": "塔布拉一圈",
+   "note": "每分钟 80 拍，一圈十六拍，最后回到第一拍。",
+   "audio": "sketches/open.mp3",
+   "project": "sketches/open.muser.json"
+  },
+  {
+   "label": "2",
+   "title": "teentaal 两圈",
+   "note": "每分钟 72 拍，口诀 dha dhin dhin dha | dha dhin dhin dha | dha tin tin ta | ta dhin dhin dha；第一拍最重。",
+   "audio": "sketches/teentaal.mp3",
+   "project": "sketches/teentaal.muser.json"
+  },
+  {
+   "label": "3",
+   "title": "一段完整的",
+   "note": "每分钟 104 拍。持续音、西塔琴、印度风琴（低八度跟着西塔琴）、塔布拉；最后一句奏三遍，正好落回第一拍（tihai）。",
+   "audio": "sketches/full.mp3",
+   "project": "sketches/full.muser.json"
+  }
+ ],
+ "bgm": {
+  "title": "本集配乐",
+  "note": "每分钟 60 拍，D 上的五个音（D E F# A B，布帕利拉格的音），竖琴慢慢弹，印度风琴很轻的持续音 D 和 A，没有鼓。调和速度特意和演示分开。本站写的，约 7 分钟。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>（muser 0.10）。",
+  "project": "music/bgm.muser.json",
+  "install": "muser yinse install pluck/vcsl/folk-harp blow/cabledmess/harmonium"
+ },
+ "muser_prompt": "请用 muser 写一段印度古典风格的原创示意：雅曼拉格（Sa Re Ga Ma# Pa Dha Ni），Sa = C，纯律。\n\n印度风琴 yinse:blow/cabledmess/harmonium 按住 C、G 做持续音；塔布拉 yinse:kit/mmiron/tabla 打两圈 teentaal（dha dhin dhin dha | dha dhin dhin dha | dha tin tin ta | ta dhin dhin dha，第一拍最重，第 10 到 13 拍不打左鼓）；西塔琴 yinse:pluck/raikar/sitar 在上面奏一段自己编的旋律，最后落回第一拍。不要照抄现成的作品。\n\n校验、导出 WAV。",
+ "video_note": "从塔布拉的一圈十六拍讲起：1902 年加尔各答的旅馆录音棚，十四岁的 Sashimukhi 和几天后的 Gauhar Jaan，一面蜡盘三分钟，唱完报名字；一段一个小时的拉格是什么，持续音和慢引子；塔拉是一个圈，第一拍和「空」的第九拍；同一个拉格按唱片的办法再写一段。录音机和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。7 分 26 秒。",
+ "credits": [
+  "故事：大英图书馆「濒危档案项目」<a href=\"https://eap.bl.uk/sites/default/files/EAP%20796%20Report.pdf\">EAP796 报告</a>；The Indian Express（2010「Her life, her times」、2015「A Voice from Long Ago」）、The Hindu（2017）、Times Now、Get Bengal、The California Courier 的报道。本站转述；录音日期各家说法不一。",
+  "3D：录音机、喇叭、塔布拉、印度风琴是本站做的示意模型，不是实物照片。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
+  "示例与配乐：本站写的，muser 0.10 渲染；塔布拉 kit/mmiron/tabla、西塔琴 pluck/raikar/sitar、印度风琴 blow/cabledmess/harmonium、竖琴 pluck/vcsl/folk-harp，都来自 muser-yinse（CC0）。"
+ ]
+}
