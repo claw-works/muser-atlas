@@ -1,0 +1,77 @@
+{
+ "volume": "卷五 · 雷鬼与嘻哈",
+ "number": 4,
+ "code": "05-04",
+ "genre": "数字雷鬼",
+ "title": "一台电子琴里的节奏",
+ "subtitle": "Sleng Teng · 电子琴做的 riddim",
+ "date": "2026-12-23",
+ "intro": "1981 年，卡西欧一台约 150 美元的小电子琴 MT-40 上有六个预设节奏，一按就自己出两小节的鼓和贝斯。1984 年，金斯敦的两个年轻人用它的「rock」预设做了一段伴奏，制作人 King Jammy 把它放慢、加料，成了 1985 年的「Under Mi Sleng Teng」。后来五百多首歌都用这一段伴奏（riddim）。写这个预设的，是一位论文写雷鬼的卡西欧工程师。",
+ "illustration": {
+  "src": "room.webp",
+  "alt": "3D 模型：一间珊瑚色墙、蓝色百叶窗的小房间，木桌上一台黑色的小电子琴和一台手提录音机，旁边一只木头做的大音箱，两个黑色的大喇叭，前面一支话筒和一张凳子。本站做的示意模型，不是 MT-40 的样子。"
+ },
+ "listen_title": "演示：同一段，电子琴的速度和放慢以后",
+ "listen_note": "本站写的两小节「预设」，G 小调：鼓、贝斯和反拍上的和弦，用 muser 的 bitcrusher 弄得像便宜的电子琴。A 是电子琴的速度，B 放慢，再加上钢琴、沙锤和一个音高往下掉的电子鼓。都是示意，不是卡西欧的预设，也不是 Under Mi Sleng Teng。要 muser 0.10（开发中）才能渲。",
+ "takes": [
+  {
+   "label": "A",
+   "title": "电子琴的速度",
+   "note": "每分钟 132 拍：鼓、贝斯，加上按上去的和弦。",
+   "audio": "sketches/fast.mp3",
+   "project": "sketches/fast.muser.json"
+  },
+  {
+   "label": "B",
+   "title": "放慢，加料",
+   "note": "同样的音，每分钟 100 拍，反拍上加钢琴，加沙锤和电子鼓。King Jammy 当年放慢了速度，加了钢琴、打击乐和一只 Pollard Syndrum 电子鼓。",
+   "audio": "sketches/slow.mp3",
+   "project": "sketches/slow.muser.json"
+  }
+ ],
+ "extras_title": "视频里的其他演示",
+ "extras_note": "都是本站写的。电子琴的鼓、贝斯、风琴是 muser 内置的音色过 bitcrusher；钢琴（VCSL）、小号（Versilian Studios）CC0，口风琴（fese）CC BY 4.0；电子鼓是 muser 合成器的一个音色，写在工程文件里。",
+ "extras": [
+  {
+   "label": "1",
+   "title": "开场：最后只剩电子琴",
+   "note": "放慢的伴奏四小节，然后只剩电子琴自己的鼓和贝斯两小节。",
+   "audio": "sketches/open.mp3",
+   "project": "sketches/open.muser.json"
+  },
+  {
+   "label": "2",
+   "title": "一个预设",
+   "note": "电子琴本来的样子，每分钟 132 拍：先是鼓，再加贝斯（两小节的鼓和贝斯，就是一个预设），再在上面按和弦。",
+   "audio": "sketches/preset.mp3",
+   "project": "sketches/preset.muser.json"
+  },
+  {
+   "label": "3",
+   "title": "同一段伴奏，三段旋律",
+   "note": "放慢的伴奏一点不改，上面换三段我们写的旋律，各四小节：口风琴、小号、方波合成器。",
+   "audio": "sketches/versions.mp3",
+   "project": "sketches/versions.muser.json"
+  },
+  {
+   "label": "4",
+   "title": "完整的一段",
+   "note": "十六小节：伴奏，口风琴一段（带回声），小号一段，口风琴再一段，最后一下。",
+   "audio": "sketches/full.mp3",
+   "project": "sketches/full.muser.json"
+  }
+ ],
+ "bgm": {
+  "title": "本集配乐",
+  "note": "F 大调、每分钟 80 拍的铺底：Rhodes 电钢琴在反拍上轻轻按和弦，指弹贝斯；没有鼓。调和速度特意和演示分开。本站写的，约 6 分半。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>（muser 0.10）。",
+  "project": "music/bgm.muser.json",
+  "install": "muser yinse install strike/jlearman/rhodes pluck/karoryfer/darkblack-bass"
+ },
+ "muser_prompt": "请用 muser 写一段原创的两小节伴奏：G 小调，先每分钟 132 拍，只有鼓（drums.cr78）和贝斯（poly.garage_square），两条轨都过 bitcrusher（8 bit、downsample 3）和一个 6 kHz 的低通，像 1980 年代便宜的电子琴。\n\n再做一个放慢到每分钟 100 拍的版本，加反拍上的钢琴（yinse:strike/vcsl/upright-piano-yamaha）和沙锤，伴奏不改，上面写一段口风琴（yinse:blow/fese/melodica）的旋律。不要照抄现成的歌和预设。\n\n校验、导出 WAV。",
+ "video_note": "从一段最后只剩电子琴自己的鼓和贝斯的伴奏讲起：1984 年金斯敦 Waterhouse 一带的两个年轻人和一台买得起的卡西欧小电子琴；一个两小节的预设怎么一按就响；King Jammy 把它放慢、加料；街头音响的对决；同一段伴奏上面换三段旋律；写这个预设的卡西欧工程师。房间和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。6 分 58 秒。",
+ "credits": [
+  "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Under_Mi_Sleng_Teng\">Under Mi Sleng Teng</a>」「<a href=\"https://en.wikipedia.org/wiki/Casiotone_MT-40\">Casiotone MT-40</a>」「<a href=\"https://en.wikipedia.org/wiki/King_Jammy\">King Jammy</a>」「<a href=\"https://en.wikipedia.org/wiki/Riddim\">Riddim</a>」「<a href=\"https://en.wikipedia.org/wiki/Dancehall\">Dancehall</a>」（2026-12-23 读的版本）。本站转述，引语为本站翻译。",
+  "3D：电子琴、录音机、音箱是本站做的示意模型，不是实物照片，也不照 MT-40 的样子。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
+  "示例与配乐：本站写的，muser 0.10 渲染；电子琴的鼓、贝斯、风琴和电子鼓、方波是 muser 内置的音色；乐器来自 muser-yinse：口风琴（fese，CC BY 4.0），Rhodes 电钢琴 jRhodes3d（Jeff Learman，CC BY 4.0）；立式钢琴（VCSL）、小号（Versilian Studios）、贝斯（Karoryfer Samples）CC0。"
+ ]
+}
