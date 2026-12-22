@@ -1,70 +1,114 @@
 {
- "volume": "卷七 · 非洲与拉丁",
- "number": 3,
- "code": "07-03",
- "genre": "森巴",
- "title": "叫“聋子”的大鼓",
- "subtitle": "森巴 Samba · 街上走着跳的节奏",
- "date": "2026-12-20",
- "intro": "1916 年，里约热内卢夏塔阿姨家的后院里，大家一起编了一首《Pelo Telefone》，东加一个人拿去登记了；一般说它是第一首森巴，可它的节奏更像马希希。十几年后，埃斯塔西奥区的一群年轻人想让队伍能在街上走着跳，把节奏改了。一般说，比德做出了第一只苏尔多：surdo，葡萄牙语的「聋子」。",
- "illustration": {
-  "src": "bateria.webp",
-  "alt": "3D 模型：一套森巴打击乐：两只带红白条的铝壳大鼓苏尔多、架子上的小军鼓卡夏，木箱上摆着沙铃、坦博林、潘德罗手鼓、一对铃铛阿哥哥和剖开一面的奎卡。本站做的示意模型，不是产品照片。"
- },
- "listen_title": "演示：同一段旋律，老的和新的",
- "listen_note": "本站写的旋律，G 大调，2/4 拍。打击乐是 muser-yinse 的森巴打击乐 kit/freesound/samba：Freesound 上的录音，其中 CWBudde、Paulo_Gonçalves、reinsamba 的是 CC BY 4.0（用的时候要署名），其余 CC0。两种节奏都是示意，不是《Pelo Telefone》。要 muser 0.10（开发中）才能渲。",
- "takes": [
-  {
-   "label": "A",
-   "title": "1916 年那种：tan tantan",
-   "note": "每分钟 88 拍。吉他和潘德罗手鼓打马希希那种节奏：附点八分、十六分、两个八分；长笛吹旋律。",
-   "audio": "sketches/old.mp3",
-   "project": "sketches/old.muser.json"
+  "volume": "卷七 · 非洲与拉丁",
+  "number": 3,
+  "code": "07-03",
+  "genre": "森巴",
+  "title": "叫“聋子”的大鼓",
+  "subtitle": "森巴 Samba · 街上走着跳的节奏",
+  "date": "2026-12-22",
+  "intro": "1916 年，里约热内卢夏塔阿姨家的后院里，大家一起编了一首《Pelo Telefone》，东加一个人拿去登记了；一般说它是第一首森巴，可它的节奏更像马希希。十几年后，埃斯塔西奥区的一群年轻人想让队伍能在街上走着跳，把节奏改了。一般说，比德做出了第一只苏尔多：surdo，葡萄牙语的「聋子」。",
+  "illustration": {
+    "src": "bateria.webp",
+    "alt": "3D 模型：一套森巴打击乐：两只带红白条的铝壳大鼓苏尔多、架子上的小军鼓卡夏，木箱上摆着沙铃、坦博林、潘德罗手鼓、一对铃铛阿哥哥和剖开一面的奎卡。本站做的示意模型，不是产品照片。"
   },
-  {
-   "label": "B",
-   "title": "埃斯塔西奥那种：走着跳",
-   "note": "每分钟 104 拍。两只苏尔多、卡夏小军鼓、坦博林，吉他的低音跟着苏尔多，和弦落在中间的十六分上；尤克里里代替卡瓦奇尼奥。",
-   "audio": "sketches/new.mp3",
-   "project": "sketches/new.muser.json"
-  }
- ],
- "extras_title": "视频里的其他演示",
- "extras_note": "都是本站写的。苏尔多几乎全在 100 Hz 以下，手机和笔记本的喇叭放不出来，所以加了磁带饱和和一点过载，140 Hz 抬了 4 dB。",
- "extras": [
-  {
-   "label": "1",
-   "title": "两只苏尔多",
-   "note": "小的（调高两个半音）单独落在第一拍，大的（调低三个半音）单独落在第二拍，最后一起。",
-   "audio": "sketches/surdo.mp3",
-   "project": "sketches/surdo.muser.json"
+  "listen_title": "演示：同一段旋律，老的和新的",
+  "listen_note": "本站写的旋律，G 大调，2/4 拍。打击乐是 muser-yinse 的森巴打击乐 kit/freesound/samba：Freesound 上的录音，其中 CWBudde、Paulo_Gonçalves、reinsamba 的是 CC BY 4.0（用的时候要署名），其余 CC0。两种节奏都是示意，不是《Pelo Telefone》。要 muser 0.10（开发中）才能渲。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "1916 年那种：tan tantan",
+      "note": "每分钟 88 拍。吉他和潘德罗手鼓打马希希那种节奏：附点八分、十六分、两个八分；长笛吹旋律。",
+      "audio": "sketches/old.mp3",
+      "project": "sketches/old.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "埃斯塔西奥那种：走着跳",
+      "note": "每分钟 104 拍。两只苏尔多、卡夏小军鼓、坦博林，吉他的低音跟着苏尔多，和弦落在中间的十六分上；尤克里里代替卡瓦奇尼奥。",
+      "audio": "sketches/new.mp3",
+      "project": "sketches/new.muser.json"
+    }
+  ],
+  "extras_title": "视频里的其他演示",
+  "extras_note": "都是本站写的。苏尔多几乎全在 100 Hz 以下，手机和笔记本的喇叭放不出来，所以加了磁带饱和和一点过载，140 Hz 抬了 4 dB。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "两只苏尔多",
+      "note": "小的（调高两个半音）单独落在第一拍，大的（调低三个半音）单独落在第二拍，最后一起。",
+      "audio": "sketches/surdo.mp3",
+      "project": "sketches/surdo.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "一层一层加",
+      "note": "每层两小节：苏尔多，再加卡夏、坦博林、阿哥哥、沙铃、潘德罗、奎卡，最后一起。",
+      "audio": "sketches/bateria.mp3",
+      "project": "sketches/bateria.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "凑在一起",
+      "note": "打击乐团、古典吉他、尤克里里，长笛把旋律吹两遍，最后一下。",
+      "audio": "sketches/full.mp3",
+      "project": "sketches/full.muser.json"
+    }
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "F 大调、每分钟 76 拍、2/4 拍的慢森巴：尼龙弦吉他、贝斯，很轻的沙铃和潘德罗；每三轮吉他换成几个高音。调和速度特意和演示分开。本站写的，约 5 分钟。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>（muser 0.10）。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install pluck/freepats/classical-guitar pluck/karoryfer/darkblack-bass kit/freesound/samba"
   },
-  {
-   "label": "2",
-   "title": "一层一层加",
-   "note": "每层两小节：苏尔多，再加卡夏、坦博林、阿哥哥、沙铃、潘德罗、奎卡，最后一起。",
-   "audio": "sketches/bateria.mp3",
-   "project": "sketches/bateria.muser.json"
-  },
-  {
-   "label": "3",
-   "title": "凑在一起",
-   "note": "打击乐团、古典吉他、尤克里里，长笛把旋律吹两遍，最后一下。",
-   "audio": "sketches/full.mp3",
-   "project": "sketches/full.muser.json"
-  }
- ],
- "bgm": {
-  "title": "本集配乐",
-  "note": "F 大调、每分钟 76 拍、2/4 拍的慢森巴：尼龙弦吉他、贝斯，很轻的沙铃和潘德罗；每三轮吉他换成几个高音。调和速度特意和演示分开。本站写的，约 5 分钟。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>（muser 0.10）。",
-  "project": "music/bgm.muser.json",
-  "install": "muser yinse install pluck/freepats/classical-guitar pluck/karoryfer/darkblack-bass kit/freesound/samba"
- },
- "muser_prompt": "请用 muser 写八小节森巴，2/4 拍，每分钟 104 拍。\n\n打击乐用 yinse:kit/freesound/samba：两只苏尔多分两条轨（一只调低三个半音，重音在第二拍；一只调高两个半音，重音在第一拍），卡夏打十六分音符，坦博林打两小节一组的切分，再加阿哥哥和沙铃。自己编，不要照抄现成的歌。\n\n校验、导出 WAV。",
- "video_note": "从一段打击乐、最后只剩的那一下大鼓讲起：1916 年夏塔阿姨家的院子，大家一起编的那首歌怎么登记在一个人名下；1928 年埃斯塔西奥区的人为了能在街上走着跳，怎么改了节奏；两只苏尔多一问一答，打击乐团一层一层加上去，奎卡剖开看。打击乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。5 分 40 秒。",
- "credits": [
-  "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Pelo_Telefone\">Pelo Telefone</a>」「<a href=\"https://en.wikipedia.org/wiki/Tia_Ciata\">Tia Ciata</a>」「<a href=\"https://en.wikipedia.org/wiki/Samba\">Samba</a>」「<a href=\"https://en.wikipedia.org/wiki/Deixa_Falar\">Deixa Falar</a>」「<a href=\"https://en.wikipedia.org/wiki/Alceb%C3%ADades_Barcelos\">Alcebíades Barcelos</a>」「<a href=\"https://en.wikipedia.org/wiki/Surdo\">Surdo</a>」「<a href=\"https://en.wikipedia.org/wiki/Cu%C3%ADca\">Cuíca</a>」；巴西国家图书馆「<a href=\"https://www.bn.gov.br/en/node/1974\">O Samba completa cem anos</a>」。本站转述，引语为本站翻译。",
-  "3D：打击乐器是本站做的示意模型，不是产品照片。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
-  "示例与配乐：本站写的，muser 0.10 渲染；森巴打击乐 muser-yinse kit/freesound/samba：Freesound 上 CWBudde、Paulo_Gonçalves、reinsamba 的录音（CC BY 4.0），MeanRaccoon、plotzki、Sassaby、BlueCircleSounds、CamTarn 的录音（CC0）；古典吉他、尤克里里、长笛、贝斯 muser-yinse（CC0）。"
- ]
+  "muser_prompt": "请用 muser 写八小节森巴，2/4 拍，每分钟 104 拍。\n\n打击乐用 yinse:kit/freesound/samba：两只苏尔多分两条轨（一只调低三个半音，重音在第二拍；一只调高两个半音，重音在第一拍），卡夏打十六分音符，坦博林打两小节一组的切分，再加阿哥哥和沙铃。自己编，不要照抄现成的歌。\n\n校验、导出 WAV。",
+  "video_note": "从一段打击乐、最后只剩的那一下大鼓讲起：1916 年夏塔阿姨家的院子，大家一起编的那首歌怎么登记在一个人名下；1928 年埃斯塔西奥区的人为了能在街上走着跳，怎么改了节奏；两只苏尔多一问一答，打击乐团一层一层加上去，奎卡剖开看。打击乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。5 分 40 秒。",
+  "credits": [
+    "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Pelo_Telefone\">Pelo Telefone</a>」「<a href=\"https://en.wikipedia.org/wiki/Tia_Ciata\">Tia Ciata</a>」「<a href=\"https://en.wikipedia.org/wiki/Samba\">Samba</a>」「<a href=\"https://en.wikipedia.org/wiki/Deixa_Falar\">Deixa Falar</a>」「<a href=\"https://en.wikipedia.org/wiki/Alceb%C3%ADades_Barcelos\">Alcebíades Barcelos</a>」「<a href=\"https://en.wikipedia.org/wiki/Surdo\">Surdo</a>」「<a href=\"https://en.wikipedia.org/wiki/Cu%C3%ADca\">Cuíca</a>」；巴西国家图书馆「<a href=\"https://www.bn.gov.br/en/node/1974\">O Samba completa cem anos</a>」。本站转述，引语为本站翻译。",
+    "3D：打击乐器是本站做的示意模型，不是产品照片。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
+    "示例与配乐：本站写的，muser 0.10 渲染；森巴打击乐 muser-yinse kit/freesound/samba：Freesound 上 CWBudde、Paulo_Gonçalves、reinsamba 的录音（CC BY 4.0），MeanRaccoon、plotzki、Sassaby、BlueCircleSounds、CamTarn 的录音（CC0）；古典吉他、尤克里里、长笛、贝斯 muser-yinse（CC0）。"
+  ],
+  "duration": "5:40",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "一段打击乐，最后只剩大鼓"
+    ],
+    [
+      47,
+      "1916 年的院子"
+    ],
+    [
+      80,
+      "登记在一个人名下"
+    ],
+    [
+      140,
+      "1928 年的埃斯塔西奥"
+    ],
+    [
+      195,
+      "两只苏尔多"
+    ],
+    [
+      231,
+      "一层一层加，奎卡"
+    ],
+    [
+      279,
+      "凑在一起来一段"
+    ],
+    [
+      328,
+      "片尾"
+    ]
+  ],
+  "bilibili_url": "https://www.bilibili.com/video/BV1NNSPzFEZ2"
 }
