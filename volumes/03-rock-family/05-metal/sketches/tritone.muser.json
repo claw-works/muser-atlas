@@ -1,0 +1,224 @@
+{
+ "name": "tritone",
+ "description": "原创示意（03-05）：E 调、每分钟 72 拍的慢 riff（E5 E5 G5 降B5 | 降B5 A5 G5 E5，落在三全音上），1969–71 年伯明翰重摇滚那种；不是 Black Sabbath 的哪首歌。失真：E 和 B（纯五度），E 和降 B（三全音）；然后吉他单独奏一遍 riff。",
+ "tempo": 72,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -3,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 1.4,
+   "size": 0.55
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "guitar",
+   "instrument": "yinse:pluck/freepats/electric-guitar-di",
+   "gain_db": -7,
+   "pan": -0.1,
+   "effects": [
+    {
+     "type": "eq",
+     "shape": "high_shelf",
+     "frequency": 1800,
+     "gain_db": 5
+    },
+    {
+     "type": "amp",
+     "model": "yinse:amp/cloudbeer/crunch",
+     "cabinet": "yinse:cabinet/cloudbeer/stack-4x12",
+     "gain": 7
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 19,
+     "notes": [
+      {
+       "pitch": 40,
+       "start": 0,
+       "length": 3.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 47,
+       "start": 0,
+       "length": 3.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 40,
+       "start": 4,
+       "length": 3.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 46,
+       "start": 4,
+       "length": 3.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 40,
+       "start": 8,
+       "length": 1.4,
+       "velocity": 0.9
+      },
+      {
+       "pitch": 47,
+       "start": 8,
+       "length": 1.4,
+       "velocity": 0.855
+      },
+      {
+       "pitch": 52,
+       "start": 8,
+       "length": 1.4,
+       "velocity": 0.81
+      },
+      {
+       "pitch": 40,
+       "start": 9.5,
+       "length": 0.45,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 47,
+       "start": 9.5,
+       "length": 0.45,
+       "velocity": 0.807
+      },
+      {
+       "pitch": 52,
+       "start": 9.5,
+       "length": 0.45,
+       "velocity": 0.765
+      },
+      {
+       "pitch": 43,
+       "start": 10,
+       "length": 0.95,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 10,
+       "length": 0.95,
+       "velocity": 0.807
+      },
+      {
+       "pitch": 55,
+       "start": 10,
+       "length": 0.95,
+       "velocity": 0.765
+      },
+      {
+       "pitch": 46,
+       "start": 11,
+       "length": 1.45,
+       "velocity": 0.9
+      },
+      {
+       "pitch": 53,
+       "start": 11,
+       "length": 1.45,
+       "velocity": 0.855
+      },
+      {
+       "pitch": 58,
+       "start": 11,
+       "length": 1.45,
+       "velocity": 0.81
+      },
+      {
+       "pitch": 45,
+       "start": 12.5,
+       "length": 0.45,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 52,
+       "start": 12.5,
+       "length": 0.45,
+       "velocity": 0.807
+      },
+      {
+       "pitch": 57,
+       "start": 12.5,
+       "length": 0.45,
+       "velocity": 0.765
+      },
+      {
+       "pitch": 43,
+       "start": 13,
+       "length": 0.95,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 50,
+       "start": 13,
+       "length": 0.95,
+       "velocity": 0.807
+      },
+      {
+       "pitch": 55,
+       "start": 13,
+       "length": 0.95,
+       "velocity": 0.765
+      },
+      {
+       "pitch": 40,
+       "start": 14,
+       "length": 1.9,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 47,
+       "start": 14,
+       "length": 1.9,
+       "velocity": 0.807
+      },
+      {
+       "pitch": 52,
+       "start": 14,
+       "length": 1.9,
+       "velocity": 0.765
+      },
+      {
+       "pitch": 40,
+       "start": 16,
+       "length": 2.5,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 47,
+       "start": 16,
+       "length": 2.5,
+       "velocity": 0.807
+      },
+      {
+       "pitch": 52,
+       "start": 16,
+       "length": 2.5,
+       "velocity": 0.765
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 8,
+    "velocity": 0.05
+   }
+  }
+ ]
+}

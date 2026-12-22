@@ -1,0 +1,190 @@
+{
+ "name": "chords",
+ "description": "原创示意（03-05）：E 调、每分钟 72 拍的慢 riff（E5 E5 G5 降B5 | 降B5 A5 G5 E5，落在三全音上），1969–71 年伯明翰重摇滚那种；不是 Black Sabbath 的哪首歌。同一个 E 四遍：大三和弦（干净）、强力和弦（干净）、大三和弦（失真）、强力和弦（失真）。",
+ "tempo": 72,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "master_gain_db": -3,
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 1.4,
+   "size": 0.55
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1
+  }
+ ],
+ "tracks": [
+  {
+   "name": "guitar",
+   "instrument": "yinse:pluck/freepats/electric-guitar-di",
+   "gain_db": -7,
+   "pan": -0.1,
+   "effects": [
+    {
+     "type": "eq",
+     "shape": "high_shelf",
+     "frequency": 1800,
+     "gain_db": 5
+    },
+    {
+     "type": "amp",
+     "model": "yinse:amp/cloudbeer/crunch",
+     "cabinet": "yinse:cabinet/cloudbeer/stack-4x12",
+     "gain": 7
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 18,
+     "notes": [
+      {
+       "pitch": 40,
+       "start": 8,
+       "length": 3.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 47,
+       "start": 8,
+       "length": 3.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 52,
+       "start": 8,
+       "length": 3.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 56,
+       "start": 8,
+       "length": 3.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 59,
+       "start": 8,
+       "length": 3.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 8,
+       "length": 3.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 40,
+       "start": 12,
+       "length": 3.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 47,
+       "start": 12,
+       "length": 3.6,
+       "velocity": 0.807
+      },
+      {
+       "pitch": 52,
+       "start": 12,
+       "length": 3.6,
+       "velocity": 0.765
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 8,
+    "velocity": 0.05
+   }
+  },
+  {
+   "name": "clean guitar",
+   "instrument": "yinse:pluck/freepats/electric-guitar-di",
+   "gain_db": -6,
+   "pan": -0.1,
+   "effects": [
+    {
+     "type": "amp",
+     "model": "yinse:amp/freepats/clean",
+     "cabinet": "yinse:cabinet/freepats/combo-1x12",
+     "gain": 3
+    }
+   ],
+   "clips": [
+    {
+     "start": 0,
+     "length": 18,
+     "notes": [
+      {
+       "pitch": 40,
+       "start": 0,
+       "length": 3.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 47,
+       "start": 0,
+       "length": 3.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 52,
+       "start": 0,
+       "length": 3.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 56,
+       "start": 0,
+       "length": 3.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 59,
+       "start": 0,
+       "length": 3.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 0,
+       "length": 3.6,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 40,
+       "start": 4,
+       "length": 3.6,
+       "velocity": 0.85
+      },
+      {
+       "pitch": 47,
+       "start": 4,
+       "length": 3.6,
+       "velocity": 0.807
+      },
+      {
+       "pitch": 52,
+       "start": 4,
+       "length": 3.6,
+       "velocity": 0.765
+      }
+     ]
+    }
+   ],
+   "humanize": {
+    "timing_ms": 8,
+    "velocity": 0.05
+   }
+  }
+ ]
+}

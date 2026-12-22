@@ -1,0 +1,84 @@
+{
+ "volume": "卷三 · 摇滚全家族",
+ "number": 5,
+ "code": "03-05",
+ "genre": "重金属",
+ "title": "缺了两截的手指",
+ "subtitle": "重金属 Heavy Metal · 降调和三全音",
+ "date": "2026-12-22",
+ "intro": "1965 年，伯明翰的 Tony Iommi 17 岁，在钣金厂上班的最后一天，右手两根手指的指尖没了；他是左撇子，那正是按弦的手。他用洗洁精瓶子自己做了两个指套，接着奏。强力和弦、三全音、把琴弦调低：后来叫作重金属的那种声音，有一部分就是这么来的。",
+ "illustration": {
+  "src": "room.webp",
+  "alt": "3D 模型：一间砖墙的排练室，窗上流着雨，天花板垂下一只灯泡；中间一台音箱头放在一只黑色的 4×12 箱体上，左边一把红色的双切角电吉他挂在架子上，右边一把深蓝的贝斯，后面一套旧的红色鼓，前面一张凳子上放着两个指套和一个塑料瓶。本站做的示意模型，不是实物照片。"
+ },
+ "listen_title": "演示：同一段 riff，两种定弦",
+ "listen_note": "本站写的 riff，E 调，每分钟 72 拍：E5 E5 G5 B♭5 | B♭5 A5 G5 E5，落在三全音（B♭）上再离开。鼓、贝斯、失真吉他两段一样，B 整体低三个半音。都是示意，不是 Black Sabbath 的哪首歌。B 是同一套采样整体移调，不是真把弦调松录的。乐器都来自 muser-yinse（CC0）。要 muser 0.10（开发中）才能渲。",
+ "takes": [
+  {
+   "label": "A",
+   "title": "标准定弦",
+   "note": "最低的弦是 E。",
+   "audio": "sketches/standard.mp3",
+   "project": "sketches/standard.muser.json"
+  },
+  {
+   "label": "B",
+   "title": "低三个半音",
+   "note": "同样的音，整体低三个半音：最低的弦是 C♯。Iommi 从 1971 年的《Master of Reality》起把吉他调低，有的歌低三个半音。",
+   "audio": "sketches/down.mp3",
+   "project": "sketches/down.muser.json"
+  }
+ ],
+ "extras_title": "视频里的其他演示",
+ "extras_note": "都是本站写的。吉他是 FreePats 的电吉他直录，过 muser-yinse 的过载音箱和封闭 4×12 箱体；贝斯、鼓（Big Rusty Drums）来自 Karoryfer Samples，管钟来自 VCSL，都是 CC0。",
+ "extras": [
+  {
+   "label": "1",
+   "title": "开场：最后只剩吉他",
+   "note": "乐队奏两遍 riff，然后吉他单独一遍，最后一个 E5 让它响着。",
+   "audio": "sketches/open.mp3",
+   "project": "sketches/open.muser.json"
+  },
+  {
+   "label": "2",
+   "title": "大三和弦和强力和弦",
+   "note": "同一个 E 四遍：大三和弦、强力和弦，先干净，再加失真。我们量过：加了失真，大三和弦约 26% 的能量不在低音 E 的泛音上，强力和弦约 6%。",
+   "audio": "sketches/chords.mp3",
+   "project": "sketches/chords.muser.json"
+  },
+  {
+   "label": "3",
+   "title": "五度和三全音",
+   "note": "失真吉他：E 和 B（七个半音），E 和 B♭（六个半音，正好八度的一半）；然后 riff 一遍。",
+   "audio": "sketches/tritone.mp3",
+   "project": "sketches/tritone.muser.json"
+  },
+  {
+   "label": "4",
+   "title": "一层一层",
+   "note": "每样两小节：钟声、慢的鼓、贝斯、失真吉他，最后加一把吉他推弦。",
+   "audio": "sketches/layers.mp3",
+   "project": "sketches/layers.muser.json"
+  },
+  {
+   "label": "5",
+   "title": "完整的一段",
+   "note": "十六小节：钟声、慢 riff、快一点的闷音段、再回到慢 riff，上面一把吉他推弦，最后一个 E5。",
+   "audio": "sketches/full.mp3",
+   "project": "sketches/full.muser.json"
+  }
+ ],
+ "bgm": {
+  "title": "本集配乐",
+  "note": "A 小调、每分钟 84 拍的铺底：干净的电吉他慢慢分解和弦，轻轻的风琴垫着，指弹贝斯；没有鼓，没有失真。调和速度特意和演示分开。本站写的，约 8 分钟。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>（muser 0.10）。",
+  "project": "music/bgm.muser.json",
+  "install": "muser yinse install pluck/karoryfer/emily-guitar-di blow/vsco/organ-quiet pluck/karoryfer/darkblack-bass amp/freepats/clean cabinet/freepats/combo-1x12"
+ },
+ "muser_prompt": "请用 muser 写一段 1970 年前后英国重摇滚风格的原创 riff：E 调，每分钟 72 拍，两小节一句，用强力和弦（根音、五度、八度），落在三全音（降 B）上再离开。\n\n吉他用 yinse:pluck/freepats/electric-guitar-di，过 yinse:amp/cloudbeer/crunch 和 yinse:cabinet/cloudbeer/stack-4x12；贝斯 yinse:pluck/karoryfer/growlybass 跟着吉他奏；鼓用 yinse:kit/karoryfer/big-rusty-drums，慢慢地打。再做一个整体低三个半音的版本对比。不要照抄现成的歌。\n\n校验、导出 WAV。",
+ "video_note": "从一段又慢又重的 riff 讲起：1965 年伯明翰钣金厂里的那次工伤，工头放的 Django Reinhardt，两个用洗洁精瓶子做的指套；同一个 E，大三和弦和强力和弦加上失真；排练室对面的电影院和乐队的新名字；五度和三全音；一天录完的第一张唱片；把琴弦调松，同一段 riff 低三个半音。排练室和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。8 分 41 秒。",
+ "credits": [
+  "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Tony_Iommi\">Tony Iommi</a>」「<a href=\"https://en.wikipedia.org/wiki/Black_Sabbath\">Black Sabbath</a>」「<a href=\"https://en.wikipedia.org/wiki/Black_Sabbath_(song)\">Black Sabbath (song)</a>」「<a href=\"https://en.wikipedia.org/wiki/Black_Sabbath_(album)\">Black Sabbath (album)</a>」「<a href=\"https://en.wikipedia.org/wiki/Heavy_metal_music\">Heavy metal music</a>」「<a href=\"https://en.wikipedia.org/wiki/Tritone\">Tritone</a>」「<a href=\"https://en.wikipedia.org/wiki/Power_chord\">Power chord</a>」「<a href=\"https://en.wikipedia.org/wiki/Laney_Amplification\">Laney Amplification</a>」（2026-12-22 读的版本）。本站转述，引语为本站翻译。",
+  "3D：排练室、吉他、贝斯、音箱、鼓、指套是本站做的示意模型，不是实物照片。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
+  "示例与配乐：本站写的，muser 0.10 渲染；乐器来自 muser-yinse，都是 CC0：电吉他（FreePats、Karoryfer Samples）、贝斯和鼓 Big Rusty Drums（Karoryfer Samples）、管钟（VCSL）、风琴（Versilian Studios）。"
+ ]
+}
