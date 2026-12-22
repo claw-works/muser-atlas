@@ -68,7 +68,7 @@
   "install": "muser yinse install pluck/karoryfer/emily-guitar-di pluck/karoryfer/darkblack-bass kit/kinwie/cabasa"
  },
  "muser_prompt": "请用 muser 写一段 1970 年代 Afrobeat 风格的原创示意：A 多利亚调式，两小节一循环（Am7 | D9），每分钟 112 拍。\n\n鼓用 yinse:kit/samuelsantana/ludwig-black-cortex：底鼓第一拍打两下，踩镲打带摇摆的三连音，军鼓绕着 clave 打、不打第二、四拍，踩镲踏板打反拍。再加一把单音吉他、一把闷音扫和弦的节奏吉他、一把贝斯（yinse:pluck/karoryfer/darkblack-bass）、卡巴萨和康加，每样乐器只写一个两小节的型，从头到尾不改。不要照抄现成的歌。\n\n校验、导出 WAV。",
- "video_note": "从一段最后只剩鼓的乐队讲起：1958 年前后拉各斯电台里的年轻工程师 Tony Allen，从响棒换到鼓凳；1964 年 Fela Kuti 那句「怎么全尼日利亚只有你一个人这么打」；1969 年洛杉矶的十个月和回来以后的 Afrobeat；鼓的四只手脚一只一只加；同样的吉他和贝斯配两种鼓；乐队一人一句叠起来。乐队台子和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。6 分 26 秒。",
+ "video_note": "从一段最后只剩鼓的乐队讲起：1958 年前后拉各斯电台里的年轻工程师 Tony Allen，从响棒换到鼓凳；1964 年 Fela Kuti 那句「怎么全尼日利亚只有你一个人这么打」；1969 年洛杉矶的十个月和回来以后的 Afrobeat；鼓的四只手脚一只一只加；同样的吉他和贝斯配两种鼓；乐队一人一句叠起来。乐队台子和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。6 分 27 秒。",
  "credits": [
   "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Tony_Allen_(musician)\">Tony Allen (musician)</a>」「<a href=\"https://en.wikipedia.org/wiki/Fela_Kuti\">Fela Kuti</a>」「<a href=\"https://en.wikipedia.org/wiki/Afrobeat\">Afrobeat</a>」「<a href=\"https://en.wikipedia.org/wiki/Kalakuta_Republic\">Kalakuta Republic</a>」（2026-12-21 读的版本）。本站转述，引语为本站翻译。",
   "3D：鼓、吉他、贝斯、风琴、康加、沙铃、萨克斯是本站做的示意模型，不是实物照片。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
