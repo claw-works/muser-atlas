@@ -35,7 +35,7 @@
   {
    "label": "1",
    "title": "开场：最后只剩吉他",
-   "note": "乐队奏两遍 riff，然后吉他单独一遍，最后一个 E5 让它响着。",
+   "note": "开场用另一段 riff：D 调，每分钟 66 拍，半音一步步往下滑（D5 F5 E5 E♭5 | D5 C5 G5 F5），鼓打在通鼓上。乐队奏两遍，然后吉他单独一遍，最后一个 D5 让它响着。",
    "audio": "sketches/open.mp3",
    "project": "sketches/open.muser.json"
   },
@@ -75,7 +75,7 @@
   "install": "muser yinse install pluck/karoryfer/emily-guitar-di blow/vsco/organ-quiet pluck/karoryfer/darkblack-bass amp/freepats/clean cabinet/freepats/combo-1x12"
  },
  "muser_prompt": "请用 muser 写一段 1970 年前后英国重摇滚风格的原创 riff：E 调，每分钟 72 拍，两小节一句，用强力和弦（根音、五度、八度），落在三全音（降 B）上再离开。\n\n吉他用 yinse:pluck/freepats/electric-guitar-di，过 yinse:amp/cloudbeer/crunch 和 yinse:cabinet/cloudbeer/stack-4x12；贝斯 yinse:pluck/karoryfer/growlybass 跟着吉他奏；鼓用 yinse:kit/karoryfer/big-rusty-drums，慢慢地打。再做一个整体低三个半音的版本对比。不要照抄现成的歌。\n\n校验、导出 WAV。",
- "video_note": "从一段又慢又重的 riff 讲起：1965 年伯明翰钣金厂里的那次工伤，工头放的 Django Reinhardt，两个用洗洁精瓶子做的指套；同一个 E，大三和弦和强力和弦加上失真；排练室对面的电影院和乐队的新名字；五度和三全音；一天录完的第一张唱片；把琴弦调松，同一段 riff 低三个半音。排练室和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。8 分 41 秒。",
+ "video_note": "从一段又慢又重的 riff 讲起：1965 年伯明翰钣金厂里的那次工伤，工头放的 Django Reinhardt，两个用洗洁精瓶子做的指套；同一个 E，大三和弦和强力和弦加上失真；排练室对面的电影院和乐队的新名字；五度和三全音；一天录完的第一张唱片；把琴弦调松，同一段 riff 低三个半音。排练室和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。8 分 43 秒。",
  "credits": [
   "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Tony_Iommi\">Tony Iommi</a>」「<a href=\"https://en.wikipedia.org/wiki/Black_Sabbath\">Black Sabbath</a>」「<a href=\"https://en.wikipedia.org/wiki/Black_Sabbath_(song)\">Black Sabbath (song)</a>」「<a href=\"https://en.wikipedia.org/wiki/Black_Sabbath_(album)\">Black Sabbath (album)</a>」「<a href=\"https://en.wikipedia.org/wiki/Heavy_metal_music\">Heavy metal music</a>」「<a href=\"https://en.wikipedia.org/wiki/Tritone\">Tritone</a>」「<a href=\"https://en.wikipedia.org/wiki/Power_chord\">Power chord</a>」「<a href=\"https://en.wikipedia.org/wiki/Laney_Amplification\">Laney Amplification</a>」（2026-12-22 读的版本）。本站转述，引语为本站翻译。",
   "3D：排练室、吉他、贝斯、音箱、鼓、指套是本站做的示意模型，不是实物照片。插画：Qwen Image 2.1 生成的 3D 风格示意图。",

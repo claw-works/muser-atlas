@@ -35,7 +35,7 @@
   {
    "label": "1",
    "title": "开场：最后只剩电子琴",
-   "note": "放慢的伴奏四小节，然后只剩电子琴自己的鼓和贝斯两小节。",
+   "note": "开场用另一条伴奏：A 小调，每分钟 92 拍，底鼓每拍一下，上面一段 FM 电钢琴的旋律（带回声）和牛铃；四小节，然后只剩它自己的鼓和贝斯两小节。",
    "audio": "sketches/open.mp3",
    "project": "sketches/open.muser.json"
   },
@@ -68,7 +68,7 @@
   "install": "muser yinse install strike/jlearman/rhodes pluck/karoryfer/darkblack-bass"
  },
  "muser_prompt": "请用 muser 写一段原创的两小节伴奏：G 小调，先每分钟 132 拍，只有鼓（drums.cr78）和贝斯（poly.garage_square），两条轨都过 bitcrusher（8 bit、downsample 3）和一个 6 kHz 的低通，像 1980 年代便宜的电子琴。\n\n再做一个放慢到每分钟 100 拍的版本，加反拍上的钢琴（yinse:strike/vcsl/upright-piano-yamaha）和沙锤，伴奏不改，上面写一段口风琴（yinse:blow/fese/melodica）的旋律。不要照抄现成的歌和预设。\n\n校验、导出 WAV。",
- "video_note": "从一段最后只剩电子琴自己的鼓和贝斯的伴奏讲起：1984 年金斯敦 Waterhouse 一带的两个年轻人和一台买得起的卡西欧小电子琴；一个两小节的预设怎么一按就响；King Jammy 把它放慢、加料；街头音响的对决；同一段伴奏上面换三段旋律；写这个预设的卡西欧工程师。房间和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。6 分 58 秒。",
+ "video_note": "从一段最后只剩电子琴自己的鼓和贝斯的伴奏讲起：1984 年金斯敦 Waterhouse 一带的两个年轻人和一台买得起的卡西欧小电子琴；一个两小节的预设怎么一按就响；King Jammy 把它放慢、加料；街头音响的对决；同一段伴奏上面换三段旋律；写这个预设的卡西欧工程师。房间和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。6 分 59 秒。",
  "credits": [
   "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Under_Mi_Sleng_Teng\">Under Mi Sleng Teng</a>」「<a href=\"https://en.wikipedia.org/wiki/Casiotone_MT-40\">Casiotone MT-40</a>」「<a href=\"https://en.wikipedia.org/wiki/King_Jammy\">King Jammy</a>」「<a href=\"https://en.wikipedia.org/wiki/Riddim\">Riddim</a>」「<a href=\"https://en.wikipedia.org/wiki/Dancehall\">Dancehall</a>」（2026-12-23 读的版本）。本站转述，引语为本站翻译。",
   "3D：电子琴、录音机、音箱是本站做的示意模型，不是实物照片，也不照 MT-40 的样子。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
