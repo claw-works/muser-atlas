@@ -1,70 +1,118 @@
 {
- "volume": "卷四 · 流行、灵魂与放克",
- "number": 3,
- "code": "04-03",
- "genre": "摩城",
- "title": "没印在唱片上的名字",
- "subtitle": "摩城 Motown · 会唱歌的贝斯",
- "date": "2026-12-21",
- "intro": "1960 年代 Motown 的热门歌，大多是在底特律一栋小房子后面的录音棚里录的，伴奏是同一群乐手，名字却一直没印在唱片上。他们的贝斯手 James Jamerson 拨弦只用一根食指，贝斯不只打根音，而是跟着歌的旋律走，听起来像在唱。",
- "illustration": {
-  "src": "studio.webp",
-  "alt": "3D 模型：一间小录音棚：支架上一把日落色的电贝斯，左边一台深蓝的贝斯音箱和一台颤音琴，右边一套红色的鼓，凳子上一只铃鼓，天花板上垂下一圈圈电线。本站做的示意模型，不是实物照片。"
- },
- "listen_title": "演示：同样八小节，两种贝斯",
- "listen_note": "本站写的，F 大调，每分钟 120 拍，和弦 F Am Bb C | F Dm Gm C7。鼓、铃鼓、吉他和颤音琴（替歌手唱旋律）两段一样，只有贝斯不同。都是示意，不是 Motown 的哪首歌、哪条贝斯线。贝斯是 muser-yinse 的旧平缠弦电贝斯（CC0），挂了一点过载和压缩。要 muser 0.10（开发中）才能渲。",
- "takes": [
-  {
-   "label": "A",
-   "title": "只打根音和五度",
-   "note": "一小节两个音：每个和弦最低的那个音，再加它上面的五度。1950 年代的 R&B、摇滚里常见的打法，稳，但不唱。",
-   "audio": "sketches/root.mp3",
-   "project": "sketches/root.muser.json"
+  "volume": "卷四 · 流行、灵魂与放克",
+  "number": 3,
+  "code": "04-03",
+  "genre": "摩城",
+  "title": "没印在唱片上的名字",
+  "subtitle": "摩城 Motown · 会唱歌的贝斯",
+  "date": "2026-12-24",
+  "intro": "1960 年代 Motown 的热门歌，大多是在底特律一栋小房子后面的录音棚里录的，伴奏是同一群乐手，名字却一直没印在唱片上。他们的贝斯手 James Jamerson 拨弦只用一根食指，贝斯不只打根音，而是跟着歌的旋律走，听起来像在唱。",
+  "illustration": {
+    "src": "studio.webp",
+    "alt": "3D 模型：一间小录音棚：支架上一把日落色的电贝斯，左边一台深蓝的贝斯音箱和一台颤音琴，右边一套红色的鼓，凳子上一只铃鼓，天花板上垂下一圈圈电线。本站做的示意模型，不是实物照片。"
   },
-  {
-   "label": "B",
-   "title": "会唱歌的贝斯",
-   "note": "同样八小节：切分、八度、和弦音，每小节最后用半音走到下一个和弦，还有几下闷音（另一把贝斯的 mute 击法）。旋律停下来的地方，贝斯接上去。",
-   "audio": "sketches/hook.mp3",
-   "project": "sketches/hook.muser.json"
-  }
- ],
- "extras_title": "视频里的其他演示",
- "extras_note": "都是本站写的。鼓是 Ludwig Black Cortex（Samuel Santana，MIT），第二个鼓手是 Naked Drums（Wilkinson Audio，CC BY 4.0），上低音萨克斯是 MTG Solo Saxophones（CC BY 4.0），其余 CC0。",
- "extras": [
-  {
-   "label": "1",
-   "title": "开场：最后只剩贝斯",
-   "note": "四小节律动，然后贝斯单独走一小节，落回 F。",
-   "audio": "sketches/open.mp3",
-   "project": "sketches/open.muser.json"
+  "listen_title": "演示：同样八小节，两种贝斯",
+  "listen_note": "本站写的，F 大调，每分钟 120 拍，和弦 F Am Bb C | F Dm Gm C7。鼓、铃鼓、吉他和颤音琴（替歌手唱旋律）两段一样，只有贝斯不同。都是示意，不是 Motown 的哪首歌、哪条贝斯线。贝斯是 muser-yinse 的旧平缠弦电贝斯（CC0），挂了一点过载和压缩。要 muser 0.10（开发中）才能渲。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "只打根音和五度",
+      "note": "一小节两个音：每个和弦最低的那个音，再加它上面的五度。1950 年代的 R&B、摇滚里常见的打法，稳，但不唱。",
+      "audio": "sketches/root.mp3",
+      "project": "sketches/root.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "会唱歌的贝斯",
+      "note": "同样八小节：切分、八度、和弦音，每小节最后用半音走到下一个和弦，还有几下闷音（另一把贝斯的 mute 击法）。旋律停下来的地方，贝斯接上去。",
+      "audio": "sketches/hook.mp3",
+      "project": "sketches/hook.muser.json"
+    }
+  ],
+  "extras_title": "视频里的其他演示",
+  "extras_note": "都是本站写的。鼓是 Ludwig Black Cortex（Samuel Santana，MIT），第二个鼓手是 Naked Drums（Wilkinson Audio，CC BY 4.0），上低音萨克斯是 MTG Solo Saxophones（CC BY 4.0），其余 CC0。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "开场：最后只剩贝斯",
+      "note": "四小节律动，然后贝斯单独走一小节，落回 F。",
+      "audio": "sketches/open.mp3",
+      "project": "sketches/open.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "一层一层加",
+      "note": "每层两小节：军鼓每一拍都打；加底鼓和踩镲；加铃鼓（第二、四拍）；加第二个鼓手；加贝斯；加吉他。",
+      "audio": "sketches/layers.mp3",
+      "project": "sketches/layers.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "凑在一起",
+      "note": "十六小节：两个鼓手、铃鼓、贝斯、吉他、颤音琴唱旋律、上低音萨克斯在反拍上吹，最后一个 F。",
+      "audio": "sketches/full.mp3",
+      "project": "sketches/full.muser.json"
+    }
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "降 E 大调、每分钟 84 拍的慢灵魂乐铺底：Rhodes 电钢琴弹和弦，轻轻的指弹贝斯，没有鼓；每三轮电钢琴在高处加一小句。调和速度特意和演示分开。本站写的，约 6 分半。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>（muser 0.10）。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install strike/jlearman/rhodes pluck/karoryfer/darkblack-bass"
   },
-  {
-   "label": "2",
-   "title": "一层一层加",
-   "note": "每层两小节：军鼓每一拍都打；加底鼓和踩镲；加铃鼓（第二、四拍）；加第二个鼓手；加贝斯；加吉他。",
-   "audio": "sketches/layers.mp3",
-   "project": "sketches/layers.muser.json"
-  },
-  {
-   "label": "3",
-   "title": "凑在一起",
-   "note": "十六小节：两个鼓手、铃鼓、贝斯、吉他、颤音琴唱旋律、上低音萨克斯在反拍上吹，最后一个 F。",
-   "audio": "sketches/full.mp3",
-   "project": "sketches/full.muser.json"
-  }
- ],
- "bgm": {
-  "title": "本集配乐",
-  "note": "降 E 大调、每分钟 84 拍的慢灵魂乐铺底：Rhodes 电钢琴弹和弦，轻轻的指弹贝斯，没有鼓；每三轮电钢琴在高处加一小句。调和速度特意和演示分开。本站写的，约 6 分半。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>（muser 0.10）。",
-  "project": "music/bgm.muser.json",
-  "install": "muser yinse install strike/jlearman/rhodes pluck/karoryfer/darkblack-bass"
- },
- "muser_prompt": "请用 muser 写八小节 1960 年代摩城风格的原创示意，F 大调，每分钟 120 拍，和弦 F Am Bb C | F Dm Gm C7。\n\n鼓用 yinse:kit/samuelsantana/ludwig-black-cortex，军鼓每拍都打；铃鼓 yinse:kit/vsco/percussion 第 54 键打在第二、四拍。贝斯 yinse:pluck/karoryfer/swagbass：不要只打根音，带切分、八度、和弦音，每小节最后用半音走到下一个和弦的根音，加一点过载和压缩。颤音琴唱一段自己编的旋律，旋律停的地方让贝斯接上。不要照抄现成的歌。\n\n校验、导出 WAV。",
- "video_note": "从一段最后只剩贝斯的律动讲起：1959 年底特律的那栋小房子和后面的录音棚「蛇窝」，一群名字没印在唱片上的伴奏乐手；贝斯手 James Jamerson 的一根食指和不换的琴弦；同样八小节配两种贝斯；摩城的鼓一层一层加；1971 年唱片上第一次印上他的名字。录音棚和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。6 分 58 秒。",
- "credits": [
-  "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/James_Jamerson\">James Jamerson</a>」「<a href=\"https://en.wikipedia.org/wiki/The_Funk_Brothers\">The Funk Brothers</a>」「<a href=\"https://en.wikipedia.org/wiki/Hitsville_U.S.A.\">Hitsville U.S.A.</a>」「<a href=\"https://en.wikipedia.org/wiki/Motown\">Motown</a>」「<a href=\"https://en.wikipedia.org/wiki/What%27s_Going_On_(album)\">What's Going On (album)</a>」「<a href=\"https://en.wikipedia.org/wiki/Benny_Benjamin\">Benny Benjamin</a>」「<a href=\"https://en.wikipedia.org/wiki/Standing_in_the_Shadows_of_Motown\">Standing in the Shadows of Motown</a>」（2026-12-21 读的版本）。本站转述，引语为本站翻译。",
-  "3D：贝斯、音箱、鼓、铃鼓、颤音琴是本站做的示意模型，不是实物照片。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
-  "示例与配乐：本站写的，muser 0.10 渲染；乐器来自 muser-yinse：鼓 Ludwig Black Cortex（Samuel Santana，MIT），第二套鼓 Naked Drums（Wilkinson Audio，SFZ by kinwie，CC BY 4.0），上低音萨克斯 MTG Solo Saxophones（Music Technology Group, Universitat Pompeu Fabra，SFZ by kinwie，CC BY 4.0），Rhodes 电钢琴 jRhodes3d（Jeff Learman，CC BY 4.0）；贝斯、吉他（Karoryfer Samples）、铃鼓、颤音琴（Versilian Studios）CC0。"
- ]
+  "muser_prompt": "请用 muser 写八小节 1960 年代摩城风格的原创示意，F 大调，每分钟 120 拍，和弦 F Am Bb C | F Dm Gm C7。\n\n鼓用 yinse:kit/samuelsantana/ludwig-black-cortex，军鼓每拍都打；铃鼓 yinse:kit/vsco/percussion 第 54 键打在第二、四拍。贝斯 yinse:pluck/karoryfer/swagbass：不要只打根音，带切分、八度、和弦音，每小节最后用半音走到下一个和弦的根音，加一点过载和压缩。颤音琴唱一段自己编的旋律，旋律停的地方让贝斯接上。不要照抄现成的歌。\n\n校验、导出 WAV。",
+  "video_note": "从一段最后只剩贝斯的律动讲起：1959 年底特律的那栋小房子和后面的录音棚「蛇窝」，一群名字没印在唱片上的伴奏乐手；贝斯手 James Jamerson 的一根食指和不换的琴弦；同样八小节配两种贝斯；摩城的鼓一层一层加；1971 年唱片上第一次印上他的名字。录音棚和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。6 分 58 秒。",
+  "credits": [
+    "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/James_Jamerson\">James Jamerson</a>」「<a href=\"https://en.wikipedia.org/wiki/The_Funk_Brothers\">The Funk Brothers</a>」「<a href=\"https://en.wikipedia.org/wiki/Hitsville_U.S.A.\">Hitsville U.S.A.</a>」「<a href=\"https://en.wikipedia.org/wiki/Motown\">Motown</a>」「<a href=\"https://en.wikipedia.org/wiki/What%27s_Going_On_(album)\">What's Going On (album)</a>」「<a href=\"https://en.wikipedia.org/wiki/Benny_Benjamin\">Benny Benjamin</a>」「<a href=\"https://en.wikipedia.org/wiki/Standing_in_the_Shadows_of_Motown\">Standing in the Shadows of Motown</a>」（2026-12-21 读的版本）。本站转述，引语为本站翻译。",
+    "3D：贝斯、音箱、鼓、铃鼓、颤音琴是本站做的示意模型，不是实物照片。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
+    "示例与配乐：本站写的，muser 0.10 渲染；乐器来自 muser-yinse：鼓 Ludwig Black Cortex（Samuel Santana，MIT），第二套鼓 Naked Drums（Wilkinson Audio，SFZ by kinwie，CC BY 4.0），上低音萨克斯 MTG Solo Saxophones（Music Technology Group, Universitat Pompeu Fabra，SFZ by kinwie，CC BY 4.0），Rhodes 电钢琴 jRhodes3d（Jeff Learman，CC BY 4.0）；贝斯、吉他（Karoryfer Samples）、铃鼓、颤音琴（Versilian Studios）CC0。"
+  ],
+  "duration": "6:58",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "一段律动，最后只剩贝斯"
+    ],
+    [
+      44,
+      "1959 年的小房子"
+    ],
+    [
+      86,
+      "蛇窝里的一群人"
+    ],
+    [
+      125,
+      "一根食指"
+    ],
+    [
+      156,
+      "两种贝斯"
+    ],
+    [
+      243,
+      "摩城的鼓"
+    ],
+    [
+      292,
+      "1971 年，名字印上去了"
+    ],
+    [
+      342,
+      "凑在一起来一段"
+    ],
+    [
+      406,
+      "片尾"
+    ]
+  ],
+  "bilibili_url": "https://www.bilibili.com/video/BV1aWSpzfEhB"
 }
