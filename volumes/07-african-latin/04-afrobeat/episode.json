@@ -1,77 +1,125 @@
 {
- "volume": "卷七 · 非洲与拉丁",
- "number": 4,
- "code": "07-04",
- "genre": "Afrobeat",
- "title": "鼓手说了算",
- "subtitle": "Afrobeat · 一人一句的交错节奏",
- "date": "2026-12-21",
- "intro": "1970 年代拉各斯的 Afrobeat，一首歌常常二三十分钟。Fela Kuti 给乐队里每个人写分谱，几把吉他和贝斯每把只奏一个型，整首歌不改；只有鼓是鼓手 Tony Allen 自己编的。他说，好鼓手有四只手脚，四只手脚在打不同的东西。",
- "illustration": {
-  "src": "stage.webp",
-  "alt": "3D 模型：一个乐队台子，后面是橙、红、紫、奶黄的竖条背板和一个大圆；台上一套鼓、两只康加、一只缀着珠子的葫芦沙铃、两把吉他和一把贝斯、一台红色的风琴、三支萨克斯和一支小号。本站做的示意模型，不是实物照片。"
- },
- "listen_title": "演示：同样的吉他和贝斯，两种鼓",
- "listen_note": "本站写的，A 多利亚调式，两小节一循环（Am7 | D9），每分钟 112 拍。两把吉他和贝斯两段一样，只有鼓不同。都是示意，不是 Fela Kuti 或 Africa '70 的哪首歌。鼓是 muser-yinse 的 Ludwig Black Cortex（Samuel Santana，MIT）。要 muser 0.10（开发中）才能渲。",
- "takes": [
-  {
-   "label": "A",
-   "title": "灵魂乐的鼓",
-   "note": "军鼓打在第二、四拍，踩镲打平直的八分音符。1960 年代美国灵魂乐里常见的打法。",
-   "audio": "sketches/backbeat.mp3",
-   "project": "sketches/backbeat.muser.json"
+  "volume": "卷七 · 非洲与拉丁",
+  "number": 4,
+  "code": "07-04",
+  "genre": "Afrobeat",
+  "title": "鼓手说了算",
+  "subtitle": "Afrobeat · 一人一句的交错节奏",
+  "date": "2026-12-25",
+  "intro": "1970 年代拉各斯的 Afrobeat，一首歌常常二三十分钟。Fela Kuti 给乐队里每个人写分谱，几把吉他和贝斯每把只奏一个型，整首歌不改；只有鼓是鼓手 Tony Allen 自己编的。他说，好鼓手有四只手脚，四只手脚在打不同的东西。",
+  "illustration": {
+    "src": "stage.webp",
+    "alt": "3D 模型：一个乐队台子，后面是橙、红、紫、奶黄的竖条背板和一个大圆；台上一套鼓、两只康加、一只缀着珠子的葫芦沙铃、两把吉他和一把贝斯、一台红色的风琴、三支萨克斯和一支小号。本站做的示意模型，不是实物照片。"
   },
-  {
-   "label": "B",
-   "title": "四只手脚各打各的",
-   "note": "照维基对 Tony Allen 打法的描述写的：底鼓第一拍打两下，踩镲打带摇摆的三连音，军鼓绕着底下的 clave 打、躲开第二、四拍，左脚的踩镲踏板打反拍。",
-   "audio": "sketches/allen.mp3",
-   "project": "sketches/allen.muser.json"
-  }
- ],
- "extras_title": "视频里的其他演示",
- "extras_note": "都是本站写的。沙铃用卡巴萨 Dim Cabasa（kinwie，Dimas Syah 演奏，CC BY 4.0）代替葫芦沙铃 shekere；上低音、次中音萨克斯是 MTG Solo Saxophones（CC BY 4.0）；风琴是 muser 内置的音色；其余 CC0。",
- "extras": [
-  {
-   "label": "1",
-   "title": "开场：最后只剩鼓",
-   "note": "整个乐队四小节，然后只剩鼓两小节。",
-   "audio": "sketches/open.mp3",
-   "project": "sketches/open.muser.json"
+  "listen_title": "演示：同样的吉他和贝斯，两种鼓",
+  "listen_note": "本站写的，A 多利亚调式，两小节一循环（Am7 | D9），每分钟 112 拍。两把吉他和贝斯两段一样，只有鼓不同。都是示意，不是 Fela Kuti 或 Africa '70 的哪首歌。鼓是 muser-yinse 的 Ludwig Black Cortex（Samuel Santana，MIT）。要 muser 0.10（开发中）才能渲。",
+  "takes": [
+    {
+      "label": "A",
+      "title": "灵魂乐的鼓",
+      "note": "军鼓打在第二、四拍，踩镲打平直的八分音符。1960 年代美国灵魂乐里常见的打法。",
+      "audio": "sketches/backbeat.mp3",
+      "project": "sketches/backbeat.muser.json"
+    },
+    {
+      "label": "B",
+      "title": "四只手脚各打各的",
+      "note": "照维基对 Tony Allen 打法的描述写的：底鼓第一拍打两下，踩镲打带摇摆的三连音，军鼓绕着底下的 clave 打、躲开第二、四拍，左脚的踩镲踏板打反拍。",
+      "audio": "sketches/allen.mp3",
+      "project": "sketches/allen.muser.json"
+    }
+  ],
+  "extras_title": "视频里的其他演示",
+  "extras_note": "都是本站写的。沙铃用卡巴萨 Dim Cabasa（kinwie，Dimas Syah 演奏，CC BY 4.0）代替葫芦沙铃 shekere；上低音、次中音萨克斯是 MTG Solo Saxophones（CC BY 4.0）；风琴是 muser 内置的音色；其余 CC0。",
+  "extras": [
+    {
+      "label": "1",
+      "title": "开场：最后只剩鼓",
+      "note": "整个乐队四小节，然后只剩鼓两小节。",
+      "audio": "sketches/open.mp3",
+      "project": "sketches/open.muser.json"
+    },
+    {
+      "label": "2",
+      "title": "一只手脚一只手脚地加",
+      "note": "每样两小节：右脚底鼓；加右手踩镲；加左手军鼓；加左脚踩镲踏板；然后四只一起。",
+      "audio": "sketches/limbs.mp3",
+      "project": "sketches/limbs.muser.json"
+    },
+    {
+      "label": "3",
+      "title": "一人一句",
+      "note": "每两小节加一样：鼓、单音吉他、闷音扫和弦的节奏吉他、贝斯、沙铃、两只康加、铜管。每样只有一个两小节的型，从头到尾不改。",
+      "audio": "sketches/layers.mp3",
+      "project": "sketches/layers.muser.json"
+    },
+    {
+      "label": "4",
+      "title": "完整的一段",
+      "note": "十六小节：鼓、两把吉他、贝斯、沙铃、康加、风琴，两支上低音萨克斯、一支次中音萨克斯和小号一呼，乐队一应，最后一个收尾。",
+      "audio": "sketches/full.mp3",
+      "project": "sketches/full.muser.json"
+    }
+  ],
+  "bgm": {
+    "title": "本集配乐",
+    "note": "G 大调、每分钟 92 拍、带一点 highlife 味道的铺底：一把干净的电吉他摇摆着拨和弦，每三轮第二把吉他在高处答几个六度，轻轻的指弹贝斯打根音，很轻的卡巴萨打反拍，没有鼓。调和速度特意和演示分开。本站写的，约 6 分钟。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>（muser 0.10）。",
+    "project": "music/bgm.muser.json",
+    "install": "muser yinse install pluck/karoryfer/emily-guitar-di pluck/karoryfer/darkblack-bass kit/kinwie/cabasa"
   },
-  {
-   "label": "2",
-   "title": "一只手脚一只手脚地加",
-   "note": "每样两小节：右脚底鼓；加右手踩镲；加左手军鼓；加左脚踩镲踏板；然后四只一起。",
-   "audio": "sketches/limbs.mp3",
-   "project": "sketches/limbs.muser.json"
-  },
-  {
-   "label": "3",
-   "title": "一人一句",
-   "note": "每两小节加一样：鼓、单音吉他、闷音扫和弦的节奏吉他、贝斯、沙铃、两只康加、铜管。每样只有一个两小节的型，从头到尾不改。",
-   "audio": "sketches/layers.mp3",
-   "project": "sketches/layers.muser.json"
-  },
-  {
-   "label": "4",
-   "title": "完整的一段",
-   "note": "十六小节：鼓、两把吉他、贝斯、沙铃、康加、风琴，两支上低音萨克斯、一支次中音萨克斯和小号一呼，乐队一应，最后一个收尾。",
-   "audio": "sketches/full.mp3",
-   "project": "sketches/full.muser.json"
-  }
- ],
- "bgm": {
-  "title": "本集配乐",
-  "note": "G 大调、每分钟 92 拍、带一点 highlife 味道的铺底：一把干净的电吉他摇摆着拨和弦，每三轮第二把吉他在高处答几个六度，轻轻的指弹贝斯打根音，很轻的卡巴萨打反拍，没有鼓。调和速度特意和演示分开。本站写的，约 6 分钟。运行 <code>muser render bgm.muser.json -o bgm.mp3</code>（muser 0.10）。",
-  "project": "music/bgm.muser.json",
-  "install": "muser yinse install pluck/karoryfer/emily-guitar-di pluck/karoryfer/darkblack-bass kit/kinwie/cabasa"
- },
- "muser_prompt": "请用 muser 写一段 1970 年代 Afrobeat 风格的原创示意：A 多利亚调式，两小节一循环（Am7 | D9），每分钟 112 拍。\n\n鼓用 yinse:kit/samuelsantana/ludwig-black-cortex：底鼓第一拍打两下，踩镲打带摇摆的三连音，军鼓绕着 clave 打、不打第二、四拍，踩镲踏板打反拍。再加一把单音吉他、一把闷音扫和弦的节奏吉他、一把贝斯（yinse:pluck/karoryfer/darkblack-bass）、卡巴萨和康加，每样乐器只写一个两小节的型，从头到尾不改。不要照抄现成的歌。\n\n校验、导出 WAV。",
- "video_note": "从一段最后只剩鼓的乐队讲起：1958 年前后拉各斯电台里的年轻工程师 Tony Allen，从响棒换到鼓凳；1964 年 Fela Kuti 那句「怎么全尼日利亚只有你一个人这么打」；1969 年洛杉矶的十个月和回来以后的 Afrobeat；鼓的四只手脚一只一只加；同样的吉他和贝斯配两种鼓；乐队一人一句叠起来。乐队台子和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。6 分 27 秒。",
- "credits": [
-  "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Tony_Allen_(musician)\">Tony Allen (musician)</a>」「<a href=\"https://en.wikipedia.org/wiki/Fela_Kuti\">Fela Kuti</a>」「<a href=\"https://en.wikipedia.org/wiki/Afrobeat\">Afrobeat</a>」「<a href=\"https://en.wikipedia.org/wiki/Kalakuta_Republic\">Kalakuta Republic</a>」（2026-12-21 读的版本）。本站转述，引语为本站翻译。",
-  "3D：鼓、吉他、贝斯、风琴、康加、沙铃、萨克斯是本站做的示意模型，不是实物照片。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
-  "示例与配乐：本站写的，muser 0.10 渲染；乐器来自 muser-yinse：鼓 Ludwig Black Cortex（Samuel Santana，MIT），卡巴萨 Dim Cabasa（kinwie，Dimas Syah 演奏，CC BY 4.0），上低音、次中音萨克斯 MTG Solo Saxophones（Music Technology Group, Universitat Pompeu Fabra，SFZ by kinwie，CC BY 4.0）；吉他、贝斯（Karoryfer Samples、FreePats）、康加和小号（Versilian Studios）CC0；风琴是 muser 内置的音色。"
- ]
+  "muser_prompt": "请用 muser 写一段 1970 年代 Afrobeat 风格的原创示意：A 多利亚调式，两小节一循环（Am7 | D9），每分钟 112 拍。\n\n鼓用 yinse:kit/samuelsantana/ludwig-black-cortex：底鼓第一拍打两下，踩镲打带摇摆的三连音，军鼓绕着 clave 打、不打第二、四拍，踩镲踏板打反拍。再加一把单音吉他、一把闷音扫和弦的节奏吉他、一把贝斯（yinse:pluck/karoryfer/darkblack-bass）、卡巴萨和康加，每样乐器只写一个两小节的型，从头到尾不改。不要照抄现成的歌。\n\n校验、导出 WAV。",
+  "video_note": "从一段最后只剩鼓的乐队讲起：1958 年前后拉各斯电台里的年轻工程师 Tony Allen，从响棒换到鼓凳；1964 年 Fela Kuti 那句「怎么全尼日利亚只有你一个人这么打」；1969 年洛杉矶的十个月和回来以后的 Afrobeat；鼓的四只手脚一只一只加；同样的吉他和贝斯配两种鼓；乐队一人一句叠起来。乐队台子和乐器是我们做的 3D 模型。视频按故事讲，出处在下面的文章里。6 分 27 秒。",
+  "credits": [
+    "故事：英文维基「<a href=\"https://en.wikipedia.org/wiki/Tony_Allen_(musician)\">Tony Allen (musician)</a>」「<a href=\"https://en.wikipedia.org/wiki/Fela_Kuti\">Fela Kuti</a>」「<a href=\"https://en.wikipedia.org/wiki/Afrobeat\">Afrobeat</a>」「<a href=\"https://en.wikipedia.org/wiki/Kalakuta_Republic\">Kalakuta Republic</a>」（2026-12-21 读的版本）。本站转述，引语为本站翻译。",
+    "3D：鼓、吉他、贝斯、风琴、康加、沙铃、萨克斯是本站做的示意模型，不是实物照片。插画：Qwen Image 2.1 生成的 3D 风格示意图。",
+    "示例与配乐：本站写的，muser 0.10 渲染；乐器来自 muser-yinse：鼓 Ludwig Black Cortex（Samuel Santana，MIT），卡巴萨 Dim Cabasa（kinwie，Dimas Syah 演奏，CC BY 4.0），上低音、次中音萨克斯 MTG Solo Saxophones（Music Technology Group, Universitat Pompeu Fabra，SFZ by kinwie，CC BY 4.0）；吉他、贝斯（Karoryfer Samples、FreePats）、康加和小号（Versilian Studios）CC0；风琴是 muser 内置的音色。"
+  ],
+  "duration": "6:27",
+  "chapters": [
+    [
+      0,
+      "片头"
+    ],
+    [
+      7,
+      "标题"
+    ],
+    [
+      14,
+      "整个乐队，然后只剩鼓"
+    ],
+    [
+      49,
+      "拉各斯的电台工程师"
+    ],
+    [
+      78,
+      "菲拉的问题"
+    ],
+    [
+      120,
+      "四只手脚"
+    ],
+    [
+      172,
+      "第二、四拍，躲开"
+    ],
+    [
+      219,
+      "一人一句，从头到尾"
+    ],
+    [
+      284,
+      "鼓手说了算"
+    ],
+    [
+      309,
+      "完整的一段"
+    ],
+    [
+      375,
+      "片尾"
+    ]
+  ],
+  "bilibili_url": "https://www.bilibili.com/video/BV1sVShzBESA"
 }
